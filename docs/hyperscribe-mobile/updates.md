@@ -1,3 +1,19 @@
+## 2.21.0 · 2026-12-02
+- New Calendar & Reminders tab: say trigger phrases such as "remind me" in any recording to extract one or more dated, recurring, or dateless reminders with verbatim original requests preserved
+- Default List view pins dateless reminders at the top above Overdue and expandable monthly groups, with a Month Grid toggle, snooze, duplicate, recurrence, and local Android alarm notifications
+- Optional one-way Google Calendar and Google Tasks push sync in Settings → Calendar, plus cross-device Firebase Sync for reminders and trigger phrases
+- Background TTS pre-generation prepares spoken reminder audio in advance so speech plays immediately when a reminder fires; tapping Complete or Snooze stops playback right away
+- Inbox is now the Home screen (no Inbox tab in the navigation bar), pressing Back from any other tab returns to Inbox, and the Inbox toolbar moves Search to the right so the Views dropdown shows more of each view name
+
+## 2.20.0 · 2026-11-21
+- Story Engine, your own speech server, is the new default voice: paste its connection code in Settings → API keys & Pro, then choose a voice, a delivery and voice settings in any TTS action
+- When Story Engine is off, unreachable or busy, your previous default voice stands in, and the player says so
+- Pause tags such as [p] and [p 1.5] time Story Engine's speech; other voices never read them aloud
+- The default voice is always a TTS action: old speech settings and presets became actions, and the action editor shows the current default
+- Actions results drop down from the top with rich text, a player and Undo
+- The floating button comes in Small and Large sizes and shows an amber ring while a transcript processes
+- Viewer tables wrap long cells at word breaks, and a sync pass no longer fails on a record missing on both sides
+
 ## 2.19.0 · 2026-11-14
 - Pull down at the top of the Inbox to sync and refresh, including an empty Inbox
 - A compact Graphite Console workspace with bottom Inbox tools, live filters and reorganised Settings
