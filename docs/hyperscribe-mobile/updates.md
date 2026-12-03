@@ -1,3 +1,10 @@
+## 2.22.0 · 2026-12-03
+- Floating button alerts now fire as soon as a transcript is ready to paste: the completion vibration, tone, and orange outline clear immediately after clipboard delivery instead of waiting on background tagging, speech, or history cleanup
+- Floating button stays available inside Hyperscribe while hiding outside the app when toggled off, and recordings of 10 minutes or longer save directly to the Inbox without automatic transcription
+- Calendar reminders support automatic tagging and show tag-colored dots on the Month Grid
+- Inbox filters can now filter items by source device (this phone or synced desktop devices)
+- Upgraded local Knowledge search and Chat tool use for faster note lookup and editing, faster and lighter cloud Sync, and Android System TTS as the default speech fallback
+
 ## 2.21.0 · 2026-12-02
 - New Calendar & Reminders tab: say trigger phrases such as "remind me" in any recording to extract one or more dated, recurring, or dateless reminders with verbatim original requests preserved
 - Default List view pins dateless reminders at the top above Overdue and expandable monthly groups, with a Month Grid toggle, snooze, duplicate, recurrence, and local Android alarm notifications
