@@ -1,3 +1,6 @@
+## 2.22.2 · 2026-12-03
+- Fixed a Sync error when downloading tagged calendar reminders created or updated on Hyperscribe Desktop
+
 ## 2.22.1 · 2026-12-03
 - Deleting an Inbox item from its card menu, multi-select, or the Viewer now removes the entire item (text, recording, saved speech, and alerts) instead of only the recording
 - Delete original recordings, saved speech, or audio attachments individually inside an item's Audio tab without removing your text
