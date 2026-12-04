@@ -1,3 +1,9 @@
+## 2.22.1 · 2026-12-03
+- Deleting an Inbox item from its card menu, multi-select, or the Viewer now removes the entire item (text, recording, saved speech, and alerts) instead of only the recording
+- Delete original recordings, saved speech, or audio attachments individually inside an item's Audio tab without removing your text
+- Audio retention defaults to 30 days and respects tag audio retention overrides (including longer durations and Forever) even for transcribed recordings, using the longest period when multiple tags apply
+- Added a Tag audio retention shortcut in Settings → Audio
+
 ## 2.22.0 · 2026-12-03
 - Floating button alerts now fire as soon as a transcript is ready to paste: the completion vibration, tone, and orange outline clear immediately after clipboard delivery instead of waiting on background tagging, speech, or history cleanup
 - Floating button stays available inside Hyperscribe while hiding outside the app when toggled off, and recordings of 10 minutes or longer save directly to the Inbox without automatic transcription
