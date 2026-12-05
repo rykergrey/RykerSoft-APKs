@@ -1,3 +1,8 @@
+## 2.23.0 · 2026-12-04
+- Unified all Inbox items into one standard text-first card so voice notes, typed notes, and copied items share the same layout, viewer, and actions (with audio playback and transcription available whenever a recording is attached)
+- Added the per-item Sync button next to Copy on every Inbox item, including transcribed voice notes, so you can manually sync or stop syncing individual items in one tap
+- Kept Voice Notes audio retention at 30 days while setting Music Lossless, Music Compact, and other recording profiles to keep audio forever by default; limited Voice Notes retention applies only to the audio recording and never deletes your text
+
 ## 2.22.2 · 2026-12-03
 - Fixed a Sync error when downloading tagged calendar reminders created or updated on Hyperscribe Desktop
 
