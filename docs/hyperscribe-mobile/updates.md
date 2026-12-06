@@ -1,3 +1,6 @@
+## 2.23.1 · 2026-12-05
+- Fixed an issue in 2.23.0 where the Inbox opened directly into an item Viewer and could not be closed back to the Inbox list
+
 ## 2.23.0 · 2026-12-04
 - Unified all Inbox items into one standard text-first card so voice notes, typed notes, and copied items share the same layout, viewer, and actions (with audio playback and transcription available whenever a recording is attached)
 - Added the per-item Sync button next to Copy on every Inbox item, including transcribed voice notes, so you can manually sync or stop syncing individual items in one tap
