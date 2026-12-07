@@ -1,3 +1,9 @@
+## 2.24.0 · 2026-12-07
+- Sync now includes text replacement rules by default alongside saved Inbox, Actions, and Calendar views, custom search providers, custom instruction harnesses, action categories, and favorites across Desktop and Mobile
+- Calendar reminders now inherit tags from their originating Inbox items, and editing tags on a reminder syncs those tags back to the original Inbox item
+- Deleting an Inbox item that has a scheduled Calendar reminder now warns that deleting it will also delete the reminder from your Calendar
+- Calendar now includes saved custom views (with a protected All default tab), tag filtering (Any, All, None), visible # Tag labels on every reminder row, and a unified icon toolbar
+
 ## 2.23.1 · 2026-12-05
 - Fixed an issue in 2.23.0 where the Inbox opened directly into an item Viewer and could not be closed back to the Inbox list
 
