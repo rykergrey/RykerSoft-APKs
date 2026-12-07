@@ -4,7 +4,8 @@ Local workspace for researching YouTube videos, articles, and Reddit posts. Impo
 - Standalone URL imports appear beside projects on the home screen and open videos full-screen on Info
 - Add to project beneath the player moves the video and saved work into an existing project
 - Optional projects: create, search, sort, rename, export, and delete projects
-- Import YouTube, article, and Reddit URLs (single links or mixed batches)
+- Import YouTube, audio, article, and Reddit URLs (single links or mixed batches), or upload local audio files with timestamped transcription and an in-app audio player
+- Multi-select Library items to group into a new project, add to an existing project, or delete in bulk
 - Improved Android article extraction, including Daily Mail, with direct on-device retrieval and no automatic third-party scraper fallback
 - Direct Send to reader from Android, Windows and Linux; review the current tab, remember the reader address, and verify each transfer without requiring CrossPoint Inbox or a pairing file
 - Local Reader queue for exact snapshots saved offline and sent later while INFORMANT is in the foreground; optional desktop Inbox publishing remains a separate choice
@@ -18,7 +19,8 @@ Local workspace for researching YouTube videos, articles, and Reddit posts. Impo
 - Project-wide chat and AI actions across selected items, with a Texts tab for context
 - One floating YouTube player (inline, expanded, or PiP) with saved playback position
 - From expanded view, PiP fullscreenes the tabs so you can keep reading while the mini-player plays
-- Compact text-to-speech mode on any tab including AI action results (ElevenLabs, offline Piper TTS, or System TTS) with stable section fencing, prev/next, and long-press clip options
+- Compact text-to-speech mode on any tab including AI action results (Story Engine, ElevenLabs, offline Piper TTS, or System TTS) with stable section fencing, 3-section look-ahead buffering, prev/next, and long-press clip options
+- Transcript TTS switches to a clean sentence view that omits spoken timestamps and splits by sentence, colon, and semicolon instead of raw caption lines
 - Segmented TTS generation with caching — first section plays quickly; unchanged text replays from cache; status colors stay applied while TTS mode is open
 - Export/import portable RykerSoft project JSON with selectable resources and tabs, normalized for cross-app use while preserving INFORMANT restoration data
 - Save a single video/article as its own INFORMANT JSON (pick which tabs to include) and import it into any other project
@@ -39,14 +41,14 @@ Items marked * require administrator-granted RykerSoft Pro access for this packa
 
 * **AI chat** — Ask questions about the current video, article, or selected project items
 * **AI actions** — Run summary, analysis, key takeaways, custom prompts, and related tools
-* **Family-and-friends Pro access** — After an administrator grants INFORMANT to a specific RykerSoft UID, the app loads its package-scoped Gemini, OpenAI, YouTube, transcript, Webshare, and ElevenLabs keys for that signed-in session
+* **Family-and-friends Pro access** — After an administrator grants INFORMANT to a specific RykerSoft UID, the app loads its package-scoped Story Engine, Gemini, OpenAI, YouTube, transcript, Webshare, and ElevenLabs credentials for that signed-in session, and defaults text-to-speech to Story Engine
 
 ## Platforms
-- **Android 1.4.13 (versionCode 30)** — Capacitor build; IndexedDB on device; native share import; System TTS via Android TextToSpeech
-- **Windows 1.4.13 (x64)** — Portable executable with the app runtime included; projects as JSON and artifacts in SQLite (`informant.db`)
-- **Linux 1.4.13 (x64)** — AppImage or `tar.gz` bundle with persistent local storage and the app runtime included
+- **Android 1.4.17 (versionCode 34)** — Capacitor build; IndexedDB on device; native share import; Story Engine / ElevenLabs / Piper / Android TextToSpeech
+- **Windows 1.4.17 (x64)** — Portable executable with the app runtime included; projects as JSON and artifacts in SQLite (`informant.db`)
+- **Linux 1.4.17 (x64)** — AppImage or `tar.gz` bundle with persistent local storage and the app runtime included
 
-Windows and Linux downloads are available from the INFORMANT listing in RykerSoft and the public `informant-v1.4.13` release. Packaged desktop users do not need a separate Node.js installation.
+Windows and Linux downloads are available from the INFORMANT listing in RykerSoft and the public `informant-v1.4.17` release. Packaged desktop users do not need a separate Node.js installation.
 
 ## Requirements
 Notes, bookmarks, portable project exchange, and System/Piper TTS need no provider account. Public users bring their own provider keys. Family and friends receive Pro only after an administrator grants `com.rykersoft.informant` to their authenticated RykerSoft UID; INFORMANT then loads only that package's keys into memory for the signed-in session. No reusable unlock code or global family role is used. Legacy password users can link Google without changing their Firebase UID or entitlement data.

@@ -1,5 +1,15 @@
 # Release notes
 
+## v1.4.17 — Android, Windows and Linux
+
+- Add Story Engine text-to-speech and make it the default TTS engine for RykerSoft Pro accounts (loaded automatically in session memory via RykerSoft Hub, with personal connection code override, voice/delivery picker, and instant voice sample preview)
+- Switch transcripts to a TTS-optimized sentence view when TTS mode is enabled, ignoring timestamps, merging mid-sentence caption line breaks, and splitting cleanly on sentences, colons, and semicolons
+- Buffer three TTS sections ahead of playback with no added inter-clip pause
+- Add first-class audio support for audio URLs and local file uploads with an in-app audio player and timestamped transcription
+- Add Library multi-select, a dedicated project creation dialog, and icon-only Reader Queue and Settings header controls
+- Harden YouTube transcript and article retrieval with multi-tier and direct Innertube fallbacks
+- Preserve existing saved libraries, projects, and the Android signing identity (versionCode 34)
+
 ## v1.4.13 — Android, Windows and Linux
 
 - Keep the article header word count and reading-time estimate in sync with the current body after re-scraping previously saved articles
