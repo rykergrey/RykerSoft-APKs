@@ -1,5 +1,16 @@
 # Release notes
 
+## v1.4.18 — Android, Windows and Linux
+
+- Add a new **Listen / Podcast** tab with multi-tab source selection (article, transcript, chat, notes, bookmarks, comments, summary, and any custom AI action tab), six built-in show presets (Science Radio, Deep Dive Duo, Roast & Satire, Roundtable, Documentary, Quick Brief), and a natural-language custom episode builder with saveable presets
+- Integrate Story Engine's multi-voice actor directory, per-line expressive deliveries, inline pause tags, instant voice previews, on-demand Voice Designer, and optional Story Engine ghostwriter writing
+- Stream podcast episodes progressively: playback begins as soon as the opening section is ready while buffering up to 3 sections ahead, with an interactive auto-scrolling read-along transcript and one-tap **Download MP3** export
+- Add a bottom **Listener Call-In / Follow-Up Q&A** bar that answers questions in character as a caller/listener message using the same show settings and cast
+- Add true Android background audio playback via a native `mediaPlayback` Foreground Service with lock-screen MediaSession controls, audio focus, wake lock, and headphone-disconnect pause, plus Web/Desktop MediaSession controls
+- Move **Send to reader** off the tab bar into the long-press / right-click tab context menu (with Send to reader, Queue for reader, Reader queue, Listen / Podcast, Copy content, and Close tab) so the tab bar stays focused on tabs
+- Add live collaborative session sharing via link for any standalone item or project using Google Sign-In, with real-time Firestore sync across tabs, notes, chats, transcripts, and podcasts
+- Preserve existing saved libraries, projects, and the Android signing identity (versionCode 35)
+
 ## v1.4.17 — Android, Windows and Linux
 
 - Add Story Engine text-to-speech and make it the default TTS engine for RykerSoft Pro accounts (loaded automatically in session memory via RykerSoft Hub, with personal connection code override, voice/delivery picker, and instant voice sample preview)
