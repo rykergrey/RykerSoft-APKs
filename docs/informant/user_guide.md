@@ -25,14 +25,14 @@ Research workspace for YouTube videos, articles, and Reddit posts — saved as i
 
 ### Desktop downloads and storage
 
-The latest packaged Windows and Linux editions are **1.4.13**, alongside Android **1.4.13 / versionCode 30**. Download the appropriate desktop file from INFORMANT's RykerSoft listing or the public [1.4.13 release](https://github.com/rykergrey/RykerSoft-APKs/releases/tag/informant-v1.4.13).
+The latest packaged Windows and Linux editions are **1.4.19**, alongside Android **1.4.19 / versionCode 36**. Download the appropriate desktop file from INFORMANT's RykerSoft listing or the public [1.4.19 release](https://github.com/rykergrey/RykerSoft-APKs/releases/tag/informant-v1.4.19).
 
-- **Windows x64:** keep the portable `.exe` in a writable folder and open it. The app runtime is included; no separate Node.js installation is needed.
+- **Windows x64:** run the Setup installer (`INFORMANT-Setup-1.4.19.exe`) to install INFORMANT with Start Menu / Desktop shortcuts and built-in automatic updates. The app runtime is included; no separate Node.js installation is needed.
 - **Linux x64:** make the AppImage executable in your file manager and open it, or extract the `tar.gz` bundle and run its `informant` executable. The runtime is included; no separate Node.js installation is needed.
 
-Close INFORMANT normally before updating. Windows portable library files remain in the portable folder; preserve `informant.db`, any SQLite sidecars, and `projects/`. If moving the executable, move the library files with it. New Linux libraries normally live in `~/.config/informant/`, separate from the downloaded application; keep that profile when replacing the app. An existing adjacent `informant.db` or legacy `supertube.db` continues using its original location.
+Close INFORMANT normally before updating manually. Installed Windows libraries live in `%APPDATA%\INFORMANT`, separate from the application binaries; on first launch, any legacy Windows portable library (`informant.db` / `supertube.db` and `projects/`) found in your `Downloads` folder is automatically copied there without deleting the original files. New Linux libraries normally live in `~/.config/informant/`, separate from the downloaded application; keep that profile when replacing the app. On either desktop OS, an existing adjacent `informant.db` or legacy `supertube.db` continues using its original location.
 
-Keep the separate application profile when updating so browser-based settings and local queues remain available, along with the Windows portable library folder or Linux data folder. For a backup, export items/projects inside INFORMANT, or close the app normally and copy the full data folder, including any SQLite sidecars still present. Reopen the updated app and check the saved library before removing an older app folder.
+Keep the application data profile when updating so browser-based settings, saved libraries, and local queues remain available. For a backup, export items/projects inside INFORMANT, or close the app normally and copy the full data folder, including any SQLite sidecars still present. Reopen the updated app and check the saved library before removing an older app folder.
 
 ## 2. Working with a video
 

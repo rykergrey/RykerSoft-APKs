@@ -46,11 +46,11 @@ Items marked * require administrator-granted RykerSoft Pro access for this packa
 * **Family-and-friends Pro access** — After an administrator grants INFORMANT to a specific RykerSoft UID, the app loads its package-scoped Story Engine, Gemini, OpenAI, YouTube, transcript, Webshare, and ElevenLabs credentials for that signed-in session, and defaults text-to-speech to Story Engine
 
 ## Platforms
-- **Android 1.4.18 (versionCode 35)** — Capacitor build; IndexedDB on device; native share & deep-link import; background Foreground Service media playback; Story Engine / ElevenLabs / Piper / Android TextToSpeech
-- **Windows 1.4.18 (x64)** — Portable executable with the app runtime included; projects as JSON and artifacts in SQLite (`informant.db`)
-- **Linux 1.4.18 (x64)** — AppImage or `tar.gz` bundle with persistent local storage and the app runtime included
+- **Android 1.4.19 (versionCode 36)** — Capacitor build; IndexedDB on device; native share & deep-link import; background Foreground Service media playback; Story Engine / ElevenLabs / Piper / Android TextToSpeech
+- **Windows 1.4.19 (x64)** — NSIS Setup installer (`INFORMANT-Setup-1.4.19.exe`) with built-in auto-updates, standard `%APPDATA%\INFORMANT` storage, automatic migration of legacy portable `Downloads` libraries, and the app runtime included; projects as JSON and artifacts in SQLite (`informant.db`)
+- **Linux 1.4.19 (x64)** — AppImage or `tar.gz` bundle with persistent local storage and the app runtime included
 
-Windows and Linux downloads are available from the INFORMANT listing in RykerSoft and the public `informant-v1.4.18` release. Packaged desktop users do not need a separate Node.js installation.
+Windows and Linux downloads are available from the INFORMANT listing in RykerSoft and the public `informant-v1.4.19` release. Packaged desktop users do not need a separate Node.js installation.
 
 ## Requirements
 Notes, bookmarks, portable project exchange, and System/Piper TTS need no provider account. Public users bring their own provider keys. Family and friends receive Pro only after an administrator grants `com.rykersoft.informant` to their authenticated RykerSoft UID; INFORMANT then loads only that package's keys into memory for the signed-in session. No reusable unlock code or global family role is used. Legacy password users can link Google without changing their Firebase UID or entitlement data.

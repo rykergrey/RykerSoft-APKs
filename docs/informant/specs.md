@@ -3,9 +3,9 @@
 ## Package
 - **App name:** INFORMANT
 - **Android package ID:** `com.rykersoft.informant`
-- **Current Android version:** 1.4.13 (versionCode 30)
-- **Published Windows download:** 1.4.13 (x64 portable)
-- **Published Linux downloads:** 1.4.13 (x64 AppImage and `tar.gz`)
+- **Current Android version:** 1.4.19 (versionCode 36)
+- **Published Windows download:** 1.4.19 (x64 NSIS Setup installer with built-in auto-updater)
+- **Published Linux downloads:** 1.4.19 (x64 AppImage and `tar.gz`)
 
 ## Platforms
 | Platform | Stack | Storage |
@@ -18,7 +18,7 @@
 - **Android:** minSdk 24, targetSdk/compileSdk 36; release builds need `android/keystore.properties`
 - **Packaged desktop:** Windows or Linux x64; Electron and its Node runtime are included, so end users do not need to install Node.js separately
 - **Development only:** Node.js is required to run or build the application from source
-- **Optional APIs:** Gemini, OpenAI Responses/Models APIs, YouTube Data API, YouTube Transcript API, ElevenLabs
+- **Optional APIs:** Gemini, OpenAI Responses/Models APIs, YouTube Data API, YouTube Transcript API, ElevenLabs, Story Engine (`voicehouseConnection`)
 - **Pro unlock:** Google authentication uses the named RykerSoft hub Firebase app (`rykersoft-abe84`); Android uses native Credential Manager, web uses Firebase popup auth, and packaged Electron uses a temporary loopback helper in the system browser
 - **Provider access:** Public users bring their own keys. Family-and-friends Pro is an administrator-managed Boolean grant at `users/{hubUid}/entitlements/apps` for the exact package `com.rykersoft.informant`; there is no reusable unlock code or global family role
 - **Provider security:** Manual keys remain local and take priority. An entitled account may read only `providerKeys/com.rykersoft.informant`; those keys are loaded into process memory for the signed-in session, cleared on sign-out, and never embedded in distributable artifacts
@@ -30,8 +30,8 @@
 
 ## Desktop storage
 
-- Windows portable libraries stay beside the executable in its portable folder. Keep `informant.db`, any remaining SQLite sidecars, and `projects/` when updating or moving the app.
-- New Linux installations use the standard application data directory, normally `~/.config/informant/`. An existing adjacent `informant.db` or legacy `supertube.db`, or an explicitly selected portable/data directory, retains its original location.
+- Installed Windows builds store library files (`informant.db` and `projects/`) in `%APPDATA%\INFORMANT` and include a built-in auto-updater. On first launch, any legacy Windows portable library found in `Downloads` (`informant.db` / `supertube.db` and `projects/`) is copied non-destructively into `%APPDATA%\INFORMANT`.
+- New Linux installations use the standard application data directory, normally `~/.config/informant/`. On either desktop OS, an existing adjacent `informant.db` or legacy `supertube.db`, or an explicitly selected data directory, retains its original location.
 - The app profile also retains browser-based settings and local queues. Close INFORMANT normally before copying a data folder; item/project JSON exports provide a separate way to carry saved content between devices.
 
 ## Direct reader sending
@@ -61,6 +61,6 @@
 
 ## Distribution
 - RykerSoft hub installs the signed APK from `rykergrey/RykerSoft-APKs` releases (`informant-v<version>`)
-- Windows portable and Linux AppImage / `tar.gz` downloads share the public `informant-v1.4.13` release; the hub catalog exposes the Windows and Linux download choices
+- Windows Setup installer (`INFORMANT-Setup-1.4.19.exe`) and Linux AppImage / `tar.gz` downloads share the public `informant-v1.4.19` release; the hub catalog exposes the Windows and Linux download choices
 - Hub docs are served from `RykerSoft-APKs/docs/informant/`
 - Hub gallery screenshots live in `rykergrey/RykerSoft` → `screenshots/informant/`

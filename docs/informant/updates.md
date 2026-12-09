@@ -1,5 +1,13 @@
 # Release notes
 
+## v1.4.19 — Android, Windows and Linux
+
+- Replace the Windows portable executable with an NSIS **Windows Setup installer** (`INFORMANT-Setup-1.4.19.exe`) with Start Menu and Desktop shortcuts, standard `%APPDATA%\INFORMANT` library storage, automatic one-time non-destructive migration of existing portable libraries from `Downloads`, and a built-in desktop **auto-updater**
+- Overhaul the interface app-wide to the **Dossier Wire** design system with refined typography, contrast, and polish across tabs, cards, editors, and settings
+- Fix **find-in-tab** search highlighting and navigation across transcripts, notes, comments, rich-text editors, AI actions, and project multi-video panels
+- Sync Story Engine connection credentials automatically via RykerSoft Pro access (`providerKeys/com.rykersoft.informant`)
+- Preserve existing saved libraries, projects, and the Android signing identity (versionCode 36)
+
 ## v1.4.18 — Android, Windows and Linux
 
 - Add a new **Listen / Podcast** tab with multi-tab source selection (article, transcript, chat, notes, bookmarks, comments, summary, and any custom AI action tab), six built-in show presets (Science Radio, Deep Dive Duo, Roast & Satire, Roundtable, Documentary, Quick Brief), and a natural-language custom episode builder with saveable presets
