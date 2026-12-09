@@ -1,5 +1,10 @@
 # Release notes
 
+## v1.5.1 — Android, Windows and Linux
+
+- ScribeHouse is now the default speech-to-text engine for voice memos, audio imports, and local videos, with automatic fallback to Groq Whisper and VPS Whisper
+- ScribeHouse credentials sync automatically through RykerSoft Pro access, with personal endpoint and key settings in Settings
+
 ## v1.5.0 — Android, Windows and Linux
 
 - Add **Unified Full-Text Artifact Search** (`Ctrl+Shift+F` / Deep Search) across transcripts, notes, bookmarks, AI analyses, chats, and comments with exact timestamp/quote deep-links, plus zero-cost local **Semantic Retrieval** and a collapsible **Related in Archive** rail

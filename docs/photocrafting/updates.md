@@ -1,5 +1,10 @@
 # Photocraft.ing Updates
 
+## v1.0.4
+
+- ScribeHouse is now the default speech-to-text engine for voice prompts in chat and Action Builder, with automatic fallback to Groq and OpenAI
+- ScribeHouse credentials sync automatically with RykerSoft Pro access, with personal overrides in Settings
+
 ## v1.0.3
 
 - Now on Linux, and the Windows build is up to date

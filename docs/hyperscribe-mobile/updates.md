@@ -1,3 +1,7 @@
+## 2.25.0 · 2026-12-09
+- ScribeHouse is now the default speech-to-text engine, with automatic fallback to Groq Whisper when ScribeHouse is unavailable
+- Story Engine and ScribeHouse settings sync automatically with RykerSoft Pro access, with personal overrides in Settings
+
 ## 2.24.0 · 2026-12-07
 - Sync now includes text replacement rules by default alongside saved Inbox, Actions, and Calendar views, custom search providers, custom instruction harnesses, action categories, and favorites across Desktop and Mobile
 - Calendar reminders now inherit tags from their originating Inbox items, and editing tags on a reminder syncs those tags back to the original Inbox item

@@ -1,5 +1,11 @@
 # Hyperscribe Desktop updates
 
+## v2.4.71 — 2026-12-09
+
+- ScribeHouse is now the default speech-to-text engine, with automatic fallback to Groq Whisper when ScribeHouse is unavailable.
+- Story Engine and ScribeHouse settings sync automatically with RykerSoft Pro access, with personal overrides in Settings.
+- The recording popup remembers a single Inbox append target across sessions, and Calendar list rows are cleaner.
+
 ## v2.4.38 — 2026-11-11
 
 - A new Console look shared with Hyperscribe Mobile, with Roboto and JetBrains Mono built in. Console Light is the light version; earlier themes stay available in Settings > UI.

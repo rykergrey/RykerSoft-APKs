@@ -1,5 +1,12 @@
 # yoink. Release Updates
 
+## 0.1.33
+
+- ScribeHouse is now the default speech-to-text engine for transcription, with automatic fallback to Groq Whisper and RykerSoft Pro sync.
+- Redesigned desktop Studio console with a dense clip ledger, command banks, precision canvas trim roller, timeline drag-create, quick markers, and arrow-key edit-point snapping.
+- Automatic background 720p editing proxies on drop and import with visual auto-bypass, keeping full-quality originals untouched.
+- Restored DLSS 5 neural rendering with synchronized playhead and mute controls across the player and Studio.
+
 ## 0.1.27
 
 - Move mobile Library status, media type, and sort controls into one title bar filter button, removing the bottom filter strip and Library heading.

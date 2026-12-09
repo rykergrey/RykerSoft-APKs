@@ -1,5 +1,10 @@
 # Updates
 
+## 1.2.0 — December 9, 2026 (Android code 4)
+
+- ScribeHouse is now the default speech-to-text engine for spoken answers and deck questions, with automatic fallback to Groq.
+- ScribeHouse credentials sync automatically with RykerSoft Pro access, with personal overrides in Settings.
+
 ## 1.1.0 — October 10, 2026 (Android code 3)
 
 - Google sign-in for the RykerSoft account and Field Recorder Pro access.

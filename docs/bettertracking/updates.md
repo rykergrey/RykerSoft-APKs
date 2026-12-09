@@ -1,5 +1,11 @@
 # Release notes
 
+## v1.16.0 — December 9, 2026
+
+- ScribeHouse is now the default speech-to-text engine for voice logging and dictation, with automatic fallback to Groq and OpenAI
+- ScribeHouse credentials sync automatically with RykerSoft Pro access, with personal overrides in Profile settings
+- Android versionCode 32, Windows x64 portable, and Linux x64 AppImage.
+
 ## v1.15.0 — November 10, 2026
 
 - Chat journal proposals offer **Log**, **Tray** and Cancel. Log and Tray apply in place without the impact tally; the card changes to “Logged to …” or “Added to tray”

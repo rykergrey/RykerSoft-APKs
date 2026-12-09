@@ -1,5 +1,9 @@
 # Release Updates & History
 
+## v1.5.1 (Version Code 29) - December 9th, 2026
+- Administration now includes Story Engine connection code and ScribeHouse URL and API key fields for Hyperscribe and INFORMANT.
+- Existing custom provider fields are kept intact when updated credential lists sync.
+
 ## v1.5.0 (Version Code 28) - November 17th, 2026
 - A redesigned hub: catalog, app page and settings, matching the catalog at rykersoft.rykergrey.com.
 - "Latest release" sorts by release date, and the system filter starts on All.

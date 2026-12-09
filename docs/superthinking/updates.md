@@ -1,5 +1,11 @@
 # Release notes
 
+## v2.3.6 (Android, Windows, Linux)
+- Story Engine text-to-speech is now supported for reading notes and actions aloud.
+- ScribeHouse is now the default speech-to-text engine for dictation and audio/video transcription, with automatic fallback to Groq and OpenAI.
+- Story Engine and ScribeHouse settings sync automatically with RykerSoft Pro access, with personal overrides in Settings.
+- Smoother mobile scrolling controls with deliberate pull-to-reveal motion.
+
 ## v2.3.3 (Android, Windows, Linux)
 - Windows and Linux builds updated to 2.3.3, with every change since 2.2.11.
 - Remove the unused top padding from maximized cards when the app header collapses.

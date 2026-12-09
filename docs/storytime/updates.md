@@ -1,5 +1,11 @@
 # Storytime Updates
 
+## v1.9.1 — Android, Windows and Linux
+
+- Actor clip transcription now uses ScribeHouse first, with automatic fallback to Groq and OpenAI
+- ScribeHouse credentials sync automatically with RykerSoft Pro access, with personal overrides in Settings
+- Windows and Linux builds are now up to date with 1.9.1, including Story Engine narration, bookmarks, and Saved items
+
 ## v1.8.1 — Android
 
 - Bookmark a spot in a Bedtime story and resume at the same point in the recording
