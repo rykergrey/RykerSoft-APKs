@@ -1,5 +1,18 @@
 # Release notes
 
+## v1.5.0 — Android, Windows and Linux
+
+- Add **Unified Full-Text Artifact Search** (`Ctrl+Shift+F` / Deep Search) across transcripts, notes, bookmarks, AI analyses, chats, and comments with exact timestamp/quote deep-links, plus zero-cost local **Semantic Retrieval** and a collapsible **Related in Archive** rail
+- Add a first-class **Claims** tab for single items (extract atomic facts/stats/predictions with clickable citations and run one-click grounded verification) and a **Project Claims Matrix** comparing Consensus vs. Contradictions across sources
+- Expand the **Audio & Podcast Studio** with a **Project-Wide Multi-Source Podcast** tab, **Recurring Scheduled Shows** (topic/keyword filters, rolling lookback windows, uncovered-only deduplication, cadence scheduling, and Briefing Queue continuous playback), and **One-Tap Voice Memo** recording inside the `+` Capture Sheet
+- Upgrade AI Chat and AI Actions to **real-time SSE text streaming** with a **Stop** control and live **Context Token Budget** telemetry, plus progressive low-latency **ElevenLabs audio streaming**
+- Capture compact medium-resolution **still-frame keyframes** (max 640px JPEG) automatically on video bookmarks with click-to-lightbox preview
+- Add **Local Document & Media Ingestion** (offline PDF, EPUB, Markdown/TXT, Quick Text Clips, and Local Video files with HTTP Range playback and transcription)
+- Add a zero-OAuth **RSS & YouTube Channel Wire** (paste any YouTube video, `@handle`, or RSS URL, or tap Follow on a video to review and import or auto-import new dispatches)
+- Include a cross-browser **Chrome / Edge / Firefox MV3 Extension** (`browser-extension/`) for one-click rendered DOM and selection capture to local INFORMANT
+- Add **Markdown Vault Export (`.zip`)** for Obsidian/Logseq inside the existing item and project export dialogs (YAML frontmatter, `?t=` timestamp deep-links, embedded bookmark keyframes, Claims tables, Mermaid mind maps, and project `_Index.md` MOC)
+- Preserve existing saved libraries, projects, and the Android signing identity (versionCode 37)
+
 ## v1.4.19 — Android, Windows and Linux
 
 - Replace the Windows portable executable with an NSIS **Windows Setup installer** (`INFORMANT-Setup-1.4.19.exe`) with Start Menu and Desktop shortcuts, standard `%APPDATA%\INFORMANT` library storage, automatic one-time non-destructive migration of existing portable libraries from `Downloads`, and a built-in desktop **auto-updater**

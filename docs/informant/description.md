@@ -22,7 +22,11 @@ Local workspace for researching YouTube videos, articles, and Reddit posts. Impo
 - Compact text-to-speech mode on any tab including AI action results (Story Engine, ElevenLabs, offline Piper TTS, or System TTS) with stable section fencing, 3-section look-ahead buffering, prev/next, and long-press clip options
 - Transcript TTS switches to a clean sentence view that omits spoken timestamps and splits by sentence, colon, and semicolon instead of raw caption lines
 - Segmented TTS generation with caching — first section plays quickly; unchanged text replays from cache; status colors stay applied while TTS mode is open
-- **Listen / Podcast tab** — turn any combination of article, transcript, chat, notes, bookmarks, summary, and custom AI action tabs into a multi-host or solo podcast episode using built-in presets (Science Radio, Deep Dive Duo, Roast & Satire, Roundtable, Documentary, Quick Brief) or natural-language custom directions, with Story Engine multi-voice casting, progressive start with 3-section lookahead buffering, read-along transcript, background playback on Android, MP3 export, and listener call-in follow-up Q&A
+- **Listen / Podcast Studio & Recurring Shows** — turn any item or multi-source project into a multi-host podcast episode using built-in presets or custom directions, schedule recurring shows filtered by topic/keywords and rolling windows (with uncovered-only deduplication and continuous Briefing Queue playback), and record one-tap Voice Memos directly from the `+` Capture Sheet
+- **Unified Deep Search & Semantic Retrieval** — search across all stored transcripts, notes, bookmarks, AI analyses, chats, and comments (`Ctrl+Shift+F`) with exact timestamp/quote deep links and zero-cost local conceptual matching, plus a collapsible Related in Archive rail
+- **Claims & Grounded Verification** — extract atomic claims with clickable timestamps/quotes on any item or compare Consensus vs. Contradictions across project sources with one-click web-grounded verification
+- **Real-time Streaming & Keyframes** — stream Gemini/OpenAI chat and AI action tokens live with Stop controls and Context Token Budget telemetry, stream ElevenLabs TTS audio progressively, and capture compact video bookmark keyframe stills (max 640px JPEG)
+- **Local Docs, RSS/YouTube Wire, Browser Extension & Markdown Vault Export** — import offline PDFs, EPUBs, Markdown/TXT, Quick Clips, and local video files; follow RSS feeds or YouTube channels (even by pasting a video link) with optional auto-import; capture rendered pages from Chrome/Edge/Firefox; and export Obsidian/Logseq Markdown Vault `.zip` archives
 - **Live collaborative session sharing** — share any item or project as a link so collaborators signed in with Google can open and edit tabs, transcripts, chats, notes, and podcasts together in real time
 - Export/import portable RykerSoft project JSON with selectable resources and tabs, normalized for cross-app use while preserving INFORMANT restoration data
 - Save a single video/article as its own INFORMANT JSON (pick which tabs to include) and import it into any other project
@@ -46,11 +50,11 @@ Items marked * require administrator-granted RykerSoft Pro access for this packa
 * **Family-and-friends Pro access** — After an administrator grants INFORMANT to a specific RykerSoft UID, the app loads its package-scoped Story Engine, Gemini, OpenAI, YouTube, transcript, Webshare, and ElevenLabs credentials for that signed-in session, and defaults text-to-speech to Story Engine
 
 ## Platforms
-- **Android 1.4.19 (versionCode 36)** — Capacitor build; IndexedDB on device; native share & deep-link import; background Foreground Service media playback; Story Engine / ElevenLabs / Piper / Android TextToSpeech
-- **Windows 1.4.19 (x64)** — NSIS Setup installer (`INFORMANT-Setup-1.4.19.exe`) with built-in auto-updates, standard `%APPDATA%\INFORMANT` storage, automatic migration of legacy portable `Downloads` libraries, and the app runtime included; projects as JSON and artifacts in SQLite (`informant.db`)
-- **Linux 1.4.19 (x64)** — AppImage or `tar.gz` bundle with persistent local storage and the app runtime included
+- **Android 1.5.0 (versionCode 37)** — Capacitor build; IndexedDB on device; native share & deep-link import; background Foreground Service media playback; Story Engine / ElevenLabs / Piper / Android TextToSpeech
+- **Windows 1.5.0 (x64)** — NSIS Setup installer (`INFORMANT-Setup-1.5.0.exe`) with built-in auto-updates, standard `%APPDATA%\INFORMANT` storage, automatic migration of legacy portable `Downloads` libraries, and the app runtime included; projects as JSON and artifacts in SQLite (`informant.db`)
+- **Linux 1.5.0 (x64)** — AppImage or `tar.gz` bundle with persistent local storage and the app runtime included
 
-Windows and Linux downloads are available from the INFORMANT listing in RykerSoft and the public `informant-v1.4.19` release. Packaged desktop users do not need a separate Node.js installation.
+Windows and Linux downloads are available from the INFORMANT listing in RykerSoft and the public `informant-v1.5.0` release. Packaged desktop users do not need a separate Node.js installation.
 
 ## Requirements
 Notes, bookmarks, portable project exchange, and System/Piper TTS need no provider account. Public users bring their own provider keys. Family and friends receive Pro only after an administrator grants `com.rykersoft.informant` to their authenticated RykerSoft UID; INFORMANT then loads only that package's keys into memory for the signed-in session. No reusable unlock code or global family role is used. Legacy password users can link Google without changing their Firebase UID or entitlement data.

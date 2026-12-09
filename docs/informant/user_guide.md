@@ -25,9 +25,9 @@ Research workspace for YouTube videos, articles, and Reddit posts — saved as i
 
 ### Desktop downloads and storage
 
-The latest packaged Windows and Linux editions are **1.4.19**, alongside Android **1.4.19 / versionCode 36**. Download the appropriate desktop file from INFORMANT's RykerSoft listing or the public [1.4.19 release](https://github.com/rykergrey/RykerSoft-APKs/releases/tag/informant-v1.4.19).
+The latest packaged Windows and Linux editions are **1.5.0**, alongside Android **1.5.0 / versionCode 37**. Download the appropriate desktop file from INFORMANT's RykerSoft listing or the public [1.5.0 release](https://github.com/rykergrey/RykerSoft-APKs/releases/tag/informant-v1.5.0).
 
-- **Windows x64:** run the Setup installer (`INFORMANT-Setup-1.4.19.exe`) to install INFORMANT with Start Menu / Desktop shortcuts and built-in automatic updates. The app runtime is included; no separate Node.js installation is needed.
+- **Windows x64:** run the Setup installer (`INFORMANT-Setup-1.5.0.exe`) to install INFORMANT with Start Menu / Desktop shortcuts and built-in automatic updates. The app runtime is included; no separate Node.js installation is needed.
 - **Linux x64:** make the AppImage executable in your file manager and open it, or extract the `tar.gz` bundle and run its `informant` executable. The runtime is included; no separate Node.js installation is needed.
 
 Close INFORMANT normally before updating manually. Installed Windows libraries live in `%APPDATA%\INFORMANT`, separate from the application binaries; on first launch, any legacy Windows portable library (`informant.db` / `supertube.db` and `projects/`) found in your `Downloads` folder is automatically copied there without deleting the original files. New Linux libraries normally live in `~/.config/informant/`, separate from the downloaded application; keep that profile when replacing the app. On either desktop OS, an existing adjacent `informant.db` or legacy `supertube.db` continues using its original location.

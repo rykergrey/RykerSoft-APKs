@@ -3,9 +3,9 @@
 ## Package
 - **App name:** INFORMANT
 - **Android package ID:** `com.rykersoft.informant`
-- **Current Android version:** 1.4.19 (versionCode 36)
-- **Published Windows download:** 1.4.19 (x64 NSIS Setup installer with built-in auto-updater)
-- **Published Linux downloads:** 1.4.19 (x64 AppImage and `tar.gz`)
+- **Current Android version:** 1.5.0 (versionCode 37)
+- **Published Windows download:** 1.5.0 (x64 NSIS Setup installer with built-in auto-updater)
+- **Published Linux downloads:** 1.5.0 (x64 AppImage and `tar.gz`)
 
 ## Platforms
 | Platform | Stack | Storage |
@@ -61,6 +61,6 @@
 
 ## Distribution
 - RykerSoft hub installs the signed APK from `rykergrey/RykerSoft-APKs` releases (`informant-v<version>`)
-- Windows Setup installer (`INFORMANT-Setup-1.4.19.exe`) and Linux AppImage / `tar.gz` downloads share the public `informant-v1.4.19` release; the hub catalog exposes the Windows and Linux download choices
+- Windows Setup installer (`INFORMANT-Setup-1.5.0.exe`) and Linux AppImage / `tar.gz` downloads share the public `informant-v1.5.0` release; the hub catalog exposes the Windows and Linux download choices
 - Hub docs are served from `RykerSoft-APKs/docs/informant/`
 - Hub gallery screenshots live in `rykergrey/RykerSoft` → `screenshots/informant/`
