@@ -1,5 +1,14 @@
 # Release notes
 
+## v1.5.4 — Android, Windows and Linux
+
+- Add **Fullscreen Multi-Pane Tiling Workspace** mode on desktop: toggle edge-to-edge workspace view from any expanded item to view and arrange multiple tabs side-by-side with draggable split/swap/dock tiles, adjustable resize gutters, pane zooming, `+ Pane` picker, and layout presets (`Research Desk`, `2-Column`, `3-Column`, `2×2 Grid`)
+- Allow **clicking outside** the centered expanded video/article view and pressing **Escape** to close it cleanly
+- Redesign **Video Bookmarks** into larger full-width keyframe cards with overlaid timestamps, actions, and multi-line excerpts (replacing single-line truncation)
+- Make timestamp references clickable inside **Listen / Podcast** transcripts (single-item, project podcast, and shows script previews) to pause podcast audio and jump straight to that moment in the video
+- Refine **Claims** tab layout and iconography: move TTS + Copy MD up to the top-right row, switch the Claims tab to icon-only, use a checkbox icon for Verify, and rename the external verifier button to **Research** with a globe icon
+- Preserve existing saved libraries, projects, and the Android signing identity (versionCode 41)
+
 ## v1.5.3 — Android, Windows and Linux
 
 - Add a dedicated **Search** button next to **Verify** on every claim card in **Claims** and every topic in the **Project Claims Matrix**, opening the **External Search Verifier** pre-filled with the claim and `"please verify these claims"` preset so you can manually check claims across any single or multiple search engines
