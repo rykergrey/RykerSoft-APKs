@@ -3,9 +3,9 @@
 ## Package
 - **App name:** INFORMANT
 - **Android package ID:** `com.rykersoft.informant`
-- **Current Android version:** 1.5.4 (versionCode 41)
+- **Current Android version:** 1.5.5 (versionCode 42)
 - **Published Windows download:** 1.5.4 (x64 NSIS Setup installer with built-in auto-updater)
-- **Published Linux downloads:** 1.5.4 (x64 AppImage and `tar.gz`)
+- **Published Linux downloads:** 1.5.5 (x64 AppImage and `tar.gz`)
 
 ## Platforms
 | Platform | Stack | Storage |
@@ -18,7 +18,8 @@
 - **Android:** minSdk 24, targetSdk/compileSdk 36; release builds need `android/keystore.properties`
 - **Packaged desktop:** Windows or Linux x64; Electron and its Node runtime are included, so end users do not need to install Node.js separately
 - **Development only:** Node.js is required to run or build the application from source
-- **Optional APIs:** Gemini, OpenAI Responses/Models APIs, YouTube Data API, YouTube Transcript API, ElevenLabs, Story Engine (`voicehouseConnection`)
+- **Optional APIs:** Gemini, OpenAI Responses/Models APIs, YouTube Data API, YouTube Transcript API, ElevenLabs, Story Engine (`voicehouseConnection`), ScribeHouse (`scribehouseUrl` / optional `scribehouseApiKey`)
+- **Cloud Sync:** Optional per-user cross-device sync over Firebase Firestore (`users/{uid}/informantSync`, `informantItems`, `informantProjects`, `informantWire`) gated to the signed-in Google account owner; uses delta cursors, on-demand artifact hydration, and gzip compression for large payloads
 - **Pro unlock:** Google authentication uses the named RykerSoft hub Firebase app (`rykersoft-abe84`); Android uses native Credential Manager, web uses Firebase popup auth, and packaged Electron uses a temporary loopback helper in the system browser
 - **Provider access:** Public users bring their own keys. Family-and-friends Pro is an administrator-managed Boolean grant at `users/{hubUid}/entitlements/apps` for the exact package `com.rykersoft.informant`; there is no reusable unlock code or global family role
 - **Provider security:** Manual keys remain local and take priority. An entitled account may read only `providerKeys/com.rykersoft.informant`; those keys are loaded into process memory for the signed-in session, cleared on sign-out, and never embedded in distributable artifacts
@@ -61,6 +62,6 @@
 
 ## Distribution
 - RykerSoft hub installs the signed APK from `rykergrey/RykerSoft-APKs` releases (`informant-v<version>`)
-- Windows Setup installer (`INFORMANT-Setup-1.5.4.exe`) and Linux AppImage / `tar.gz` downloads share the public `informant-v1.5.4` release; the hub catalog exposes the Windows and Linux download choices
+- Linux AppImage / `tar.gz` downloads share the public `informant-v1.5.5` release alongside the signed Android APK; the Windows Setup installer (`INFORMANT-Setup-1.5.4.exe`) stays on `informant-v1.5.4` until updated on Windows
 - Hub docs are served from `RykerSoft-APKs/docs/informant/`
 - Hub gallery screenshots live in `rykergrey/RykerSoft` → `screenshots/informant/`

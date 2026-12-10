@@ -1,5 +1,13 @@
 # Release notes
 
+## v1.5.5 — Android and Linux
+
+- Add **Google Account Cloud Sync** across devices: sign in once with your Google account to automatically restore and live-sync your Library, Projects, Notes, Bookmarks, Transcripts, AI Analyses, Claims, Chats, Comments, Podcast Shows, custom AI Actions, Model assignments, and App Settings across all your devices
+- Sync **the Wire** end-to-end across devices: subscribed RSS feeds, YouTube channels, playlists, auto-import rules, and imported or dismissed item states stay consistent everywhere
+- Unify **RykerSoft Account, Pro & Cloud Sync** in Settings with live sync status, synced Library/Project/Wire counts, and a manual **Sync now** control
+- Make **Listen / Podcast** and **TTS** speak video/audio timestamp references naturally (e.g. `"At 2 minutes and 30 seconds, he says…"` or `"from 2 minutes and 30 seconds to 3 minutes and 15 seconds"`) instead of reading bare numeric timestamps verbatim, while keeping clickable timestamps in the on-screen transcript and leaving clock times (`3:30 PM`) untouched
+- Preserve existing saved libraries, projects, and the Android signing identity (versionCode 42); the Windows installer remains at v1.5.4 until packaged on Windows
+
 ## v1.5.4 — Android, Windows and Linux
 
 - Add **Fullscreen Multi-Pane Tiling Workspace** mode on desktop: toggle edge-to-edge workspace view from any expanded item to view and arrange multiple tabs side-by-side with draggable split/swap/dock tiles, adjustable resize gutters, pane zooming, `+ Pane` picker, and layout presets (`Research Desk`, `2-Column`, `3-Column`, `2×2 Grid`)
