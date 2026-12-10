@@ -1,5 +1,11 @@
 # Release notes
 
+## v1.5.3 — Android, Windows and Linux
+
+- Add a dedicated **Search** button next to **Verify** on every claim card in **Claims** and every topic in the **Project Claims Matrix**, opening the **External Search Verifier** pre-filled with the claim and `"please verify these claims"` preset so you can manually check claims across any single or multiple search engines
+- Add one-click **TTS playback buttons** directly on every **Grounded Verdict** / **Grounded Web Evidence** box, every **Claim / Matrix Topic** card, and every **AI Chat question & answer** bubble, plus full tab-level TTS controls on both Claims tabs
+- Preserve existing saved libraries, projects, and the Android signing identity (versionCode 40)
+
 ## v1.5.2 — Android, Windows and Linux
 
 - Fix **widescreen desktop Article layout** so articles, Reddit threads, and imported documents render full-width with a centered `42rem` editorial reading column, flush action toolbar, and no empty split-pane void
