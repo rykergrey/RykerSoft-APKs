@@ -1,5 +1,13 @@
 # Release notes
 
+## v1.5.2 — Android, Windows and Linux
+
+- Fix **widescreen desktop Article layout** so articles, Reddit threads, and imported documents render full-width with a centered `42rem` editorial reading column, flush action toolbar, and no empty split-pane void
+- Add **dark & light Dossier Wire scrollbars** (`color-scheme` + thin styled scrollbars) across desktop Electron and browsers
+- Unify read-only **YouTube OAuth (`youtube.readonly`)** into the single **RykerSoft Pro Access** Google Sign-In across Electron, Web, and Android — browse and follow **Private**, **Unlisted**, and **Public** YouTube playlists directly from **Wire → My Playlists** (or paste any `youtube.com/playlist?list=...` URL), with optional persistent desktop OAuth refresh tokens in Settings → Keys
+- Clear stale Chromium **Workbox Service Worker** and HTTP caches automatically whenever the desktop app version upgrades
+- Preserve existing saved libraries, projects, and the Android signing identity (versionCode 39)
+
 ## v1.5.1 — Android, Windows and Linux
 
 - ScribeHouse is now the default speech-to-text engine for voice memos, audio imports, and local videos, with automatic fallback to Groq Whisper and VPS Whisper
