@@ -1,3 +1,8 @@
+## 2.26.0 · 2026-12-10
+- Search across Inbox, Actions, Calendar, and Settings now supports `;` to match any term (e.g. `Jim; Tom; Jerry`) and `+` to require all terms in any order (e.g. `Jim + Tom + Jerry`)
+- Unified Inbox item reminders with Calendar & Reminders: the Viewer tab is now Reminders and adding or editing a reminder on an Inbox item creates a Calendar reminder linked to that item, with Inbox badges and the Reminders filter reflecting linked Calendar reminders
+- Any older per-item alerts remain visible with one-tap Move to Calendar or Remove controls
+
 ## 2.25.0 · 2026-12-09
 - ScribeHouse is now the default speech-to-text engine, with automatic fallback to Groq Whisper when ScribeHouse is unavailable
 - Story Engine and ScribeHouse settings sync automatically with RykerSoft Pro access, with personal overrides in Settings

@@ -1,5 +1,10 @@
 # Hyperscribe Desktop updates
 
+## v2.4.72 — 2026-12-10
+
+- Search across Inbox, Actions, Calendar, Chat, Viewer Find, Settings, Shortcut Center, and popups now supports `;` to match any term (e.g. `Jim; Tom; Jerry`) and `+` to require all terms in any order (e.g. `Jim + Tom + Jerry`).
+- Unified Inbox reminders with Calendar & Reminders: adding, editing, or removing reminders from an Inbox item's right-click menu (single or bulk) now uses Calendar reminders linked to that item, and Inbox row badges and the Reminders filter include linked Calendar reminders.
+
 ## v2.4.71 — 2026-12-09
 
 - ScribeHouse is now the default speech-to-text engine, with automatic fallback to Groq Whisper when ScribeHouse is unavailable.
