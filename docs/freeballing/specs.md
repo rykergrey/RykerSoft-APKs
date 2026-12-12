@@ -2,19 +2,21 @@
 
 ## Platform & Requirements
 
-- **Target OS**: Android 7.0+ (API Level 24+ typical Godot export floor); Windows and Linux x86_64
-- **Engine**: Godot 4.7 (Mobile / Vulkan Mobile export)
+- **Target OS**: Android 7.0+ (API Level 24+ typical Godot export floor); Windows x86_64; Linux x86_64
+- **Engine**: Godot 4.7.2 (Mobile / Vulkan Mobile export)
 - **Package ID**: `com.rykersoft.freeballing`
-- **versionCode / versionName**: `46` / `1.0.30`
-- **Architectures**: Android `armeabi-v7a`, `arm64-v8a`; Windows and Linux `x86_64`
-- **Windows packaging**: Portable Godot release EXE with embedded PCK; file/product version `1.0.30.0`
-- **Linux packaging**: x86_64 AppImage and portable tar.gz with embedded game data, version 1.0.30; guest/offline play (Google sign-in is supported on Android and Windows). A compatible graphics driver is required.
+- **versionCode / versionName**: `47` / `2.0.0`
+- **Architectures**: Android `armeabi-v7a`, `arm64-v8a`; Windows `x86_64`; Linux `x86_64`
+- **Windows packaging**: Portable Godot release EXE with embedded PCK; file/product version `2.0.0.0`
+- **Linux packaging**: Portable x86_64 AppImage with embedded PCK
 - **Android release signer SHA-1**: `80BD2A1BBC461F86B50F6C569692A6C7BE010F54`
 - **Android release signer SHA-256**: `AEC0A0690D2D2F288739D41FBF089F776FE5BEE6385033383A4BC1132BF0587E`
 
 ## Architecture
 
-- **Scenes / scripts**: GDScript game board, shooter, pegs, UI home/editor overlays
+- **FreeBall.ing 2.0 Remaster (`scenes/remaster.tscn`)**: Default entry shell featuring 16 authored machines across 3 camera World Scale tiers (`1.00×` / 5 chutes, `0.74×` / 7 chutes, `0.56×` / 9 chutes), deterministic 180 Hz circuit physics with bit-exact Best Shot replay, 6 peg motion types (`spin`, `counter`, `gear`, `orbit`, `beat`, `wave`), 8 animated backlit glowing-paper stage themes, 16 beat-reactive playfield motifs, continuous sub-pixel trajectory preview with first-bounce reflection stub, exponential aim smoothing, Last Ball slow-motion camera & viewfinder, Tour / Encore / Daily Drop / Zen modes, 1P–4P Couch Arcade multiplayer (`SHARED` & `ROUNDS`), and a Collection Cabinet with 6 unlockable ball finishes.
+- **Classic Portal (`scenes/main.tscn`)**: Preserved intact behind the `CLASSIC` button with full Classic campaign/community boards, Firebase rankings, Google sign-in, and the desktop studio level editor.
+- **Scenes / scripts**: GDScript remaster stage/circuit/cabinet/widgets plus Classic game board, shooter, pegs, and UI home/editor overlays
 - **Home UI**: Mobile has independent Home, Community, More, and Profile destinations with saved route state. Home and Community offer a selected-board gallery and a searchable list with real board thumbnails, category/favorites/recent filters, and sorting of loaded entries. The shared thumbnail renderer serializes work, bounds pending requests and its texture cache, and shows an unavailable state when geometry cannot be loaded. AccurateLevelPreview uses a non-playing GameBoard: mobile renders one frozen snapshot per selection; desktop animates unless hidden by an overlay or unfocused. Resizing across the desktop breakpoint preserves board selection, source, loaded community pages, and browse state.
 - **Branding and chrome**: Shared transparent supplied SVG `ArcadeBrand` with layered cyan-and-magenta lettering, mipmapped sampling, and an alpha-silhouette shadow. Mobile Home and gameplay share a 104 px header footprint. Square-corner paper controls and panels use retained shadows; the mobile board has a soft perimeter cast. The mobile surround is a static fill matched to the selected level rail color and excludes the live cabinet. Desktop Home retains the editor `HOME` ambient preset.
 - **Physics**: GodotPhysics2D (ported feel from the Matter.js web client); energy-neutral anti-loop redirects; no scripted soft-bounce boosts on fixed pegs; any sustained contact with a SOLID piece triggers its wall-clock escape/ghost timer, including arches and rotated or concave shapes

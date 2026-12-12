@@ -1,8 +1,17 @@
 # Updates
 
+## v2.0.0 — 2.0 Remaster, World Scale & Couch Multiplayer
+
+- Added 16 handcrafted machines: remastered versions of all 11 Classic boards plus 5 new kinetic and optical-illusion boards (*Moire Pendulum*, *Neon Kaleidoscope*, *Sandstorm Cascade*, *Chrono Clockwork*, and *The Heartbeat*)
+- Added a 3-tier camera World Scale system (Scale 1 Classic with 5 chutes, Scale 2 Wide Pachinko with 7 chutes, and Scale 3 Grand Cascade with 9 chutes and 159–171 dense pegs) plus a Mini Pegs toggle
+- Upgraded aiming with smooth launcher tracking and a continuous laser-paper trajectory curve showing exact contact points and first-bounce rebound direction
+- Added 8 animated 90s sci-fi glowing cut-paper stage themes and 16 beat-reactive playfield motifs with crisp square-corner retro arcade styling
+- Expanded local multiplayer to full 1P–4P Couch Arcade play on Tour and Daily boards with Shared Board and Full Rounds rulesets, custom 3-letter player tags, live standings, turn handoffs, and a ranked podium
+- Added Tour, 4-stage Encore roguelite drafting, Daily Drop, Zen Jam, automatic Best Shot replays, Last Ball slow-motion viewfinder zoom, and a Collection Cabinet with 6 unlockable ball finishes
+- Kept the full Classic experience, community boards, online rankings, and desktop level editor one tap away via the CLASSIC button
+
 ## v1.0.30 — mobile arcade and three-letter initials
 
-- Linux build updated to 1.0.30
 - Rebuild Android navigation as separate Home, Community, More, and Profile screens, preserving destination browsing state and returning through Android Back in order
 - Add real board thumbnails with bounded shared rendering/cache work, compact list filters, and clear loading, empty, retry, and load-more states
 - Carry square-corner paper controls, opaque panels, raised shadows, and the selected board's rail color through mobile menus and gameplay

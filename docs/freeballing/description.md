@@ -1,29 +1,21 @@
 # FreeBall.ing
 
-A physics puzzle arcade game in the spirit of Pachinko and Peggle: launch balls, hunt valuable routes, and ride emergent melodies as everything bounces. Play the campaign and community boards on Android or Windows, pass the device between local players, and create your own levels with the desktop editor.
+A tactile 90s sci-fi glowing-paper physics arcade game in the spirit of Pachinko and Peggle: glide the launcher across the top rail, line up smooth ricochets through animated peg machines, ride the emergent soundtrack, and compete with friends on the couch or build your own boards in the Classic desktop editor.
 
 ## Key Features
 
-- **Physics playfield** — Heavy steel-ball feel, bumper kickouts, armored pegs, multiplier pegs, and score gutters at the bottom. Vertical loops redirect existing momentum instead of inventing extra speed.
-- **Readable strategy scoring** — Pegs use fixed values; bumpers award 50 per hit, heat from hit 5, and overload for a 500-point bonus on hit 10, while armor pays only when fully destroyed.
-- **Temporary bumper overloads** — Repeated hits heat bumpers toward red and temporarily shatter them for the rest of the shot. They return after every ball from that shot finishes.
-- **Precision comeback route** — Perfect Beams earn a bounded 1.25× peg premium; five successful Perfect Shots in a row pay a flat, non-multipliable 5,000-point jackpot.
-- **Fast local turns** — The turn-complete screen uses three high-score initials. Drag letter cards up or down and reverse direction without lifting your finger, then pass to the next player or view final results.
-- **Mobile arcade home** — Separate Home, Community, More, and Profile screens keep board browsing, settings, and account activity clear. Browse real board thumbnails, search loaded boards, filter favorites or recent play, and switch between the selected-board gallery and list.
-- **Paper arcade presentation** — Raised square-corner controls, opaque panels, cast shadows, and a board surround matched to the selected level's rail color carry through mobile Home and gameplay. The supplied transparent cyan-and-magenta logo stays visible while the board preview expands into play. Reduced camera motion uses a shorter dissolve.
-- **Board previews** — Mobile shows a static native board snapshot for each selection. Desktop previews animate the selected board's authored foreground and background motion; hidden or unfocused previews suspend rendering. Automatic idle demos are desktop-only.
-- **Desktop home** — A dedicated board browser, prominent preview and Play action, Info / Parts / Scores tabs, and local Player Profile support touch, mouse, and keyboard play.
-- **Desktop level editor** — A creative suite with a left tool rail, Foreground / Background personas, contextual property bar, and Color, Swatches, Layers, Motion, Quick Select, and Appearance studios. Includes flow paths, continuous numeric editing, live motion preview, centered grids, and undo/redo history. Android includes an editor introduction; the full editor runs on desktop.
-- **Custom gutter economies** — Authored one-to-three-times payouts and per-well colors stay synchronized with capture areas, scoring, board art, and feedback.
-- **Campaign + community** — Eleven authored campaign boards remain available online and offline. Browse community levels without an account; authenticated desktop players can publish their own boards.
-- **Optional Google identity** — Android and Windows players may sign in with Google and claim a unique one-to-five-letter public username. This is separate from local three-letter initials. Google email, account name, avatar, and provider details are never used as public game identity.
-- **Guest-friendly play** — No username is required for campaign play, local scores, settings, or offline use. Desktop guests can also create and save local levels. Cloud score submission, voting, and community publishing require sign-in.
-- **Identity-safe leaderboards** — Per-level, weekly, and all-time rankings remain anonymously readable. Each stored score keeps its original player label; new authenticated cloud submissions use the account's public username.
-- **Material audio** — Standard phrase tones, bumper one-shots, armored builds, and randomized multiplier hits, with stereo panning by hit position.
-- **Shared settings and pause** — Music/effects volume, text size, reduced camera motion, reduced flashes, and detail preferences are available from Home and Pause. Backgrounding a match pauses physics and time; optional untimed practice does not submit scores.
-- **60 FPS Android target** — Native-resolution rendering, interpolated 60 Hz gameplay, adaptive effect budgets, pooled feedback, and suspended hidden animation support the mobile presentation. Actual frame rate depends on the device and board.
+- **16 handcrafted machines** — Remastered versions of all eleven Classic boards (*Super Collider*, *The Cage*, *Honeycomb Haven*, *Diamond Mine*, *Whirlpool*, *Orbital Decay*, *Golden Pyramid*, *Plinko Master*, *Galton Board*, *Nebula Drift*, *Triforce*) plus five new kinetic & optical-illusion originals (*Moire Pendulum*, *Neon Kaleidoscope*, *Sandstorm Cascade*, *Chrono Clockwork*, and *The Heartbeat*).
+- **3-tier World Scale system** — Machines dynamically pull the camera out uniformly across **Scale 1 Classic** (5 chutes), **Scale 2 Wide Pachinko** (7 chutes), and **Scale 3 Grand Cascade** (9 chutes with 159–171 dense sand-art pegs), shrinking balls, pegs, and the launcher together. Plus a **Mini Pegs** toggle on Tour and Zen boards.
+- **Glowing 90s sci-fi paper aesthetic** — Strict 90-degree square controls, offset drop shadows, eight distinct animated backlit cut-paper stage themes (*Trapper*, *Synthgrid*, *Cybercircuit*, *Kaleido*, *Prism*, *Starfield*, *Temple*, *Vortex*), and sixteen unique beat-reactive inner playfield motifs.
+- **Silky-smooth aiming & trajectory guide** — Glide the moving top launcher while tracking your pointer or keyboard angle smoothly, with a continuous laser-paper trajectory curve, exact contact target ring, and first-bounce rebound direction stub.
+- **Four ways to play** — **Tour** (5-ball score attack & Core unlock across all 16 machines), **Encore** (4-stage roguelite tour scaling from Scale 1 → 2 → 3 → Finale with drafted modifiers), **Daily Drop** (daily featured board with curated modifiers), and **Zen Jam** (unlimited balls, no game over).
+- **1P–4P Couch Arcade Multiplayer** — Play with up to four friends on any Tour or Daily board in **Shared Board** (alternating shots on one evolving machine) or **Full Rounds** (fresh 5-ball boards per player with pass-the-controller handoffs), complete with custom 3-letter player tags, neon player halos, a live standings HUD, and a Couch Arcade Podium.
+- **Cinematic Last Ball & Best Shot Replay** — Dramatic slow-motion zoom and viewfinder framing on your final drop, Flow meter escalation up to *5× FreeBallin'*, trick shot callouts, and an automatic looping replay of your best shot on the Results screen.
+- **Collection Cabinet** — Earn Gold Records and Core clears across all 16 machines to unlock six ball finishes (*Polished Chrome*, *Sunset Marble*, *Obsidian Gold*, *Prismatic Glass*, *Rose Copper*, *Gold Record*).
+- **Classic Portal & Level Editor preserved** — Jump into the complete Classic v1.0.30 experience anytime via the **CLASSIC** button, keeping community board browsing, online rankings, optional Google sign-in, and the full desktop creative suite level editor intact.
 
 ## Platforms
 
 - **Android** — Signed Godot 4.7 release APK for the RykerSoft hub (`com.rykersoft.freeballing`)
 - **Windows** — Native x86_64 Godot export with game data embedded in one portable EXE
+- **Linux** — Portable x86_64 AppImage release

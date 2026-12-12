@@ -6,43 +6,49 @@ Launch balls down a pegboard, seek high-value routes, and design your own boards
 
 - [1. Getting started](#1-getting-started)
 - [2. How to play](#2-how-to-play)
-- [3. Ball mechanics](#3-ball-mechanics)
-- [4. Levels & rankings](#4-levels--rankings)
-- [5. Level editor](#5-level-editor)
-- [6. Audio & settings](#6-audio--settings)
-- [7. Online profile & username](#7-online-profile--username)
+- [3. Modes, World Scale & Couch Multiplayer](#3-modes-world-scale--couch-multiplayer)
+- [4. Ball mechanics & scoring](#4-ball-mechanics--scoring)
+- [5. Classic portal, levels & rankings](#5-classic-portal-levels--rankings)
+- [6. Level editor](#6-level-editor)
+- [7. Audio & settings](#7-audio--settings)
+- [8. Online profile & username](#8-online-profile--username)
 
 ## 1. Getting started
 
-- On Android, install FreeBall.ing from the RykerSoft Application Manager or sideload the signed hub APK. On Windows, download the official x86_64 EXE release and run it directly; no separate PCK is required.
-- Portrait Home keeps the board prominent beneath the arcade title. Mobile board previews are static snapshots refreshed when selection changes; desktop previews animate. Tap **i** for level details and local rankings. On mobile, **Play** expands the selected preview into its matching gameplay frame while keeping the logo visible; reduced camera motion uses a shorter dissolve.
-- On mobile Home, choose a category, swipe horizontally across the board preview or use its left/right arrows to cycle boards, then tap **Play** to start the selected board (120-second match timer). Tap the board title to open the full loaded-board list.
-- On Android, the bottom navigation opens four separate screens: **Home**, **Community**, **More**, and **Profile**. **Home** browses the campaign; **Community** browses published boards; **More** contains rankings, How to play, settings, and the desktop editor introduction; **Profile** contains local stats, My boards, and the online account. Each destination keeps its own browsing state.
-- On a wide desktop window, Home has compact navigation and a level list, a large board preview with **Play** underneath, and **Info / Parts / Scores** tabs. Player Profile contains your local stats and online account. Resizing across the desktop breakpoint preserves your selected board and source.
-- **Escape** or Android **Back** pauses and resumes a match. Pause freezes ball physics, obstacles, score, and time. Losing focus or backgrounding a match opens Pause; return to the app and choose Resume. In menus, Back/Escape closes an open dropdown or detail view first, returns a secondary mobile screen to Home, then opens the exit confirmation.
-- **Profile** opens local matches, best score, and most-played levels. Tap a linked activity board to play it; **My boards** lists saved local levels.
-- You may play as a guest without choosing a username. Open **Profile** on Android or **Player Profile** on Windows. Use **Sign in with Google** if you want to submit cloud scores, vote, or publish levels from the desktop editor.
-- After each turn, choose up to three high-score initials and save the score. **Pass to next player** begins another local turn; **View final results** ends the session and shows the standings. **Play Again** then starts a clean Player 1 game on the same board and preserves the selected time limit. Leaving a turn also saves its local score automatically.
+- On Android, install FreeBall.ing from the RykerSoft Application Manager or sideload the signed hub APK. On Windows, run the portable x86_64 EXE directly. On Linux, mark the x86_64 AppImage executable and run it directly.
+- FreeBall.ing 2.0 opens directly to the **Arcade Cabinet** home screen showing a live preview of the selected machine, glowing 90s sci-fi cut-paper backdrop, Scale Tier badge, and the 16-machine selector grid (`1–16` or left/right arrows).
+- Switch between **FULL PEGS** and **MINI PEGS** on Home for tighter skill trajectories on Tour and Zen boards (Daily Drop keeps fixed pegs for fair comparison).
+- Open **CABINET** (or **BOX** on mobile) to inspect Gold Records across all 16 machines and equip unlocked ball finishes (*Polished Chrome*, *Sunset Marble*, *Obsidian Gold*, *Prismatic Glass*, *Rose Copper*, and *Gold Record*).
+- Tap **CLASSIC** anytime to enter the complete Classic v1.0.30 experience (community boards, online rankings, Google sign-in, and the full desktop level editor), and click **← 2.0 REMASTER** to return.
+- **Escape** or Android **Back** pauses and resumes play cleanly, and backgrounding a match automatically pauses.
 
 ## 2. How to play
 
-- Aim with touch or mouse; hold to charge, release to fire. On a keyboard, use **Left/Right** or **A/D** to aim, then hold and release **Space**. A collapsible Controls reminder appears beside the board when desktop space permits.
-- First play offers an optional untimed practice mode. Practice has unlimited shots and does not submit scores. Read the rules in **More → How to play**, the desktop **How to play** button, or Pause. Choose **Start two-minute match** when ready.
-- Clear **bonus** (orange) pegs for 100 points. Pink multiball pegs are also worth 100 and release another live ball.
-- Standard pegs are worth 100. Armor awards 500 only when it is completely destroyed; partial armor damage awards nothing.
-- Each bumper pays 50 on every hit. Hits from every multiball in the same shot share one counter; on hit 10, the bumper also awards a 500-point **Overload** bonus and temporarily shatters for the rest of that shot.
-- The bumper begins heating on hit 5, and the final two hits produce increasingly intense red sparks. It materializes back into play after the current ball and all spawned multiballs finish.
-- Bottom gutters multiply only the points earned by the ball that lands there, and are capped at 3×.
-- Some boards wrap left/right or use special structures — keep the ball flowing downward (no dead cups). If a ball starts bouncing nearly straight up and down, the game gently redirects that same speed sideways rather than shoving it harder.
+- The top launcher glides smoothly left and right along the upper rail while you control aim independently. Point or drag on the board to track a target smoothly, or use **Left/Right** or **A/D** for a fixed angle.
+- Hold click, touch, or **Space** to charge your shot. Release low for a controlled **Finesse** shot, high for a heavy **Power** ricochet, or inside the **GOLD** window for a straight, armor-crushing **Perfect Beam**.
+- The glowing trajectory guide previews your initial arc, exact contact target ring, and first-bounce reflection direction. Toggle it anytime with **GUIDE** or **G**.
+- **Materials**: White standard dots break for 100 pts; cyan armor takes 3 hits (or 1 charged/Perfect hit) for 500 pts; gold bumpers pay 50 pts per hit, light up toward the Core goal, and overload on hit 10 for +500; pink multiball pegs split into extra balls; orange bonus stars jump to the nearest dot; gray solid rails bank shots cleanly without scoring.
+- Light the required number of distinct bumpers to bring the central **Core** online, then strike the open Core for **+2,500** and a celebratory multiball burst.
+- On your final ball, the camera enters cinematic **LAST BALL / SLO-MO** zoom to follow the drop into the bottom score gutters (each gutter multiplies only the points earned by the ball that lands in it).
+- After each round, the **Results** screen automatically loops a live replay of your best shot and lets you stamp your 3-letter arcade initials.
 
-## 3. Ball mechanics
+## 3. Modes, World Scale & Couch Multiplayer
+
+- **World Scale System**: Machines span three camera scales — **Scale 1 · Classic** (5 chutes), **Scale 2 · Wide Pachinko** (7 chutes), and **Scale 3 · Grand Cascade** (9 chutes with 159–171 dense pegs on *Galton Board* and *Sandstorm Cascade*). Zoomed-out tiers uniformly shrink pegs, balls, launcher, and gutters together.
+- **Tour**: Five-ball score attack across all 16 handcrafted machines (11 remastered Classics + 5 kinetic/illusion originals).
+- **Encore**: A 4-stage roguelite tour scaling from Scale 1 → Scale 2 → Scale 3 → *The Heartbeat*, drafting stacking modifiers (*Heavy Metal*, *Second Chance*, *Center Stage*, *Rubber Soul*, *Echo*, *Split Decision*, *Conductor*) between stages.
+- **Daily Drop**: Every day selects a featured machine and two curated modifiers shared by every player.
+- **Zen Jam**: Unlimited balls, no timer, and automatic board refills for relaxed musical play.
+- **Couch Arcade Multiplayer (1P–4P)**: On any **Tour** or **Daily** board, tap **1P** to play with 2–4 local players. Choose **SHARED** (alternating shots on one evolving board) or **ROUNDS** (each player gets a fresh 5-ball board with pass-the-controller handoffs), open **ROSTER** to set custom 3-letter tags (`P1–P4`), track live scores in the Couch Standings HUD, and finish on the ranked **Couch Arcade Podium** with an automatic replay of the match's top shot.
+
+## 4. Ball mechanics & scoring
 
 - **Standard launch** — Normal bounce with fixed peg values. Charge near full for a stronger launch speed.
 - **Perfect Shot** — Release inside the gold timing window to fire a straight Perfect Beam. It destroys armor in one pass and earns 1.25× normal peg value.
 - A Perfect Shot advances the five-shot streak only if it destroys at least one eligible peg. Any non-perfect launch or empty beam resets the streak. Five successful Perfect Shots in a row award a one-time 5,000-point bonus that gutters cannot multiply.
 - Bonus and multiball pegs receive the same 1.25x Perfect Beam premium as other eligible targets; a destroyed multiball peg still releases another live ball.
 
-## 4. Levels & rankings
+## 5. Classic portal, levels & rankings
 
 - **Campaign** — Eleven bundled boards with favorites and complexity filters; the same campaign is mirrored online and remains playable offline.
 - **Community** — Published online boards when connected. The feed loads 25 summaries at a time, newest first; open the board list and use **Load more boards** to fetch another page. **Refresh Community** reloads the feed; an error offers **Try again**. Local customs are available through **Profile → My boards** on Android and the custom-level collection on desktop.
@@ -54,7 +60,7 @@ Launch balls down a pegboard, seek high-value routes, and design your own boards
 - Offline, bundled levels still play; cloud lists need a network connection.
 - Long-press a level you own (where available) to open its menu; **Delete Level** asks for confirmation before removing local (and matching community) copies.
 
-## 5. Level editor
+## 6. Level editor
 
 - The full level editor is available on desktop. From the desktop home, open the Editor panel or remix a level to open the editor dock.
 - On Android, **More → Explore the desktop editor** or an editor action opens a themed overview of its peg placement, materials, animation, audio, physics, testing, remixing, and publishing features without launching editor code.
@@ -69,7 +75,7 @@ Launch balls down a pegboard, seek high-value routes, and design your own boards
 - Follow the funnel rule: avoid solid geometry with no bottom exit. As a gameplay safety net, a ball that remains against any SOLID shape for three seconds heats the piece, flashes it, and temporarily ghosts its collision so the ball can escape.
 - Keep the center high-value slot reachable; save customs locally as a guest, or sign in and claim a username before sharing through Community.
 
-## 6. Audio & settings
+## 7. Audio & settings
 
 - Peg hits use material-specific samples: standard phrase tones, bumper one-shots, armored triad builds, and randomized multiplier clips.
 - Hit and gutter sounds pan left/right with where they happen on the board.
@@ -78,7 +84,7 @@ Launch balls down a pegboard, seek high-value routes, and design your own boards
 - Reduced camera motion leaves authored board motion and game physics intact. Hidden or inactive ambient effects stop updating. Desktop previews suspend behind sheets and while unfocused; the app limits rendering to 15 FPS while unfocused. Automatic idle demos run on desktop only; Android stays on Home until you start play.
 - Themes and save data persist on device between sessions.
 
-## 7. Online profile & username
+## 8. Online profile & username
 
 - FreeBall.ing starts in guest mode. Guest play includes the complete game, local custom levels, local scores, settings, and offline campaign, plus level creation and editing on desktop.
 - On Android, open **Profile**; on Windows, open **Player Profile**. Choose **Sign in with Google**. Windows opens your default browser and returns to the game through a private localhost callback. Authentication links your private Firebase UID to the account, but your Google email, name, and avatar are not shown in the game or written to the public profile.
