@@ -10,7 +10,7 @@ Research workspace for YouTube videos, articles, and Reddit posts — saved as i
 - [4. Articles and Reddit](#4-articles-and-reddit)
 - [5. Project-wide tools](#5-project-wide-tools)
 - [6. Save and import items](#6-save-and-import-items)
-- [Sharing on Android](#sharing-on-android)
+- [Sharing items and projects](#sharing-items-and-projects)
 - [7. Text to speech](#7-text-to-speech)
 - [PRO Features](#pro-features)
 - [9. RykerSoft pro unlock](#9-rykersoft-pro-unlock)
@@ -19,14 +19,18 @@ Research workspace for YouTube videos, articles, and Reddit posts — saved as i
 
 ## 1. Getting started
 
-1. On Android, tap the floating **+** on Home. Check the clipboard preview, then choose **Import from clipboard**. You can also enter a URL or paste text manually, record a memo, or pick a document or media file. A passage that contains a link stays text. Some streaming links open with their provider.
+1. Select the floating **+** on Home. Check the clipboard preview, then choose **Import from clipboard**. You can also enter a URL or paste text manually, record a memo, or pick a document or media file. A passage that contains a link stays text. Some streaming links open with their provider.
 2. To organize a standalone video later, tap the folder-plus **Add to project** icon below the player, choose an existing project, and confirm with the folder-plus icon. Its saved work moves with it and the video stays open. Create an empty project with **New project** on the home screen when needed.
 3. On Android, share a link into INFORMANT from another app to import and open it directly. For the original new/existing project chooser, select **Project-based import** under **Settings → General → URL import behavior**. Content added from inside a project stays in that project.
 4. Provider-backed features require keys entered under **Settings → Keys**, or administrator-granted INFORMANT Pro access followed by the same Google account under **Settings → RykerSoft AI unlock** (see section 9). Notes, bookmarks, local save/import, and System/Piper TTS do not require provider access.
 
 ### Desktop downloads and storage
 
-RykerSoft offers Windows 1.5.4 and Linux 1.5.5 alongside Android 1.6.0. Run the Windows Setup installer or make the Linux AppImage executable and open it. Both include the app runtime. Close INFORMANT before updating. Windows libraries live in `%APPDATA%\INFORMANT`. On first launch, the installer edition copies a legacy portable library from Downloads when it finds one. Linux normally uses `~/.config/informant/`. Either desktop edition continues to use an existing adjacent `informant.db` or legacy `supertube.db` in its original location.
+In an installed Windows copy or a Linux AppImage, open **Settings → General → App updates** and choose **Check for updates**. Select **Download** when an update appears, then install it when ready. Version 1.6.1 skips releases for other platforms.
+
+If an older copy says that `latest.yml` or `latest-linux.yml` is missing, check again after refreshing the app. You can also close INFORMANT and run the latest Windows Setup installer or replace the Linux AppImage. Keep your library and settings. Portable Windows and Linux archive users update manually.
+
+RykerSoft offers Windows 1.6.1 and Linux 1.6.1 alongside Android 1.6.0. Run the Windows Setup installer or make the Linux AppImage executable and open it. Both include the app runtime. Close INFORMANT before updating. Windows libraries live in `%APPDATA%\INFORMANT`. On first launch, the installer edition copies a legacy portable library from Downloads when it finds one. Linux normally uses `~/.config/informant/`. Either desktop edition continues to use an existing adjacent `informant.db` or legacy `supertube.db` in its original location.
 
 Keep the application profile when replacing the app. Export items or projects before switching machines. For a full backup, close INFORMANT and copy the data folder, including any SQLite sidecars. Check the saved library before removing an older folder.
 
@@ -75,7 +79,7 @@ Move a single video or article (and its tabs) between projects without exporting
 
 Full-project exports use `rykersoft.portable-project` version 1. Resources and typed tabs are normalized for other RykerSoft apps; INFORMANT-specific restoration data stays in `extensions`. Single-item files remain tagged with INFORMANT's app/package/export metadata.
 
-## Sharing on Android
+## Sharing items and projects
 
 An **item** is a source and its tabs. A **project** groups items. On Home, open the three-dot menu and choose **Share item** or **Share project**. Uncheck **Source** to send just your notes, bookmarks, or other saved tabs. Review the text for quotes or personal details.
 
@@ -93,7 +97,7 @@ Polls are public and permanent. Add two to four answers and choose **Publish pub
 
 ## 7. Text to speech
 
-On Android, press Play on a claim to hear the statement, any supporting quote, and the verdict. Each section is announced and highlighted as it plays.
+Press Play on a claim to hear the statement, any supporting quote, and the verdict. Each section is announced and highlighted as it plays.
 
 Every content tab has a speaker button. Opening it turns on **TTS mode** for that tab (compact toolbar + section fencing). Tap the speaker again to leave TTS mode. While TTS mode is open, the tab text stays in section-select UI (colors + tap targets) until you close it.
 

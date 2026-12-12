@@ -1,5 +1,13 @@
 # Release notes
 
+## v1.6.1 — Windows and Linux · 2026-12-12
+
+- Windows and Linux now check for updates built for your platform. Android-only releases no longer trigger missing update file errors.
+- On Windows, sign in with Google to sync your library, projects, Wire, and settings across devices.
+- Share selected tabs as an independent file, a read-only view, or a shared copy with editing permissions. Discover research and polls on YouTube videos.
+- Preview your clipboard from the floating + button and see how many tabs each item has on Home.
+- Back and Home keep you in the library after you leave a project. Hear each claim, quote, and verdict announced and highlighted in turn.
+
 ## v1.6.0 — Android · 2026-12-12
 
 - On Android, tap the floating + to preview and import a clipboard link or text, type a URL, or choose a file

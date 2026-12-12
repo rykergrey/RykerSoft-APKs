@@ -1,7 +1,7 @@
 Local workspace for researching YouTube videos, articles, and Reddit posts. Import directly as individual home items, organize them into projects when ready, and keep notes and bookmarks on each item. Run chat or analysis against the material you collected. No YouTube account login — API keys go in Settings.
 
 ## Features
-- **Android 1.6** shows open tab counts and a floating **+** with a clipboard preview and manual text entry.
+- **Home** shows open tab counts and a floating **+** with a clipboard preview and manual text entry.
 - **Share items and projects** as independent copies, read-only links, or shared copies with per-tab permissions. Include only the material you choose.
 - **Research and Polls** bring public contributions to matching YouTube videos. Review text before publishing and vote once per poll with your Google account.
 - Standalone URL imports appear beside projects on the home screen and open videos full-screen on Info
@@ -54,8 +54,8 @@ Items marked * require administrator-granted RykerSoft Pro access for this packa
 
 ## Platforms
 - **Android 1.6.0 (versionCode 43)** uses Capacitor and on-device storage. Install the signed APK from RykerSoft.
-- **Windows 1.5.4 (x64)** uses the Setup installer with built-in updates.
-- **Linux 1.5.5 (x64)** is available as an AppImage or a `tar.gz` bundle.
+- **Windows 1.6.1 (x64)** uses the Setup installer with built-in updates.
+- **Linux 1.6.1 (x64)** is available as an AppImage or a `tar.gz` bundle.
 
 ## Requirements
 Notes, bookmarks, portable project exchange, and System/Piper TTS need no provider account. Public users bring their own provider keys. Family and friends receive Pro only after an administrator grants `com.rykersoft.informant` to their authenticated RykerSoft UID; INFORMANT then loads only that package's keys into memory for the signed-in session. No reusable unlock code or global family role is used. Legacy password users can link Google without changing their Firebase UID or entitlement data.

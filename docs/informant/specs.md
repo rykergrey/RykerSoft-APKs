@@ -4,10 +4,10 @@
 - **App name:** INFORMANT
 - **Android package ID:** `com.rykersoft.informant`
 - **Current Android version** 1.6.0 (versionCode 43)
-- **Published Windows download** 1.5.4 (x64 Setup installer)
-- **Published Linux downloads** 1.5.5 (x64 AppImage and `tar.gz`)
+- **Published Windows download** 1.6.1 (x64 Setup installer)
+- **Published Linux downloads** 1.6.1 (x64 AppImage and `tar.gz`)
 
-## Android sharing
+## Sharing on Android and desktop
 - Independent JSON copies contain selected sources and saved tabs. Local audio and video files stay on the sending device.
 - Google sign-in enables read-only links and editable shared copies. Links grant access to anyone signed in who has the link. Owners can revoke a new link.
 - The Research and Polls tabs match the YouTube video ID. Published posts and poll totals are public to signed-in users. Each account can vote once per poll.
@@ -67,6 +67,6 @@
 
 ## Distribution
 - RykerSoft hub installs the signed APK from `rykergrey/RykerSoft-APKs` releases (`informant-v<version>`)
-- Android downloads use `informant-v1.6.0`, Linux uses `informant-v1.5.5` and Windows uses `informant-v1.5.4`.
+- Android downloads use `informant-v1.6.0`, and both desktop editions use `informant-v1.6.1`.
 - Hub docs are served from `RykerSoft-APKs/docs/informant/`
 - Hub gallery screenshots live in `rykergrey/RykerSoft` → `screenshots/informant/`
