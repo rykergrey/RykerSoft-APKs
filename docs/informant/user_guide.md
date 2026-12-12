@@ -10,6 +10,7 @@ Research workspace for YouTube videos, articles, and Reddit posts — saved as i
 - [4. Articles and Reddit](#4-articles-and-reddit)
 - [5. Project-wide tools](#5-project-wide-tools)
 - [6. Save and import items](#6-save-and-import-items)
+- [Sharing on Android](#sharing-on-android)
 - [7. Text to speech](#7-text-to-speech)
 - [PRO Features](#pro-features)
 - [9. RykerSoft pro unlock](#9-rykersoft-pro-unlock)
@@ -18,21 +19,16 @@ Research workspace for YouTube videos, articles, and Reddit posts — saved as i
 
 ## 1. Getting started
 
-1. Open INFORMANT, paste a URL on the home screen, and tap **Import**. The item is saved beside your projects; videos open full-screen with **Info** selected.
+1. On Android, tap the floating **+** on Home. Check the clipboard preview, then choose **Import from clipboard**. You can also enter a URL or paste text manually, record a memo, or pick a document or media file. A passage that contains a link stays text. Some streaming links open with their provider.
 2. To organize a standalone video later, tap the folder-plus **Add to project** icon below the player, choose an existing project, and confirm with the folder-plus icon. Its saved work moves with it and the video stays open. Create an empty project with **New project** on the home screen when needed.
 3. On Android, share a link into INFORMANT from another app to import and open it directly. For the original new/existing project chooser, select **Project-based import** under **Settings → General → URL import behavior**. Content added from inside a project stays in that project.
 4. Provider-backed features require keys entered under **Settings → Keys**, or administrator-granted INFORMANT Pro access followed by the same Google account under **Settings → RykerSoft AI unlock** (see section 9). Notes, bookmarks, local save/import, and System/Piper TTS do not require provider access.
 
 ### Desktop downloads and storage
 
-The latest packaged Windows and Linux editions are **1.5.0**, alongside Android **1.5.0 / versionCode 37**. Download the appropriate desktop file from INFORMANT's RykerSoft listing or the public [1.5.0 release](https://github.com/rykergrey/RykerSoft-APKs/releases/tag/informant-v1.5.0).
+RykerSoft offers Windows 1.5.4 and Linux 1.5.5 alongside Android 1.6.0. Run the Windows Setup installer or make the Linux AppImage executable and open it. Both include the app runtime. Close INFORMANT before updating. Windows libraries live in `%APPDATA%\INFORMANT`. On first launch, the installer edition copies a legacy portable library from Downloads when it finds one. Linux normally uses `~/.config/informant/`. Either desktop edition continues to use an existing adjacent `informant.db` or legacy `supertube.db` in its original location.
 
-- **Windows x64:** run the Setup installer (`INFORMANT-Setup-1.5.0.exe`) to install INFORMANT with Start Menu / Desktop shortcuts and built-in automatic updates. The app runtime is included; no separate Node.js installation is needed.
-- **Linux x64:** make the AppImage executable in your file manager and open it, or extract the `tar.gz` bundle and run its `informant` executable. The runtime is included; no separate Node.js installation is needed.
-
-Close INFORMANT normally before updating manually. Installed Windows libraries live in `%APPDATA%\INFORMANT`, separate from the application binaries; on first launch, any legacy Windows portable library (`informant.db` / `supertube.db` and `projects/`) found in your `Downloads` folder is automatically copied there without deleting the original files. New Linux libraries normally live in `~/.config/informant/`, separate from the downloaded application; keep that profile when replacing the app. On either desktop OS, an existing adjacent `informant.db` or legacy `supertube.db` continues using its original location.
-
-Keep the application data profile when updating so browser-based settings, saved libraries, and local queues remain available. For a backup, export items/projects inside INFORMANT, or close the app normally and copy the full data folder, including any SQLite sidecars still present. Reopen the updated app and check the saved library before removing an older app folder.
+Keep the application profile when replacing the app. Export items or projects before switching machines. For a full backup, close INFORMANT and copy the data folder, including any SQLite sidecars. Check the saved library before removing an older folder.
 
 ## 2. Working with a video
 
@@ -79,7 +75,25 @@ Move a single video or article (and its tabs) between projects without exporting
 
 Full-project exports use `rykersoft.portable-project` version 1. Resources and typed tabs are normalized for other RykerSoft apps; INFORMANT-specific restoration data stays in `extensions`. Single-item files remain tagged with INFORMANT's app/package/export metadata.
 
+## Sharing on Android
+
+An **item** is a source and its tabs. A **project** groups items. On Home, open the three-dot menu and choose **Share item** or **Share project**. Uncheck **Source** to send just your notes, bookmarks, or other saved tabs. Review the text for quotes or personal details.
+
+- **Send a copy** is the default. The recipient opens the JSON file with **+ → Import JSON**. Future edits stay separate. Local media files remain on the sending device.
+- **View original** lets anyone signed in with Google who has the link read the selected material. Saving changes on the device that created the link updates that view.
+- **Work together** creates a separate shared copy. Set each tab to **Only me**, **Can view**, or **Can edit**. Use **Append note** to add a contribution without replacing earlier notes.
+
+Return to **Shared links** on Home to reopen a link. The owner can change shared-copy access or revoke a new link. Anyone with a link can forward it. Existing collaborative links retain their previous editing permissions.
+
+### Research and polls
+
+On a YouTube video, open the tab menu and choose **Research** or **Polls**. Signed-in users who open that video can see public contributions. Choose **Share a tab or comment** to review and edit a post before publishing. You can also opt into a review after generating a summary or claims report. Use **Save as my tab** to keep a local copy. Removing a public post leaves saved copies intact.
+
+Polls are public and permanent. Add two to four answers and choose **Publish publicly**. Each signed-in account can vote once. Other users see totals only.
+
 ## 7. Text to speech
+
+On Android, press Play on a claim to hear the statement, any supporting quote, and the verdict. Each section is announced and highlighted as it plays.
 
 Every content tab has a speaker button. Opening it turns on **TTS mode** for that tab (compact toolbar + section fencing). Tap the speaker again to leave TTS mode. While TTS mode is open, the tab text stays in section-select UI (colors + tap targets) until you close it.
 

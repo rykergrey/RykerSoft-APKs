@@ -1,5 +1,14 @@
 # Release notes
 
+## v1.6.0 — Android · 2026-12-12
+
+- On Android, tap the floating + to preview and import a clipboard link or text, type a URL, or choose a file
+- See each item’s tab count on Home and share an item or project from its three-dot menu
+- Send an independent copy, share a read-only view, or work together on a shared copy. Choose which tabs to include and who can edit them
+- Discover public research and polls on the same YouTube video. Review a summary, claims report, note, or comment before publishing it
+- Hear the claim, quote, and verdict announced separately and follow the highlighted text as it plays
+- Back and Home now keep you on the library screen after you leave a project with multiple items
+
 ## v1.5.5 — Android and Linux
 
 - Add **Google Account Cloud Sync** across devices: sign in once with your Google account to automatically restore and live-sync your Library, Projects, Notes, Bookmarks, Transcripts, AI Analyses, Claims, Chats, Comments, Podcast Shows, custom AI Actions, Model assignments, and App Settings across all your devices
