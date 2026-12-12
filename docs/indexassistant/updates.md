@@ -1,5 +1,11 @@
 # Index Assistant updates
 
+## 1.73.0 · 2026-12-12
+- Confirmed family relationships and parental Workshop oversight: both people confirm permanent roles within a household, and a confirmed parent owner gets per-child Files tabs, pre-build approval before T3 Code tokens are spent, category and assistant-chat controls, and category-only safety check-ins
+- Family Workshop: household owners can grant and review scoped project requests (websites, documents, apps, spreadsheets, automations, and silent or narrated videos) without exposing their computer or T3 credentials
+- Workshop and six new specialists (Finch, Iris, Delta, Forge, Remy, and Quinn) coordinated by Operator, with shared design preferences, universal mobile-first Index context for T3 requests, 32 MiB streaming file transfers, and optional encrypted Google Drive recovery
+- Operator update notifications with verified in-app downloads, automatic first-launch feature walkthroughs, location reminders, countdown timers, journals and agenda check-ins, crew debates, and private Family chats and radio
+
 ## 1.69.1 · 2026-12-11
 - Contacts with Google Calendar, Tasks, Gmail, Drive, Sheets, Wiki, and reminders enabled together now handle reminder and calendar requests cleanly without hitting a tool limit error
 
