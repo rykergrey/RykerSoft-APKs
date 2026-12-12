@@ -1,5 +1,8 @@
 # Index Assistant updates
 
+## 1.69.1 · 2026-12-11
+- Contacts with Google Calendar, Tasks, Gmail, Drive, Sheets, Wiki, and reminders enabled together now handle reminder and calendar requests cleanly without hitting a tool limit error
+
 ## 1.69.0 · 2026-12-11
 - New 7-step Setup & Feature Guide for new users (and reopenable anytime from Settings) with live readiness status and direct links to connect AI models, Google accounts, voices, connected apps, T3 Code, Wiki, and Ring & Pebble
 - Built-in Calendar & To-Do tab combining calendar events, dated reminders, and a separate No Date to-do list with List View, Month View, tags, and saved custom views
