@@ -1,5 +1,10 @@
 # Index Assistant updates
 
+## 1.73.1 · 2026-12-12
+- Simplified Operator's first-launch update message and separated prompt examples from quick links (Open Workshop, Open Files)
+- Fixed example prompt chips so tapping them fills or replaces the message box cleanly without draft lockouts
+- Removed all bottom toast and snackbar popups across the application
+
 ## 1.73.0 · 2026-12-12
 - Confirmed family relationships and parental Workshop oversight: both people confirm permanent roles within a household, and a confirmed parent owner gets per-child Files tabs, pre-build approval before T3 Code tokens are spent, category and assistant-chat controls, and category-only safety check-ins
 - Family Workshop: household owners can grant and review scoped project requests (websites, documents, apps, spreadsheets, automations, and silent or narrated videos) without exposing their computer or T3 credentials
