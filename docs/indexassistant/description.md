@@ -1,18 +1,19 @@
 # Index Assistant
 
-Index Assistant is a voice and group-chat communicator for Android built around a team of AI contacts. Talk to them by holding the Index 01 ring, a Bluetooth microphone, the phone's mic, or the 2-Way Push-to-Talk Radio console, and the right contact answers in its own voice, in a Graphite Console chat thread, on your Pebble watch, or both. Your main assistant coordinates everyday tasks and works alongside specialists you add or pull into any conversation, each with its own role, voice, model, and permissions.
+Index Assistant is a voice, calendar, and group-chat communicator for Android built around a team of AI contacts. Talk to them by holding the Index 01 ring, a Bluetooth microphone, the phone's mic, or the 2-Way Push-to-Talk Radio console, and the right contact answers in its own voice, in a Graphite Console chat thread, on your Pebble watch, or both. Your main assistant coordinates everyday tasks and works alongside specialists you add or pull into any conversation, each with its own role, voice, model, and permissions.
 
-Contacts share an editable Personal Wiki for long-term memory, work with your Google Calendar, Tasks, Gmail, Drive, and Sheets, set alarms and callbacks that ring like a call, and connect to your other RykerSoft apps (Hyperscribe Mobile, SuperThinking, Better Tracking, and T3 Code) when you allow it.
+Manage your full schedule directly in the built-in **Calendar & To-Do** tab with two-way sync across multiple Google accounts (Personal and Work), keep shared long-term memory in an editable **Personal Wiki**, set alarms and callbacks that ring like a call, and connect to your other RykerSoft apps (Hyperscribe Mobile, SuperThinking, Better Tracking, and T3 Code) when you allow it. A guided **Setup & Feature Tour** walks new users through every feature and integration step by step.
 
 ## Features
 
+- Guided **Setup & Feature Tour** that helps new users learn every workspace and connect RykerSoft Pro or personal keys, Google accounts, voices, connected apps, T3 Code, Wiki, and Ring & Pebble
 - Work-style DMs and multi-person group chats with full-color portraits, `@mention` routing, live voice recording, and Pebble watch replies
+- **Built-in Calendar & To-Do tab** with multi-account two-way Google Calendar & Google Tasks sync, Month & List views, RSVP, bulk-complete with Undo, near real-time background sync, and device-local alert controls
 - 2-Way Push-to-Talk Radio mode for 1-on-1 and group chats with Hold-to-Talk, hardware Volume Down PTT, live audio meters, and a docked thread view
 - Personal Wiki storing editable Markdown pages for people, projects, and facts with wikilinks, health checks, and 1-tap Undo
 - Hybrid New topic and New thread controls: reset conversation context by button, voice command, or configurable idle break while keeping scroll history and Wiki intact, or spin off a separate thread anytime
 - Hold-to-talk from the Index 01 ring, a Bluetooth mic, or the phone, with smart initial spoken acknowledgements and Story Engine / ScribeHouse support
-- Google Calendar, Tasks, Gmail, Drive, and Sheets: checks every visible calendar (including shared, family, and Birthdays calendars), adds events with colored calendar pickers and Edit details, and links back to sources
-- Anything that reaches another person, such as sending an email, waits for your tap on Send
+- Full Google Workspace integration (Calendar, Tasks, Gmail, Drive, and Sheets) where anything reaching another person waits for your tap on Send
 
 ## PRO Features
 

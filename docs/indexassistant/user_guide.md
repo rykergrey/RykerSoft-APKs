@@ -2,17 +2,18 @@
 
 - [Getting started](#getting-started)
 - [Chats, topics, and threads](#chats-topics-and-threads)
+- [Calendar & To-Do](#calendar--to-do)
 - [2-Way Push-to-Talk Radio](#2-way-push-to-talk-radio)
 - [Personal Wiki](#personal-wiki)
-- [Google services and reminders](#google-services-and-reminders)
+- [Google services and connected apps](#google-services-and-connected-apps)
 - [Ring and watch](#ring-and-watch)
 - [PRO Features](#pro-features)
 
 ## Getting started
 
-- Open Index Assistant, then open Settings → Models & Accounts → Providers to sign in to RykerSoft Pro with Google or add your own provider keys.
+- On your first launch, Index opens the interactive **Setup & Feature Guide**, walking through your profile, RykerSoft Pro or personal API keys, Google accounts & Calendar, AI Crew, Voices & Story Engine, Connected Apps & T3 Code, and Personal Wiki & Ring/Pebble hardware.
+- You can jump to any step, skip ahead, or reopen the guide anytime under **Settings → Setup & Feature Guide** with live readiness badges.
 - Allow microphone and notification access when asked. For reminders and callbacks, allow Alarms & reminders.
-- Manage your team on the People tab: start with the default team or edit each contact's instructions, model, voice, and connected app access.
 
 ## Chats, topics, and threads
 
@@ -21,6 +22,14 @@
 - Tap **New topic** at the bottom of a chat (or in the `⋮` menu), or simply say **"new topic"** / **"New topic: ..."** to clear the model's prompt context in place while keeping earlier messages visible in scroll and in your Personal Wiki.
 - Long pauses automatically insert a fresh topic break after your configured idle interval (default 2 hours; change or turn off under Settings → Assistant settings → Auto-fresh topic after idle).
 - Tap **New thread** inside any chat whenever you want a separate empty thread for a distinct topic.
+
+## Calendar & To-Do
+
+- Open the **Calendar** tab for a unified Calendar meets To-Do list in List View (**No Date**, **Overdue**, chronological months, **Completed**) or 7-column Month View.
+- **Calendar events** (meetings, appointments, birthdays, holidays) come and go on their upcoming schedule without requiring checkoffs or appearing in Overdue. **Reminders and tasks** stay in Overdue until you check them off.
+- Connect one or more Google accounts (such as Personal and Work) under **Settings → Google & Calendars** for two-way Google Calendar and Google Tasks sync, RSVP controls, and near real-time updates.
+- Use **COMPLETE ALL** on Overdue or No Date, tap the multi-select icon, or ask your assistant to bulk-complete reminders—with 1-tap **Undo** in the sliding header banner.
+- Control phone alerts independently under **Settings → Calendar & Reminders** (master phone alert switch and per-calendar toggles stay local to this phone).
 
 ## 2-Way Push-to-Talk Radio
 
@@ -34,12 +43,11 @@
 - Every automatic Wiki update appears as a quiet Mint pill below the assistant reply with a 1-tap **Undo**.
 - Review suggested merges and cleanups anytime under the Wiki **Health** tab.
 
-## Google services and reminders
+## Google services and connected apps
 
-- Connect Google Calendar, Tasks, Gmail, Drive, and Sheets under Settings → Google & Calendars, and choose which contacts may use each service.
-- Calendar questions check all visible calendars (including shared, family, and Birthdays calendars) automatically.
-- Event cards include **Open in Calendar** and **Edit details** in place. Email drafts always wait for your tap on **Send email**.
-- Connect Hyperscribe Mobile under Settings → Connected Apps to route notes and reminders directly to Hyperscribe.
+- Connect Google Calendar, Tasks, Gmail, Drive, and Sheets under **Settings → Google & Calendars**, and choose which contacts may use each service.
+- Email drafts always wait for your tap on **Send email**.
+- Optionally bridge **Hyperscribe Mobile**, **SuperThinking**, and **Better Tracking** under **Settings → Connected Apps**, or link your desktop **T3 Code** environments under **Settings → T3 Code**.
 
 ## Ring and watch
 
