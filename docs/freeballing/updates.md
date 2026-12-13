@@ -1,5 +1,12 @@
 # Updates
 
+## v2.0.1 — Mobile Overlays, Unlimited Pass-and-Play & Sealed Scores
+
+- Redesigned mobile portrait screens (Results, Pause, Turn Handoff, Encore Draft, Party Setup, Collection Cabinet, and Arcade Manual) with live full-stage board backdrops, razor-edged cut-paper plates, thumb-sized controls, zero scrollbars, and a 1-tap Watch mode on Results
+- Expanded Couch Arcade multiplayer to unlimited pass-and-play players with an open discovery loop so groups can keep passing the device without setting a headcount upfront, then lock the exact turn order when it returns to Player 1
+- Sealed multiplayer scores during play, Pause, and Handoff so every player's score stays hidden until the final Couch Arcade Podium reveal
+- Changed the trajectory guide to reveal only when you place your finger down or hold fire on the board
+
 ## v2.0.0 — 2.0 Remaster, World Scale & Couch Multiplayer
 
 - Added 16 handcrafted machines: remastered versions of all 11 Classic boards plus 5 new kinetic and optical-illusion boards (*Moire Pendulum*, *Neon Kaleidoscope*, *Sandstorm Cascade*, *Chrono Clockwork*, and *The Heartbeat*)

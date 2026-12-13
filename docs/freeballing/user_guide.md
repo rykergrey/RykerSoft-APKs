@@ -25,12 +25,11 @@ Launch balls down a pegboard, seek high-value routes, and design your own boards
 ## 2. How to play
 
 - The top launcher glides smoothly left and right along the upper rail while you control aim independently. Point or drag on the board to track a target smoothly, or use **Left/Right** or **A/D** for a fixed angle.
-- Hold click, touch, or **Space** to charge your shot. Release low for a controlled **Finesse** shot, high for a heavy **Power** ricochet, or inside the **GOLD** window for a straight, armor-crushing **Perfect Beam**.
-- The glowing trajectory guide previews your initial arc, exact contact target ring, and first-bounce reflection direction. Toggle it anytime with **GUIDE** or **G**.
+- Hold click, touch, or **Space** to charge your shot and reveal the glowing trajectory guide (initial arc, exact contact target ring, and first-bounce reflection direction). Release low for a controlled **Finesse** shot, high for a heavy **Power** ricochet, or inside the **GOLD** window for a straight, armor-crushing **Perfect Beam**. Toggle the guide anytime with **GUIDE** or **G**.
 - **Materials**: White standard dots break for 100 pts; cyan armor takes 3 hits (or 1 charged/Perfect hit) for 500 pts; gold bumpers pay 50 pts per hit, light up toward the Core goal, and overload on hit 10 for +500; pink multiball pegs split into extra balls; orange bonus stars jump to the nearest dot; gray solid rails bank shots cleanly without scoring.
 - Light the required number of distinct bumpers to bring the central **Core** online, then strike the open Core for **+2,500** and a celebratory multiball burst.
 - On your final ball, the camera enters cinematic **LAST BALL / SLO-MO** zoom to follow the drop into the bottom score gutters (each gutter multiplies only the points earned by the ball that lands in it).
-- After each round, the **Results** screen automatically loops a live replay of your best shot and lets you stamp your 3-letter arcade initials.
+- **After each round**, the **Results** screen frames the live looping replay of your best shot behind the score deck, lets you stamp your 3-letter arcade initials, and includes a **WATCH** toggle on mobile to view the replay unobstructed.
 
 ## 3. Modes, World Scale & Couch Multiplayer
 
@@ -39,7 +38,7 @@ Launch balls down a pegboard, seek high-value routes, and design your own boards
 - **Encore**: A 4-stage roguelite tour scaling from Scale 1 → Scale 2 → Scale 3 → *The Heartbeat*, drafting stacking modifiers (*Heavy Metal*, *Second Chance*, *Center Stage*, *Rubber Soul*, *Echo*, *Split Decision*, *Conductor*) between stages.
 - **Daily Drop**: Every day selects a featured machine and two curated modifiers shared by every player.
 - **Zen Jam**: Unlimited balls, no timer, and automatic board refills for relaxed musical play.
-- **Couch Arcade Multiplayer (1P–4P)**: On any **Tour** or **Daily** board, tap **1P** to play with 2–4 local players. Choose **SHARED** (alternating shots on one evolving board) or **ROUNDS** (each player gets a fresh 5-ball board with pass-the-controller handoffs), open **ROSTER** to set custom 3-letter tags (`P1–P4`), track live scores in the Couch Standings HUD, and finish on the ranked **Couch Arcade Podium** with an automatic replay of the match's top shot.
+- **Couch Arcade Multiplayer (Unlimited Pass & Play)**: On any **Tour** or **Daily** board, tap the multiplayer pill to enter **Open Pass & Play (`PASS ∞`)** with no upfront player limit, or open **ROSTER** to set a fixed count and custom 3-letter tags. Choose **SHARED** (alternating shots on one evolving board) or **ROUNDS** (each player gets a fresh 5-ball board). Pass the device to as many players as you want; when it comes back to Player 1, Player 1 confirms to lock everyone's turn order. Player scores remain **SEALED** throughout play, Pause, and Handoff until the final **Couch Arcade Podium** reveals the standings alongside a replay of the match's top shot.
 
 ## 4. Ball mechanics & scoring
 
