@@ -1,5 +1,18 @@
 # Index Assistant updates
 
+## 1.75.2 · 2026-12-13
+- Consolidated Settings → Alerts & Notifications (and matching controls on every contact’s profile) to configure per-contact alert sounds, custom audio imports, background notifications, and automatic read-aloud rules (Always, In app only, When away only, Off, or App default)
+- Attach audio or image files directly in chat, generate images on demand (and assign them as contact portraits), or ask Operator to generate custom notification sound effects with T3 Code, preview them in chat, and assign them to any contact
+- Expanded natural-language Operator controls to adjust app preferences and how any contact responds, speaks, or alerts you without opening Settings
+- Tightened Family radio voice recording and previews in Settings → Family → My radio voice with live 6–15s recording guidance, instant playback status, and reliable single-clip previews
+
+## 1.74.0 · 2026-12-13
+- Index self-repair & issue tracking: Operator and any designated coding agent (Crew → Coding & self-repair) can track Index Assistant bugs, issues, and feature requests (ISS-1, …), inspect Index conversations for troubleshooting, and send secret-scrubbed thread transcripts and tracked issues straight to Index-Assistant in T3 Code — in chat, from Settings → T3 Code, or via Troubleshoot in T3… in any chat menu
+- Gemini 4 Neon research & multi-provider search links: dedicated Research duty directs external web research and buying comparisons to Perplexity (or your preferred search providers) with optimized links, and any contact can generate tailored multi-provider search links from Settings → Search
+- Cleaner T3 Code threads: the Android context block is now sent once per thread instead of repeating on every follow-up or revision
+- Voice recording time-limit protection: hitting the 2-minute limit now stops cleanly and transcribes your recording into the text box so you never lose progress
+- Truthful send & action verification: strips unbacked sent/started claims when no sending or starting tool actually completed, and closes Operator settings/device receipt gaps
+
 ## 1.73.1 · 2026-12-12
 - Simplified Operator's first-launch update message and separated prompt examples from quick links (Open Workshop, Open Files)
 - Fixed example prompt chips so tapping them fills or replaces the message box cleanly without draft lockouts
