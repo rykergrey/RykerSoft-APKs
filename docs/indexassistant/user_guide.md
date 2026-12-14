@@ -1,6 +1,7 @@
 # Index Assistant user guide
 
 - [Getting started](#getting-started)
+- [Updating Index](#updating-index)
 - [Chats, topics, and threads](#chats-topics-and-threads)
 - [Family contacts and messages](#family-contacts-and-messages)
 - [Alerts and callbacks](#alerts-and-callbacks)
@@ -16,6 +17,15 @@
 - On your first launch, Index opens the interactive **Setup & Feature Guide**, walking through your profile, RykerSoft Pro or personal API keys, Google accounts & Calendar, AI Crew, Voices & Story Engine, Connected Apps & T3 Code, and Personal Wiki & Ring/Pebble hardware.
 - You can jump to any step, skip ahead, or reopen the guide anytime under **Settings → Setup & Feature Guide** with live readiness badges.
 - Allow microphone and notification access when asked. For reminders and callbacks, allow Alarms & reminders.
+
+## Updating Index
+
+1. Open Operator’s message about the latest version. Allow Index notifications if you want an alert outside the app. You can still read the message in chat with notifications off.
+2. Tap **Download and install**. If Android opens **Install unknown apps**, turn on **Allow from this source** for Index and return to the message. On versions before 1.78.0, tap **Download and install** again. If you leave it off, you can try again later. A managed device may block this setting.
+3. Keep the message open while Index downloads and verifies the update. If verification fails, check your connection and available storage, then try again from the latest message.
+4. Tap **Update** in Android’s installer. Your chats and settings stay in place. You can turn off access afterward under **Settings → Apps → Special app access → Install unknown apps → Index**. The path varies by phone.
+
+Index checks when you open the app and periodically in the background. Starting with 1.78.0, compatible phones also receive a push when a release appears in the RykerSoft catalog. Offline phones and Android battery restrictions can delay the alert.
 
 ## Chats, topics, and threads
 

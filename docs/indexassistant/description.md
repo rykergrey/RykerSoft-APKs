@@ -6,6 +6,7 @@ Manage your full schedule directly in the built-in **Calendar & To-Do** tab with
 
 ## Features
 
+- Operator sends an update message with a download button when a new Index version is available. Android asks you to confirm installation.
 - Private Family nicknames, group chats with people and AI contacts, and reviewed messages and reminders sent on your behalf
 - Per-contact notifications, spoken alerts and calls, with a single view of upcoming alerts in Calendar
 - Search across current and archived conversations, then replay a group exchange from any reply

@@ -1,5 +1,10 @@
 # Index Assistant updates
 
+## 1.78.0 · 2026-12-14
+- Operator can now alert you sooner when a new version of Index is published. If a push is delayed or unavailable, Index also checks when you open the app and periodically in the background.
+- Tap Download and install in Operator’s message. If Android asks for install access, turn on Allow from this source for Index and return. On older versions, tap Download and install again.
+- Follow download progress in chat. Index checks the file, version and signing certificate before Android asks you to confirm the update.
+
 ## 1.77.0 · 2026-12-14
 - Give Family members private nicknames and aliases, use @mentions and start group chats with people and AI contacts. Choose who can join automatically in Assistant Defaults.
 - Ask your own AI contact to write to someone who doesn’t have that contact. Review the recipients and message, then tap Send or say “confirm send” when offered. Ask for a private report or draft a follow-up from the replies.

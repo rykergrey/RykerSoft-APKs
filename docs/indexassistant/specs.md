@@ -1,6 +1,7 @@
 # Index Assistant requirements
 
 - Android 10 (API 29) or later
+- Updates require internet access and permission to install apps from Index. Faster notices use Firebase Cloud Messaging on devices with Google Play services. Background checks also work without it.
 - Package `com.rykersoft.indexassistant`
 - Internet connection for AI answers, cloud transcription, and remote voices (optional offline English speech model can be downloaded on device)
 - Family messaging requires separate signed-in RykerSoft accounts, a shared household and confirmed relationships. Each household supports up to 16 people.
