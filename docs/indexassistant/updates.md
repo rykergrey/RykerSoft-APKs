@@ -1,5 +1,11 @@
 # Index Assistant updates
 
+## 1.76.1 · 2026-12-13
+- Chat image generation & editing via T3 Code: asking Operator to generate, reimagine, or transform an image now runs on your connected T3 Code computer via Workshop (uploading any attached photo and delivering the finished image back into chat with a tappable T3 thread pill) instead of calling a direct image API
+- Add email to daily briefings right in chat: saying “can you include email please”, “include email in the morning update”, or “include email in the daily briefing” updates Operator’s briefing directly instead of handing off to another contact or misreading “email” as a send-email command
+- Truthful T3 verification & multi-turn image uploads: asking whether T3 Code was used on a previous turn now checks read-only instead of starting a new thread, and follow-up T3 image requests automatically include an image attached earlier in the chat
+- Stops unbacked action promises (“On it”, “I’ll set that up”) from passing through or speaking aloud when no tool actually ran, prompting the contact once to carry out the action or report plainly
+
 ## 1.76.0 · 2026-12-13
 - Tappable confirmation pills across chat: completed Personal Wiki edits, T3 Code threads, tracked issues, settings/voice/contact changes, schedules, connected app saves, and generated media now show compact pills you can tap to jump straight to the exact thread, page, or setting
 - T3 Code model selection & image/file uploads: request specific T3 Code models by name (such as Gemini Neon), tap a T3 pill to open that exact thread in T3 Code, and attach images or files in chat to upload directly into T3 Code threads and Workshop builds
