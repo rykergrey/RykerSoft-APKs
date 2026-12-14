@@ -6,6 +6,9 @@ Manage your full schedule directly in the built-in **Calendar & To-Do** tab with
 
 ## Features
 
+- Private Family nicknames, group chats with people and AI contacts, and reviewed messages and reminders sent on your behalf
+- Per-contact notifications, spoken alerts and calls, with a single view of upcoming alerts in Calendar
+- Search across current and archived conversations, then replay a group exchange from any reply
 - Guided **Setup & Feature Tour** that helps new users learn every workspace and connect RykerSoft Pro or personal keys, Google accounts, voices, connected apps, T3 Code, Wiki, and Ring & Pebble
 - Work-style DMs and multi-person group chats with full-color portraits, `@mention` routing, live voice recording, and Pebble watch replies
 - **Built-in Calendar & To-Do tab** with multi-account two-way Google Calendar & Google Tasks sync, Month & List views, RSVP, bulk-complete with Undo, near real-time background sync, and device-local alert controls

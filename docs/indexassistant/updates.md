@@ -1,5 +1,15 @@
 # Index Assistant updates
 
+## 1.77.0 · 2026-12-14
+- Give Family members private nicknames and aliases, use @mentions and start group chats with people and AI contacts. Choose who can join automatically in Assistant Defaults.
+- Ask your own AI contact to write to someone who doesn’t have that contact. Review the recipients and message, then tap Send or say “confirm send” when offered. Ask for a private report or draft a follow-up from the replies.
+- Schedule a one-time or daily Family reminder with separate approval. Stop future sends from the original chat or Family settings. Calendar changes no longer send a separate Family message.
+- Choose a notification, spoken alert or incoming call for each contact’s calendar alerts, alarms and reminders. Control how much is read aloud, see upcoming alerts in Calendar → Alerts and request a callback without moving the appointment.
+- Search chats by subject, person, filename or message text, including archived chats. Jump to a matching message, find conversations that need attention and return to a saved recording.
+- Replay a group exchange from any reply. Playback continues through the remaining speakers in order and stops when you stop it.
+- Ask for a timer in everyday language. Index asks for clarification when you give multiple times and recovers saved requests if immediate processing fails.
+- Contacts handle Gmail lookups and Google Sheets requests more reliably, explain available actions more clearly and avoid passing a request straight back to the contact who handed it off.
+
 ## 1.76.1 · 2026-12-13
 - Chat image generation & editing via T3 Code: asking Operator to generate, reimagine, or transform an image now runs on your connected T3 Code computer via Workshop (uploading any attached photo and delivering the finished image back into chat with a tappable T3 thread pill) instead of calling a direct image API
 - Add email to daily briefings right in chat: saying “can you include email please”, “include email in the morning update”, or “include email in the daily briefing” updates Operator’s briefing directly instead of handing off to another contact or misreading “email” as a send-email command

@@ -3,6 +3,8 @@
 - Android 10 (API 29) or later
 - Package `com.rykersoft.indexassistant`
 - Internet connection for AI answers, cloud transcription, and remote voices (optional offline English speech model can be downloaded on device)
+- Family messaging requires separate signed-in RykerSoft accounts, a shared household and confirmed relationships. Each household supports up to 16 people.
+- Family reminders run on the sending phone. Android background limits and connectivity can delay delivery. Guest voice playback depends on the listener’s available voices.
 - Optional: Index 01 ring with the Pebble app set to send hold gestures to Index's local webhook
 - Optional: Pebble watch for reading replies (the watch app installs from Index)
 - Optional: One or more Google accounts (Personal, Work) for two-way Calendar & Tasks, Gmail, Drive, and Sheets, connected per service in Settings → Google & Calendars

@@ -2,6 +2,8 @@
 
 - [Getting started](#getting-started)
 - [Chats, topics, and threads](#chats-topics-and-threads)
+- [Family contacts and messages](#family-contacts-and-messages)
+- [Alerts and callbacks](#alerts-and-callbacks)
 - [Calendar & To-Do](#calendar--to-do)
 - [2-Way Push-to-Talk Radio](#2-way-push-to-talk-radio)
 - [Personal Wiki](#personal-wiki)
@@ -22,6 +24,24 @@
 - Tap **New topic** at the bottom of a chat (or in the `⋮` menu), or simply say **"new topic"** / **"New topic: ..."** to clear the model's prompt context in place while keeping earlier messages visible in scroll and in your Personal Wiki.
 - Long pauses automatically insert a fresh topic break after your configured idle interval (default 2 hours; change or turn off under Settings → Assistant settings → Auto-fresh topic after idle).
 - Tap **New thread** inside any chat whenever you want a separate empty thread for a distinct topic.
+- Search by person, subject, filename or words from the conversation. Search includes archived chats. Open a result to jump to its matching message. Choose **Needs you** to see outstanding actions.
+- Play a reply from a multi-contact exchange to hear that speaker and the remaining speakers in order. Stop playback to end the sequence.
+
+## Family contacts and messages
+
+1. Sign in to your RykerSoft account. In **Settings → Family**, create a household or join with a one-time invitation. Confirm your relationship with each person. Everyone in a group must be connected to one another.
+2. Edit a member’s **Nicknames / aliases**. Put your preferred name first and separate alternatives with commas. The names are saved on your phone. An assistant can receive the matching name when you refer to someone in a request.
+3. Start a new conversation with people and AI contacts, type **@Sam @Max**, or choose **Continue with family** from an existing chat. The Family room keeps earlier private assistant messages out of the shared conversation. Choose **Settings → Assistant Defaults → Thread invitations** to allow people and AI contacts, AI contacts only (the default), or always ask. Save the setting.
+4. Try “Ask my son what he wants for his birthday.” Check the sender, names and full question. You can edit it, ask your contact to rewrite it or choose **Don’t send**. Tap **Send** or, when offered, say **confirm send** as your next turn in the same chat within two minutes. A simple “yes” cannot send a message. Edited and rewritten drafts require a tap.
+5. For a recurring message, try “Remind Sam to do homework every day at 5 PM.” Check the time zone and wording. Choose **Schedule daily** or say **confirm daily reminder** when offered. **Confirm reminder** is for a one-time reminder. Stop future occurrences from the card or **Settings → Family → Outgoing reminders**. The sending phone needs connectivity. Delivery may be late.
+6. Recipients can read, play and answer a message from your AI contact without adding it to their own roster. The contact’s name and your name appear together. Recipients have no access to your private chat, credentials or tools.
+7. Open your original message card to see up to four later messages from recipients in that room. These may include other topics. **Get a private report** sends your original message and those updates to the contact’s model for a summary. **Draft a follow-up** lets you review the quoted text and request a reply. Each outgoing follow-up needs approval.
+
+## Alerts and callbacks
+
+- In **Settings → Alerts & Notifications**, expand a contact and choose **As scheduled**, **Notification**, **Read aloud** or **Call me** for calendar alerts, alarms and reminders. For voice delivery, choose the title, time and title, or full message. Previews may appear on the lock screen.
+- Open **Calendar → Alerts** to review upcoming alerts and scheduling warnings. On an incoming call, choose **In 5 min** or **In 10 min** to schedule a callback while keeping the original appointment. Android may show a notification instead of a full-screen call.
+- Try “Can you buzz me in twenty minutes?” Give one clear duration when Index asks for clarification.
 
 ## Calendar & To-Do
 
