@@ -1,5 +1,11 @@
 # Index Assistant updates
 
+## 1.76.0 · 2026-12-13
+- Tappable confirmation pills across chat: completed Personal Wiki edits, T3 Code threads, tracked issues, settings/voice/contact changes, schedules, connected app saves, and generated media now show compact pills you can tap to jump straight to the exact thread, page, or setting
+- T3 Code model selection & image/file uploads: request specific T3 Code models by name (such as Gemini Neon), tap a T3 pill to open that exact thread in T3 Code, and attach images or files in chat to upload directly into T3 Code threads and Workshop builds
+- Reference-image restyling in chat: attach a photo or image and ask Operator to reimagine, restyle, or transform it directly in chat
+- More reliable first-turn follow-through & receipt-backed verification: contacts have always-on Personal Wiki, Calendar, and self-config tools with on-demand mid-turn capability loading, and replies cannot claim an action completed without a matching confirmation receipt
+
 ## 1.75.2 · 2026-12-13
 - Consolidated Settings → Alerts & Notifications (and matching controls on every contact’s profile) to configure per-contact alert sounds, custom audio imports, background notifications, and automatic read-aloud rules (Always, In app only, When away only, Off, or App default)
 - Attach audio or image files directly in chat, generate images on demand (and assign them as contact portraits), or ask Operator to generate custom notification sound effects with T3 Code, preview them in chat, and assign them to any contact
