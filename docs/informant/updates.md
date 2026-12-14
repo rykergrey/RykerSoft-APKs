@@ -1,5 +1,11 @@
 # Release notes
 
+## v1.6.3 — Android, Windows and Linux · 2026-12-14
+
+- Fix a black screen when opening items with saved or synced chat history. Older conversations reopen with the item.
+- See what’s ready to download in Reader queue. Items still uploading and copies saved only on this device appear separately.
+- Choose Queue for reader from a tab, then Menu → Sync now on a linked XTEINK X4 Pro. Direct transfer stays available for local Wi-Fi.
+
 ## v1.6.2 — Android, Windows and Linux · 2026-12-14
 
 - Queue an article or transcript from your phone or computer and see what’s waiting on both devices.

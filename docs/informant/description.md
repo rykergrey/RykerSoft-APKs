@@ -11,7 +11,7 @@ Local workspace for researching YouTube videos, articles, and Reddit posts. Impo
 - Import YouTube, audio, article, and Reddit URLs (single links or mixed batches), or upload local audio files with timestamped transcription and an in-app audio player
 - Multi-select Library items to group into a new project, add to an existing project, or delete in bulk
 - Improved Android article extraction, including Daily Mail, with direct on-device retrieval and no automatic third-party scraper fallback
-- Direct Send to reader from Android, Windows and Linux via the long-press / right-click tab context menu (Send now, Queue for reader, or open Reader queue) without cluttering the tab bar; remember the reader address and verify each transfer without requiring CrossPoint Inbox or a pairing file
+- Choose Direct transfer from a tab menu to review and send content over local Wi-Fi.
 - Sign in to share a Reader queue across devices. Link a compatible XTEINK X4 Pro with a QR code on Android or a manual code on desktop. Signed-out queues stay local.
 - Android share-target: share a link into INFORMANT to import and open it directly
 - Settings → General → URL import behavior restores the original new/existing project chooser
@@ -54,9 +54,9 @@ Items marked * require administrator-granted RykerSoft Pro access for this packa
 * **Family-and-friends Pro access** — After an administrator grants INFORMANT to a specific RykerSoft UID, the app loads its package-scoped Story Engine, Gemini, OpenAI, YouTube, transcript, Webshare, and ElevenLabs credentials for that signed-in session, and defaults text-to-speech to Story Engine
 
 ## Platforms
-- **Android 1.6.2 (versionCode 44)** uses Capacitor and on-device storage. Install the signed APK from RykerSoft.
-- **Windows 1.6.2 (x64)** uses the Setup installer with built-in updates.
-- **Linux 1.6.2 (x64)** is available as an AppImage or a `tar.gz` bundle.
+- **Android 1.6.3 (versionCode 45)** uses Capacitor and on-device storage. Install the signed APK from RykerSoft.
+- **Windows 1.6.3 (x64)** uses the Setup installer with built-in updates.
+- **Linux 1.6.3 (x64)** is available as an AppImage or a `tar.gz` bundle.
 
 ## Requirements
 Notes, bookmarks, portable project exchange, and System/Piper TTS need no provider account. Public users bring their own provider keys. Family and friends receive Pro only after an administrator grants `com.rykersoft.informant` to their authenticated RykerSoft UID; INFORMANT then loads only that package's keys into memory for the signed-in session. No reusable unlock code or global family role is used. Legacy password users can link Google without changing their Firebase UID or entitlement data.
