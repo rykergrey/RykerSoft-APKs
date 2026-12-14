@@ -1,6 +1,6 @@
 # Hyperscribe user guide
 
-Current release: **2.4.4**.
+Current release: **2.4.73**.
 
 ## Table of Contents
 
@@ -22,9 +22,9 @@ Current release: **2.4.4**.
 
 ## Getting started
 
-Download the portable Windows executable or Linux bundle from the Hyperscribe
-release page. Windows can run the executable directly. Linux users can run the
-bundle in place or use the Omarchy installer described in the
+On Windows, run `HyperscribeDesktop-Setup-v2.4.73.exe` to install Hyperscribe
+for your account and add it to the Start menu. A portable executable is also
+available. On Linux, run the extracted bundle or use the Omarchy installer described in the
 [Linux and Omarchy quick reference](linux-omarchy.md). Application data remains
 separate from the program under `%USERPROFILE%\.hyperscribe-desktop\` on Windows
 or `~/.hyperscribe-desktop/` on Linux.
@@ -497,12 +497,22 @@ Further storage and conflict details are in [Hyperscribe Sync](sync.md).
 
 ## Application updates
 
-Open **Application & Updates** to see the installed version and check the public
-RykerSoft release registry. Packaged Windows and Linux builds can download and
-install a compatible release from this page; follow the restart prompt to finish
-the replacement. Development checkouts use the repository workflow instead.
-The same section has buttons for the release page and the Hyperscribe Git
-repository when a manual update is preferred.
+Open **Settings → Application & Updates** and select **Check for updates**.
+Choose **Download and install** and confirm the update.
+
+On Windows, Hyperscribe stays open until the updater is ready. Setup shows
+progress and Hyperscribe reopens after installation. If the updater cannot
+start, you can open the folder containing the downloaded installer from the
+error message.
+
+If an older Windows build closes after the download and Setup never appears,
+open `%USERPROFILE%\.hyperscribe-desktop\updates` in File Explorer and run
+`HyperscribeDesktop-Setup-v2.4.73.exe` once. You can also download that
+installer from the [2.4.73 release](https://github.com/rykergrey/RykerSoft-APKs/releases/tag/hyperscribe-desktop-v2.4.73).
+You do not need to uninstall Hyperscribe or delete your profile.
+
+On Linux, restart Hyperscribe after the installation completes.
+Development checkouts use the Git repository.
 
 ## Backup and restore
 

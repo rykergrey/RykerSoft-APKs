@@ -2,19 +2,22 @@
 
 ## Release
 
-- Version: `2.4.38`
+- Version: `2.4.73`
 - Runtime: Python 3.12 and PySide6, packaged with PyInstaller
 - Architectures: Windows x86-64 and Linux x86-64
 - Package ID used by RykerSoft: `com.rykersoft.hyperscribedesktop`
-- Windows package: `HyperscribeDesktop-v2.4.38.exe`
-- Linux bundle/archive: `HyperscribeDesktop-v2.4.38-linux-x86_64/` and
-  `HyperscribeDesktop-v2.4.38-linux-x86_64.tar.gz`
+- Windows installer: `HyperscribeDesktop-Setup-v2.4.73.exe`
+- Portable Windows executable: `HyperscribeDesktop-v2.4.73.exe`
+- Linux bundle/archive: `HyperscribeDesktop-v2.4.73-linux-x86_64/` and
+  `HyperscribeDesktop-v2.4.73-linux-x86_64.tar.gz`
 - Code signing: the Windows executable is not Authenticode-signed
 
 ## Platform integration
 
 - Windows data location: `%USERPROFILE%\.hyperscribe-desktop\`
 - Linux data location: `~/.hyperscribe-desktop/`
+- Linux uses the system's ALSA and `libxkbcommon` libraries. X11 also needs
+  the matching `libxkbcommon-x11` package from the same distribution.
 - Windows system-wide shortcuts use the native `RegisterHotKey` API.
 - Omarchy system-wide shortcuts are emitted as a managed Hyprland block; the
   optional Caps Lock layer exposes customizable `Ctrl+Alt+Shift+Super` (Hyper)

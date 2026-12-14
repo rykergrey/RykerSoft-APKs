@@ -1,5 +1,13 @@
 # Hyperscribe Desktop updates
 
+## v2.4.73 — 2026-12-14
+
+- Windows updates now wait for the updater to start before closing Hyperscribe, show installation progress and reopen the app afterwards.
+- The palette opens faster, and switching large Inbox views, reopening items and searching Personal Knowledge take less time.
+- See progress and stop running tasks in more places, including Chat, transcription and file imports.
+
+If an older Windows version closes after downloading an update without starting Setup, run the 2.4.73 installer once. Future updates use the new updater.
+
 ## v2.4.72 — 2026-12-10
 
 - Search across Inbox, Actions, Calendar, Chat, Viewer Find, Settings, Shortcut Center, and popups now supports `;` to match any term (e.g. `Jim; Tom; Jerry`) and `+` to require all terms in any order (e.g. `Jim + Tom + Jerry`).
