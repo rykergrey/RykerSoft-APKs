@@ -1,5 +1,18 @@
 # Updates
 
+## v2.0.3 — Pass-and-Play Post-Round Initials & Mystery Scores
+
+- Moved Pass & Play initials entry to the end of each player's round so Player 1 and every player enter their initials after playing instead of beforehand
+- Kept every player's initials saved across turns and rematches while allowing anyone to edit them at the end of their turn
+- Hid all scores, score counters, and floating point popups on the Pass & Play gameplay screen so every player's total stays a mystery until the final podium reveal
+
+## v2.0.2 — Dense Peg Performance, Instanced Rendering & Clean Visuals
+
+- Batched tiny peg collision checks using a uniform spatial hash grid and packed arrays for smooth multi-ball performance on dense Scale 2/3 and Mini Pegs boards
+- Implemented GPU-instanced MultiMesh rendering for small pegs, shadows, ball trails, and impact sparks
+- Permanently stripped glitch presets and CRT/VHS scanline artifacts for clean, crisp rendering across all boards
+- Added frame-drop telemetry logging and a dense multi-ball performance regression benchmark
+
 ## v2.0.1 — Mobile Overlays, Unlimited Pass-and-Play & Sealed Scores
 
 - Redesigned mobile portrait screens (Results, Pause, Turn Handoff, Encore Draft, Party Setup, Collection Cabinet, and Arcade Manual) with live full-stage board backdrops, razor-edged cut-paper plates, thumb-sized controls, zero scrollbars, and a 1-tap Watch mode on Results
