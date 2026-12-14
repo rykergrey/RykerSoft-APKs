@@ -3,9 +3,9 @@
 ## Package
 - **App name:** INFORMANT
 - **Android package ID:** `com.rykersoft.informant`
-- **Current Android version** 1.6.0 (versionCode 43)
-- **Published Windows download** 1.6.1 (x64 Setup installer)
-- **Published Linux downloads** 1.6.1 (x64 AppImage and `tar.gz`)
+- **Current Android version** 1.6.2 (versionCode 44)
+- **Published Windows download** 1.6.2 (x64 Setup installer)
+- **Published Linux downloads** 1.6.2 (x64 AppImage and `tar.gz`)
 
 ## Sharing on Android and desktop
 - Independent JSON copies contain selected sources and saved tabs. Local audio and video files stay on the sending device.
@@ -40,6 +40,12 @@
 - New Linux installations use the standard application data directory, normally `~/.config/informant/`. On either desktop OS, an existing adjacent `informant.db` or legacy `supertube.db`, or an explicitly selected data directory, retains its original location.
 - The app profile also retains browser-based settings and local queues. Close INFORMANT normally before copying a data folder; item/project JSON exports provide a separate way to carry saved content between devices.
 
+## Shared Reader queue
+
+- Android, Windows and Linux use the signed-in RykerSoft account. One XTEINK X4 Pro with compatible INFORMANT companion firmware can link to the account. Android supports camera scanning. All platforms support manual entry.
+- Up to 200 queued items and 2 MiB per EPUB. The service stores snapshots in Firebase until verified delivery or removal. It retains operation IDs to prevent duplicate retries. Signed-out drafts stay local.
+- The reader joins a saved network only for manual queue checks and requires at least 20% battery for account Sync.
+
 ## Direct reader sending
 
 - Android, Windows and Linux send reviewed current-tab content directly to CrossPoint without requiring the standalone Inbox app or a pairing JSON file.
@@ -67,6 +73,6 @@
 
 ## Distribution
 - RykerSoft hub installs the signed APK from `rykergrey/RykerSoft-APKs` releases (`informant-v<version>`)
-- Android downloads use `informant-v1.6.0`, and both desktop editions use `informant-v1.6.1`.
+- Android, Windows and Linux use `informant-v1.6.2`.
 - Hub docs are served from `RykerSoft-APKs/docs/informant/`
 - Hub gallery screenshots live in `rykergrey/RykerSoft` → `screenshots/informant/`

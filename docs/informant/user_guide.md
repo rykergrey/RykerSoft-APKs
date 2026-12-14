@@ -26,11 +26,11 @@ Research workspace for YouTube videos, articles, and Reddit posts — saved as i
 
 ### Desktop downloads and storage
 
-In an installed Windows copy or a Linux AppImage, open **Settings → General → App updates** and choose **Check for updates**. Select **Download** when an update appears, then install it when ready. Version 1.6.1 skips releases for other platforms.
+In an installed Windows copy or a Linux AppImage, open **Settings → General → App updates** and choose **Check for updates**. Select **Download** when an update appears, then install it when ready. The updater skips releases for other platforms.
 
 If an older copy says that `latest.yml` or `latest-linux.yml` is missing, check again after refreshing the app. You can also close INFORMANT and run the latest Windows Setup installer or replace the Linux AppImage. Keep your library and settings. Portable Windows and Linux archive users update manually.
 
-RykerSoft offers Windows 1.6.1 and Linux 1.6.1 alongside Android 1.6.0. Run the Windows Setup installer or make the Linux AppImage executable and open it. Both include the app runtime. Close INFORMANT before updating. Windows libraries live in `%APPDATA%\INFORMANT`. On first launch, the installer edition copies a legacy portable library from Downloads when it finds one. Linux normally uses `~/.config/informant/`. Either desktop edition continues to use an existing adjacent `informant.db` or legacy `supertube.db` in its original location.
+RykerSoft offers INFORMANT 1.6.2 on Android, Windows and Linux. Run the Windows Setup installer or make the Linux AppImage executable and open it. Both include the app runtime. Close INFORMANT before updating. Windows libraries live in `%APPDATA%\INFORMANT`. On first launch, the installer edition copies a legacy portable library from Downloads when it finds one. Linux normally uses `~/.config/informant/`. Either desktop edition continues to use an existing adjacent `informant.db` or legacy `supertube.db` in its original location.
 
 Keep the application profile when replacing the app. Export items or projects before switching machines. For a full backup, close INFORMANT and copy the data folder, including any SQLite sidecars. Check the saved library before removing an older folder.
 
@@ -162,6 +162,18 @@ Notes:
 
 ## 11. Send to a CrossPoint reader
 
+### Shared queue for the XTEINK X4 Pro
+
+This feature requires INFORMANT companion firmware with **Menu → Link account**. Installing the app does not update reader firmware. If you use the earlier desktop pairing, switching to an account leaves your previous files in Library.
+
+1. Sign in to the same RykerSoft account on your phone and computer. Save a Wi-Fi network on the reader.
+2. Open **Menu → Link account** on the reader. In **Reader queue** on Android, choose **Scan QR code**, compare the characters and tap **Link reader**. Desktop users can enter the 24 characters manually. Keep the code private.
+3. Choose **Queue** on a content tab. This uploads a snapshot to your account. If you see **Waiting for upload**, reopen that app online and wait for the snapshot to reach the account queue.
+4. Press **Sync now** on the reader. You can close the apps after upload. The reader checks only on request. Verified items leave the queue after confirmation. Press Sync again for any remaining items.
+5. **Manage reader** lets you disconnect. **Last sync** shows the last verified delivery or successful empty check. Saved EPUBs and reading progress stay on the reader.
+
+### Direct sending
+
 Use direct sending from Android, Windows or Linux. The standalone CrossPoint Inbox app and pairing JSON files are optional for this flow.
 
 1. Connect the sending phone or computer and the reader to the **same Wi-Fi** first. Wake the reader and open **Receive from phone**; INFORMANT cannot wake it or start this mode remotely.
@@ -175,9 +187,9 @@ Use direct sending from Android, Windows or Linux. The standalone CrossPoint Inb
 
 INFORMANT remembers each app's verified reader connection and keeps the editable address draft separately. A fresh unpaired field starts with **192.168.1.**; replace or complete it with the reader's actual address. Each edit, including a partial address or a deliberately blank field, is retained when reopening the review or app. Typing does not connect: **Connect reader** validates the address and reader identity. A saved connection alone is not **Ready**; reopen Receive mode and use **Retry connection** if needed. Choose **Forget this reader** before connecting a different reader.
 
-### Queue now, send later
+### Signed-out queue and earlier local drafts
 
-Choose **Queue** from the reader menu to save the current tab's exact snapshot on this device without connecting or sending. **Queue for later** in the editable review saves that edited snapshot. The local queue remains after closing INFORMANT and is separate from desktop Inbox publishing.
+When signed out, choose **Queue** from the reader menu to save the current tab's exact snapshot on this device without connecting or sending. **Queue for later** in the editable review saves that edited snapshot. The local queue remains after closing INFORMANT and is separate from desktop Inbox publishing.
 
 Open **Reader queue** from the home screen or reader menu when ready. Connect the awake reader on the same Wi-Fi, then choose **Send queued items**. Items send one at a time, oldest first, and leave the waiting list only after a verified transfer; receipts remain under **Saved for reader**. Keep INFORMANT in the foreground. A failure or backgrounding pauses the batch and preserves unsent items for retry. Select a title to review its saved snapshot, or **Remove from queue** to remove the local entry.
 

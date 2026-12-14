@@ -2,7 +2,19 @@
 
 The expanded item toolbar offers **Reader** on phones and **Send to reader** on larger screens. Tapping it opens a small menu: **Queue** saves the selected content for later; **Send now** opens the editable review; **Reader queue** opens pending items. It captures the selected article/Reddit post, transcript, notes, bookmarks, comments, chat, Info, or analysis/custom action. Project panels capture their current chat, action output, or selected Texts items. Current unsaved notes and transcript/rich-text edits are preserved. Empty tabs report no content; they never substitute another tab. A later tab change cannot change a queued snapshot or an open review, and closing a pending review invalidates its eventual response.
 
-## Queue now, send later
+## Shared queue for the X4 Pro
+
+Sign in to the same RykerSoft account in both INFORMANT apps. Choose **Queue** on a tab to save that exact snapshot to your account. With the app open, uploads retry on reconnect. **Waiting for upload** means only this installation has the snapshot. Once uploaded, both devices can see it in **Reader queue** and either can remove it. Signing in does not upload older signed-out items.
+
+On the reader, save a Wi-Fi network and open **Menu → Link account**. Switching from an existing desktop pairing keeps earlier EPUBs in Library. On Android, open **Reader queue → Scan QR code** and point the camera at the Link account screen. Compare the three groups of characters, then tap **Link reader**. Cancel returns to setup without pairing. On desktop, or if camera access is unavailable, type the 24 characters shown below the QR code. Android offers **Enter code manually**. Keep the QR and manual code private. Both contain the same stable device fingerprint. The reader can remain offline for this step.
+
+**Linked** describes the account association. **Last sync** is the most recent time the service accepted a delivery receipt or a successful empty check. Some items may still be waiting after a partial sync. Use **Manage reader** to see the code suffix and disconnect. The Wi-Fi and address codes under direct receive cannot link an account. One reader can link to the account at a time. **Disconnect reader** stops future downloads and keeps the queue and downloaded files.
+
+Choose **Menu → Sync now** on the reader. It checks the account only on this action. You can close both apps once the items appear in the account list. The reader downloads batches of up to 20 during one connection, saves verified files and confirms each revision. If the network drops or a large batch takes too long, press Sync again. An unconfirmed item remains available for retry. Done, reading position and highlights stay on the reader.
+
+The account holds up to 200 waiting items, each with a maximum 2 MiB EPUB. The service stores snapshots in Firebase until acknowledged or removed. Delivery deletes the corresponding payload chunks. A small record of the operation ID remains to prevent an offline retry from restoring a delivered item. The same unchanged item queued twice while pending uses one entry. A new request after delivery creates a new copy.
+
+## Signed-out queue and older local items
 
 Choose **Queue** to save an exact snapshot on this device without connecting or starting a transfer. You can queue multiple items while offline, close INFORMANT, and return another day. The queue uses IndexedDB with one record per reviewed snapshot and has no fixed item-count or aggregate-size limit; available device storage and the reader's per-item content limits still apply. Queueing the same unchanged snapshot twice keeps one pending entry; distinct items and edited revisions keep separate snapshots.
 

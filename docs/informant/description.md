@@ -1,6 +1,7 @@
 Local workspace for researching YouTube videos, articles, and Reddit posts. Import directly as individual home items, organize them into projects when ready, and keep notes and bookmarks on each item. Run chat or analysis against the material you collected. No YouTube account login — API keys go in Settings.
 
 ## Features
+- Paste links directly on Home or while reading. Import multiple Wire entries into a new or existing project.
 - **Home** shows open tab counts and a floating **+** with a clipboard preview and manual text entry.
 - **Share items and projects** as independent copies, read-only links, or shared copies with per-tab permissions. Include only the material you choose.
 - **Research and Polls** bring public contributions to matching YouTube videos. Review text before publishing and vote once per poll with your Google account.
@@ -11,7 +12,7 @@ Local workspace for researching YouTube videos, articles, and Reddit posts. Impo
 - Multi-select Library items to group into a new project, add to an existing project, or delete in bulk
 - Improved Android article extraction, including Daily Mail, with direct on-device retrieval and no automatic third-party scraper fallback
 - Direct Send to reader from Android, Windows and Linux via the long-press / right-click tab context menu (Send now, Queue for reader, or open Reader queue) without cluttering the tab bar; remember the reader address and verify each transfer without requiring CrossPoint Inbox or a pairing file
-- Local Reader queue for exact snapshots saved offline and sent later while INFORMANT is in the foreground; optional desktop Inbox publishing remains a separate choice
+- Sign in to share a Reader queue across devices. Link a compatible XTEINK X4 Pro with a QR code on Android or a manual code on desktop. Signed-out queues stay local.
 - Android share-target: share a link into INFORMANT to import and open it directly
 - Settings → General → URL import behavior restores the original new/existing project chooser
 - Per-item tabs for notes, bookmarks, transcripts, comments, chat, and custom AI actions
@@ -53,9 +54,9 @@ Items marked * require administrator-granted RykerSoft Pro access for this packa
 * **Family-and-friends Pro access** — After an administrator grants INFORMANT to a specific RykerSoft UID, the app loads its package-scoped Story Engine, Gemini, OpenAI, YouTube, transcript, Webshare, and ElevenLabs credentials for that signed-in session, and defaults text-to-speech to Story Engine
 
 ## Platforms
-- **Android 1.6.0 (versionCode 43)** uses Capacitor and on-device storage. Install the signed APK from RykerSoft.
-- **Windows 1.6.1 (x64)** uses the Setup installer with built-in updates.
-- **Linux 1.6.1 (x64)** is available as an AppImage or a `tar.gz` bundle.
+- **Android 1.6.2 (versionCode 44)** uses Capacitor and on-device storage. Install the signed APK from RykerSoft.
+- **Windows 1.6.2 (x64)** uses the Setup installer with built-in updates.
+- **Linux 1.6.2 (x64)** is available as an AppImage or a `tar.gz` bundle.
 
 ## Requirements
 Notes, bookmarks, portable project exchange, and System/Piper TTS need no provider account. Public users bring their own provider keys. Family and friends receive Pro only after an administrator grants `com.rykersoft.informant` to their authenticated RykerSoft UID; INFORMANT then loads only that package's keys into memory for the signed-in session. No reusable unlock code or global family role is used. Legacy password users can link Google without changing their Firebase UID or entitlement data.

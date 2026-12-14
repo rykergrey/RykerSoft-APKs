@@ -1,5 +1,13 @@
 # Release notes
 
+## v1.6.2 — Android, Windows and Linux · 2026-12-14
+
+- Queue an article or transcript from your phone or computer and see what’s waiting on both devices.
+- Link a compatible XTEINK X4 Pro by scanning its QR code on Android or entering the code on desktop. Press Sync now on the reader to download items and see the last sync time in INFORMANT.
+- Paste a link on Home to import it. While reading, paste to add a separate item or start a project with both articles.
+- In Wire, find feeds from website URLs, select several videos and import them together into a new or existing project.
+- Open items from the list or card view, tap anywhere on a card in selection mode, and delete from the button beside the menu.
+
 ## v1.6.1 — Windows and Linux · 2026-12-12
 
 - Windows and Linux now check for updates built for your platform. Android-only releases no longer trigger missing update file errors.
