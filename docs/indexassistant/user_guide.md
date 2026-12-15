@@ -4,6 +4,7 @@
 - [Updating Index](#updating-index)
 - [Chats, topics, and threads](#chats-topics-and-threads)
 - [Family contacts and messages](#family-contacts-and-messages)
+- [Workshop](#workshop)
 - [Alerts and callbacks](#alerts-and-callbacks)
 - [Calendar & To-Do](#calendar--to-do)
 - [2-Way Push-to-Talk Radio](#2-way-push-to-talk-radio)
@@ -46,6 +47,12 @@ Index checks when you open the app and periodically in the background. Starting 
 5. For a recurring message, try “Remind Sam to do homework every day at 5 PM.” Check the time zone and wording. Choose **Schedule daily** or say **confirm daily reminder** when offered. **Confirm reminder** is for a one-time reminder. Stop future occurrences from the card or **Settings → Family → Outgoing reminders**. The sending phone needs connectivity. Delivery may be late.
 6. Recipients can read, play and answer a message from your AI contact without adding it to their own roster. The contact’s name and your name appear together. Recipients have no access to your private chat, credentials or tools.
 7. Open your original message card to see up to four later messages from recipients in that room. These may include other topics. **Get a private report** sends your original message and those updates to the contact’s model for a summary. **Draft a follow-up** lets you review the quoted text and request a reply. Each outgoing follow-up needs approval.
+
+## Workshop
+
+In a private chat, ask a contact to make something. For example, attach a PDF and ask “Turn this into a video.” Include the details and files for this request. Open **Workshop → Needs you** to answer a question, **Working** to check progress or **Finished** to open files and request changes. Choose **Check for updates** if you miss a notification.
+
+Household owners can select a member in **Settings → Administration** to set limits, file permissions and review requirements. Automatic starts require a paired computer. Download the [optional worker and setup guide](https://github.com/rykergrey/RykerSoft-APKs/releases/tag/indexassistant-v1.79.0) and read workshop-engine.md before enabling access. Use a separate restricted environment for each member. Personal developer connections and alerts remain in **Settings → T3 Code**.
 
 ## Alerts and callbacks
 

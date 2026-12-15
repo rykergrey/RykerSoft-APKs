@@ -1,5 +1,10 @@
 # Index Assistant updates
 
+## 1.79.0 · 2026-12-15
+- Ask Index to make a flyer, image, website or video. Open Workshop to follow progress, answer questions, request changes and save finished files.
+- Household owners can set permissions, limits and review requirements for each person under Settings → Administration. Automatic creation requires a paired computer for that member. Existing requests stay under manual review until setup.
+- Personal projects keep their own T3 Code controls, including model selection and project alerts.
+
 ## 1.78.0 · 2026-12-14
 - Operator can now alert you sooner when a new version of Index is published. If a push is delayed or unavailable, Index also checks when you open the app and periodically in the background.
 - Tap Download and install in Operator’s message. If Android asks for install access, turn on Allow from this source for Index and return. On older versions, tap Download and install again.

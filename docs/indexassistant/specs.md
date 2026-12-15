@@ -1,5 +1,6 @@
 # Index Assistant requirements
 
+- Automatic Family Workshop tasks require a paired computer running Java 17 or later, a separate restricted T3 Code environment for each member and tools for the requested output. Manual review remains available without pairing.
 - Android 10 (API 29) or later
 - Updates require internet access and permission to install apps from Index. Faster notices use Firebase Cloud Messaging on devices with Google Play services. Background checks also work without it.
 - Package `com.rykersoft.indexassistant`

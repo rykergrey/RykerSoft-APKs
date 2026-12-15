@@ -2,6 +2,8 @@
 
 Index Assistant is a voice, calendar, and group-chat communicator for Android built around a team of AI contacts. Talk to them by holding the Index 01 ring, a Bluetooth microphone, the phone's mic, or the 2-Way Push-to-Talk Radio console, and the right contact answers in its own voice, in a Graphite Console chat thread, on your Pebble watch, or both. Your main assistant coordinates everyday tasks and works alongside specialists you add or pull into any conversation, each with its own role, voice, model, and permissions.
 
+Ask a contact to create a flyer, website, image or video. Open **Workshop** to see work in progress, answer questions and save finished files. Household owners choose which requests need review and can pair a computer for each member.
+
 Manage your full schedule directly in the built-in **Calendar & To-Do** tab with two-way sync across multiple Google accounts (Personal and Work), keep shared long-term memory in an editable **Personal Wiki**, set alarms and callbacks that ring like a call, and connect to your other RykerSoft apps (Hyperscribe Mobile, SuperThinking, Better Tracking, and T3 Code) when you allow it. A guided **Setup & Feature Tour** walks new users through every feature and integration step by step.
 
 ## Features
