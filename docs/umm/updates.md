@@ -1,6 +1,6 @@
 # Umm updates
 
-## 0.5.2 · 2026-12-15
+## 0.5.3 · 2026-12-15
 - Open App updates in the settings beside Meadow sounds to check for a new version and review the release notes.
 - On Android, the app verifies the download before asking you to confirm installation.
 - You can turn off automatic startup checks and still check manually.
