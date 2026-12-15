@@ -2,6 +2,7 @@
 
 - [Getting started](#getting-started)
 - [Updating Index](#updating-index)
+- [Reporting problems with Patch](#reporting-problems-with-patch)
 - [Chats, topics, and threads](#chats-topics-and-threads)
 - [Family contacts and messages](#family-contacts-and-messages)
 - [Workshop](#workshop)
@@ -27,6 +28,19 @@
 4. Tap **Update** in Android’s installer. Your chats and settings stay in place. You can turn off access afterward under **Settings → Apps → Special app access → Install unknown apps → Index**. The path varies by phone.
 
 Index checks when you open the app and periodically in the background. Starting with 1.78.0, compatible phones also receive a push when a release appears in the RykerSoft catalog. Offline phones and Android battery restrictions can delay the alert.
+
+## Reporting problems with Patch
+
+If a contact misses a reply or an action seems incomplete, describe what happened and ask Operator to log an Index issue. Check whether the action already happened before trying it again. If you have T3 Code access, the chat menu also offers **Troubleshoot in T3 Code**.
+
+**Patch** is an optional developer contact for administrators of the private Index source repository. On the owner’s phone, open **Settings → T3 Code**, connect your personal Linux release computer with Start and steer access, refresh its projects and choose **Set up Patch**. Select the Index project. Use the GitHub settings button to create a fine-grained token for that repository alone with read-only Contents access. Enter it in the secure field and choose **Enable Patch**. Keep tokens out of chat and reports.
+
+1. Ask Operator or Patch to investigate a failed action with T3, or use **Review with Patch** from the affected conversation. Inspect the messages and diagnostic events. Remove anything unrelated or private. **Investigate and fix** sends the reviewed report to T3 and its coding provider and authorizes a separate repair branch and private test build.
+2. Check the private Patch conversation for progress and questions. Some computer permissions need attention in T3. Background updates can be delayed. You can reopen active reports or turn recurring failure alerts off in T3 Code settings.
+3. Tap **Download and install** and approve the update in Android. Reopen Index and test the original task. Use **Still broken** or **New problem** to prepare a follow-up for the same repair. Private tests update your installed app in place. Returning to a public version can require a newer build.
+4. If it works, choose **Fixed**, then **Review release**. Check the version, changes and file digest. **Merge and publish** authorizes the source merge and release of that exact tested build to RykerSoft. Patch checks publication before confirming success.
+
+Closing a report or disconnecting stops tracking on this phone. Work or publication already authorized on the computer can continue. Regular public updates through Operator are independent of Patch.
 
 ## Chats, topics, and threads
 

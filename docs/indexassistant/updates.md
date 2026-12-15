@@ -1,5 +1,10 @@
 # Index Assistant updates
 
+## 1.80.0 · 2026-12-15
+- Index maintainers can set up Patch in Settings → T3 Code. Ask Operator about a missed reply or failed action, then review the recent messages and diagnostics before starting a repair.
+- Follow progress, answer questions and install a private test build from the Patch chat. Report what still needs work or approve the tested version for RykerSoft.
+- Patch can flag stalled replies and recurring problems privately. You decide which reports to send.
+
 ## 1.79.0 · 2026-12-15
 - Ask Index to make a flyer, image, website or video. Open Workshop to follow progress, answer questions, request changes and save finished files.
 - Household owners can set permissions, limits and review requirements for each person under Settings → Administration. Automatic creation requires a paired computer for that member. Existing requests stay under manual review until setup.
