@@ -1,48 +1,41 @@
-# Rush User Guide
+# Rush user guide
 
-Rush is an unofficial, offline-first companion for exploring the band's catalog and building a personal collection.
+## Start on Home
 
-## Table of Contents
+Choose **Edit Home** to select shortcuts in the order you want. **Continue** reopens recent albums, songs and reading positions. Use **Discover** to try an instrumental, a deep cut or an unrated song. Filter by decade and choose **Another** to change the pick.
 
-- [1. Start Exploring](#1-start-exploring)
-- [2. Browse Albums and Songs](#2-browse-albums-and-songs)
-- [3. Use Videos and External Links](#3-use-videos-and-external-links)
-- [4. Build My Collection](#4-build-my-collection)
-- [5. Export and Import](#5-export-and-import)
-- [6. Search, Timeline, and The Band](#6-search-timeline-and-the-band)
-- [7. Data and Privacy](#7-data-and-privacy)
+## Find a line or compare versions
 
-## 1. Start Exploring
+Search for a phrase, title, contributor or private note. Tap a lyric match to open the reader at that line. Use **Find** to move between matches. Expand the recordings below a result or open **Versions** on the song page. Choose **Compare** to see two recordings together. Use **Prefer version** on the take you want to keep.
 
-Open the Home screen to use the featured spotlight and shortcuts into the discography, collection, timeline, band history, search, random songs, and random videos. The catalog is bundled with the application, so ordinary browsing works offline.
+In **Discography**, open a release to see its tracks, story and videos. **Details** includes credits, liner notes and awards. Use the track menu or long press for quick actions.
 
-## 2. Browse Albums and Songs
+## Read while listening
 
-Use Discography filters to browse studio, live, and solo releases or group albums by decade. Open an album for its overview, tracks, credits, liner notes, awards, artwork, and available video links. Open a song to read lyrics, see where it appears, and review its videos.
+Select text to save a quote. The same passage can appear on other recordings with matching lyrics. **Quotes** lets you choose a highlight color and return to a passage. **Reading** controls type, line spacing, screen timeout and scrolling speed. Choose **Focus** to hide the extra controls, or **Sections** to jump between movements.
 
-Long-press a track for quick collection actions, playback through an available external player, or an external search. Where both covers are available, use the artwork control to flip between front and back images.
+Use **Link audio** on a track to choose a local file or add a direct HTTPS link. For timed lyrics, choose local audio, then open **Reader**, **Reading** and **Load synced LRC**. Choose an LRC file that matches your recording and tap **Sync audio**. External player searches do not synchronize the reader. Mark a track listened when you want it to appear in listening history.
 
-## 3. Use Videos and External Links
+## Explore concerts, videos and artwork
 
-Album and song video tabs organize official and user-added YouTube links. Choosing a video or a buy/stream link leaves Rush and opens the appropriate external application or browser. Internet access is required only for that external content.
+In **Tours**, search by date, city or venue. Open a show to mark attendance, save a memory or attach a photo or ticket. **Concert journal** gathers your saved shows. Repertoire lists songs reported on a tour. A show may have a shorter list or no individual song records.
 
-## 4. Build My Collection
+Browse **Videos** by category and save favorites or items to watch later. Add personal YouTube links from the song’s Videos tab. In **Artwork**, swipe between releases and tap an image to zoom. Open **Record shelf** to add a copy or wishlist entry.
 
-Pin albums, songs, covers, lyric excerpts, and other items you want to revisit. Add ratings, personal notes, selected lyric quotes, and custom YouTube links. My Collection can be searched and filtered without changing the bundled source catalog.
+## Build a setlist
 
-## 5. Export and Import
+Open **Setlists** and create a list or start from a preset. Add recordings, move them between sets and the encore, then drag the handles or use **Up** and **Down**. The runtime flags unknown lengths. **Share** sends the program and runtime without your private notes.
 
-Export My Collection to a JSON backup before moving devices or making major changes. During import:
+## Protect your collection
 
-- **Merge** adds imported pins, quotes, notes, links, and ratings while keeping existing collection data.
-- **Replace** clears the current collection and uses the imported backup instead.
+Open **My Collection** and choose **Export data** to save a JSON backup. Keep the file private. **Import data** previews a backup before you decide what to do.
 
-Review the choice carefully before confirming Replace. Keep exported files somewhere you trust; they can contain personal notes and collection history.
+- **Merge** adds saved items and keeps your current ratings when they conflict.
+- **Replace** asks for confirmation and keeps a local copy of your previous collection.
+- **Restore previous** returns to that copy. Keep a separate export for longer-term recovery.
 
-## 6. Search, Timeline, and The Band
+On another device, choose the local photos, scans and audio files again. If Rush cannot read the stored collection, use the recovery controls in My Collection.
 
-Search finds albums and songs by title or available lyric content. Timeline presents the studio catalog chronologically. The Band section provides history and pages for Geddy Lee, Alex Lifeson, and Neil Peart. Random Song and Random Video offer quick discovery when you do not have a specific destination in mind.
+## Check for updates
 
-## 7. Data and Privacy
-
-Rush does not require a RykerSoft account. Its bundled catalog and personal collection work locally, and collection data stays on the device unless you explicitly export it. The application is unofficial and is not affiliated with Rush or Anthem Entertainment.
+Open **Check for updates** on Home or in the navigation drawer. You can disable automatic checks and still check manually. Android asks you to confirm installation.

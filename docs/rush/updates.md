@@ -1,4 +1,12 @@
-# Rush Release Updates & History
+# Rush release history
+
+## 1.1.0 · 2026-12-15
+- Find a lyric, jump to the matching line and compare recordings of the same song.
+- Adjust the reader, save colored quotes and follow a local recording with a matching LRC file.
+- Explore 26 tours, find shows by city or venue and keep a private concert journal.
+- Build and share a dream setlist, catalog your records and browse the artwork gallery.
+- Customize Home, pick up where you left off and try the daily trivia challenge.
+- Preview collection backups before importing and recover the previous collection after replacing it.
 
 ## 1.0.3 · 2026-12-15
 - Open App updates in Home, above Featured to check for a new version and review the release notes.

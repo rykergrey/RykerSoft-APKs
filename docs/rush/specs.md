@@ -1,27 +1,20 @@
-# Rush Technical Specifications
+# Rush for Android
 
-## Platform and Release
+- Version 1.1.0, build 5
+- Android 8.0 or newer
+- Android package `com.rykersoft.rush`
+- Free to use without an account
 
-- **Platform:** Native Android application written in Kotlin
-- **UI:** Jetpack Compose with Material 3
-- **Package ID / namespace:** `com.rykersoft.rush`
-- **Version:** 1.0.2 (`versionCode` 3)
-- **Minimum Android:** Android 8.0 / API 26
-- **Target Android:** API 35
-- **Java/Kotlin target:** Java 17
+## Offline catalog
 
-## Architecture and Storage
+The app includes 38 releases, 521 track appearances, 26 tours and 2,229 concert listings. Song records are available for 1,098 individual shows. Coverage varies by date. Tour repertoires summarize songs reported across multiple performances. The reader displays the composition text, including for live excerpts.
 
-- Single Android application module with Compose navigation and screens
-- Offline bundled discography and media assets
-- Kotlin serialization for structured catalog and collection data
-- DataStore-backed local preferences and collection state
-- Coil image loading for bundled and linked artwork
-- JSON export and merge-or-replace import for the user's collection
+## Media and connectivity
 
-## Privacy and Connectivity
+The catalog, reader, collection and journal work offline. Streaming services, YouTube videos and thumbnails, external links and app updates use an internet connection. Some playback options require a separate app or subscription. For synchronized lyrics, choose your own local audio and a matching LRC file.
 
-- Core catalog browsing and collection features work locally without an account.
-- Collection data is stored on the device unless the user explicitly exports it.
-- External Rush and YouTube links open only when the user chooses them.
-- The application has no Windows release target in the RykerSoft catalog.
+## Storage and privacy
+
+Rush saves your collection on the device. A collection backup contains private notes, journal entries, setlists and media references. Audio, photos and scans remain in their original locations. Home settings, reading positions and trivia scores are device preferences and are outside the collection backup.
+
+Rush is an unofficial companion and is unaffiliated with Rush or Anthem Entertainment.
