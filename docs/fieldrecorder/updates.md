@@ -1,5 +1,10 @@
 # Updates
 
+## 1.2.1 · 2026-12-15
+- Open App updates in Settings, beside your RykerSoft account to check for a new version and review the release notes.
+- On Android, the app verifies the download before asking you to confirm installation.
+- You can turn off automatic startup checks and still check manually.
+
 ## 1.2.0 — December 9, 2026 (Android code 4)
 
 - ScribeHouse is now the default speech-to-text engine for spoken answers and deck questions, with automatic fallback to Groq.

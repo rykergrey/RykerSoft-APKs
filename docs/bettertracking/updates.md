@@ -1,5 +1,10 @@
 # Release notes
 
+## 1.16.1 · 2026-12-15
+- Open App updates in Profile → Preferences to check for a new version and review the release notes.
+- On Windows portable and Linux AppImage, you can now download a verified update and restart to install it.
+- You can turn off automatic startup checks and still check manually.
+
 ## v1.16.0 — December 9, 2026
 
 - ScribeHouse is now the default speech-to-text engine for voice logging and dictation, with automatic fallback to Groq and OpenAI

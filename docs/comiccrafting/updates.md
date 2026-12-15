@@ -1,5 +1,10 @@
 # Updates
 
+## 1.1.2 · 2026-12-15
+- Open App updates in the RykerSoft account panel to check for a new version and review the release notes.
+- On Windows portable and Linux AppImage, you can now download a verified update and restart to install it.
+- You can turn off automatic startup checks and still check manually.
+
 ## 1.1.1 — September 10, 2026
 - Fixed clipped menus on narrow screens.
 - Tap images and captions to edit; drag or swipe to browse versions.

@@ -1,3 +1,8 @@
+## 2.26.1 · 2026-12-15
+- Open App updates in Settings, below the section list to check for a new version and review the release notes.
+- On Android, the app verifies the download before asking you to confirm installation.
+- You can turn off automatic startup checks and still check manually.
+
 ## 2.26.0 · 2026-12-10
 - Search across Inbox, Actions, Calendar, and Settings now supports `;` to match any term (e.g. `Jim; Tom; Jerry`) and `+` to require all terms in any order (e.g. `Jim + Tom + Jerry`)
 - Unified Inbox item reminders with Calendar & Reminders: the Viewer tab is now Reminders and adding or editing a reminder on an Inbox item creates a Calendar reminder linked to that item, with Inbox badges and the Reminders filter reflecting linked Calendar reminders

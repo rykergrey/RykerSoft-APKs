@@ -1,5 +1,10 @@
 # Release notes
 
+## 1.6.4 · 2026-12-15
+- Open App updates in Settings → General to check for a new version and review the release notes.
+- On Android, the app verifies the download before asking you to confirm installation.
+- You can turn off automatic startup checks and still check manually.
+
 ## v1.6.3 — Android, Windows and Linux · 2026-12-14
 
 - Fix a black screen when opening items with saved or synced chat history. Older conversations reopen with the item.

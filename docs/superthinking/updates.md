@@ -1,5 +1,11 @@
 # Release notes
 
+## 2.3.7 · 2026-12-15
+- Open App updates in System Settings, beside the Index controls to check for a new version and review the release notes.
+- On Windows portable and Linux AppImage, you can now download a verified update and restart to install it.
+- Keep using your package manager for the Arch package.
+- You can turn off automatic startup checks and still check manually.
+
 ## v2.3.6 (Android, Windows, Linux)
 - Story Engine text-to-speech is now supported for reading notes and actions aloud.
 - ScribeHouse is now the default speech-to-text engine for dictation and audio/video transcription, with automatic fallback to Groq and OpenAI.

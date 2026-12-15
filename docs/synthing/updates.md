@@ -1,5 +1,10 @@
 # Synthing Updates
 
+## 1.0.16 · 2026-12-15
+- Open App updates in System Settings to check for a new version and review the release notes.
+- On Android, the app verifies the download before asking you to confirm installation.
+- You can turn off automatic startup checks and still check manually.
+
 ## v1.0.15
 
 September 30, 2026 — Preview keyboard alignment fix. Android versionCode **16**.

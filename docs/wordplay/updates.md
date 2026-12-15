@@ -1,5 +1,10 @@
 # Updates
 
+## 1.5.6 · 2026-12-15
+- Open Notifications to check for updates on Android and desktop.
+- On Windows portable and Linux AppImage, you can now download a verified update and restart to install it.
+- You can turn off automatic startup checks and still check manually.
+
 ## v1.5.5 — Taps that count once
 
 - Axle: a tap on a letter types it once. A finger that wobbled at the edge of a key could type the letter again, so two taps sometimes gave three letters. Dragging off a letter and back onto it still repeats it on purpose.

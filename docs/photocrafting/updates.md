@@ -1,5 +1,10 @@
 # Photocraft.ing Updates
 
+## 1.0.5 · 2026-12-15
+- Open App updates in Settings to check for a new version and review the release notes.
+- On Windows portable and Linux AppImage, you can now download a verified update and restart to install it.
+- You can turn off automatic startup checks and still check manually.
+
 ## v1.0.4
 
 - ScribeHouse is now the default speech-to-text engine for voice prompts in chat and Action Builder, with automatic fallback to Groq and OpenAI

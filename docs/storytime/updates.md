@@ -1,5 +1,10 @@
 # Storytime Updates
 
+## 1.9.2 · 2026-12-15
+- Open Notifications to check for updates on Android and desktop.
+- On Windows portable and Linux AppImage, you can now download a verified update and restart to install it.
+- You can turn off automatic startup checks and still check manually.
+
 ## v1.9.1 — Android, Windows and Linux
 
 - Actor clip transcription now uses ScribeHouse first, with automatic fallback to Groq and OpenAI

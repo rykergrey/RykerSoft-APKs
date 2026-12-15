@@ -1,5 +1,11 @@
 # Updates
 
+## 0.4.12 · 2026-12-15
+- Open App updates in game settings to check for a new version and review the release notes.
+- On Android, the app verifies the download before asking you to confirm installation.
+- Replay calls from the results screen and hold to preview a song during setup.
+- You can turn off automatic startup checks and still check manually.
+
 ## 0.4.3 · version code 10 · 2026-10-30
 
 - One RykerSoft sign-in connects Android YouTube search and Pro answer judging.

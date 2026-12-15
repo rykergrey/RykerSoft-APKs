@@ -1,5 +1,10 @@
 # Updates
 
+## 2.0.4 · 2026-12-15
+- Open Updates in How to Play → Arcade Manual to check for a new version and review the release notes.
+- On Windows portable and Linux AppImage, you can now download a verified update and restart to install it.
+- You can turn off automatic startup checks and still check manually.
+
 ## v2.0.3 — Pass-and-Play Post-Round Initials & Mystery Scores
 
 - Moved Pass & Play initials entry to the end of each player's round so Player 1 and every player enter their initials after playing instead of beforehand

@@ -1,5 +1,10 @@
 # The Guile Family — Updates
 
+## 3.3.1 · 2026-12-15
+- Open App updates in game settings to check for a new version and review the release notes.
+- On Windows portable and Linux AppImage, you can now download a verified update and restart to install it.
+- You can turn off automatic startup checks and still check manually.
+
 ## 3.3.0 — version code 15
 
 * Now on Windows and Linux for the offline games, writing and saved packs. AI features remain on Android.

@@ -1,5 +1,10 @@
 # Earbound Updates
 
+## 0.11.1 · 2026-12-15
+- Open App updates in Settings → App & data to check for a new version and review the release notes.
+- On Windows portable and Linux AppImage, you can now download a verified update and restart to install it.
+- You can turn off automatic startup checks and still check manually.
+
 ## v0.11.0
 
 - Learn after any answer: tap Learn to see the answer explained, how it looks and sounds, what your choice actually was, and the lesson that teaches the two apart. You can carry on with Next straight from it

@@ -1,5 +1,10 @@
 # MechaMeme updates
 
+## 1.0.32 · 2026-12-15
+- Open App updates in Settings, above the palette to check for a new version and review the release notes.
+- On Windows portable and Linux AppImage, you can now download a verified update and restart to install it.
+- You can turn off automatic startup checks and still check manually.
+
 ## 1.0.31 — November 3, 2026
 
 - Now on Windows and Linux. Sign in with Google opens your web browser.
