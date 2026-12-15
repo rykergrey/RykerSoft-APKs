@@ -30,7 +30,7 @@ In an installed Windows copy or a Linux AppImage, open **Settings â†’ General â†
 
 If an older copy says that `latest.yml` or `latest-linux.yml` is missing, check again after refreshing the app. You can also close INFORMANT and run the latest Windows Setup installer or replace the Linux AppImage. Keep your library and settings. Portable Windows and Linux archive users update manually.
 
-RykerSoft offers INFORMANT 1.6.3 on Android, Windows and Linux. Run the Windows Setup installer or make the Linux AppImage executable and open it. Both include the app runtime. Close INFORMANT before updating. Windows libraries live in `%APPDATA%\INFORMANT`. On first launch, the installer edition copies a legacy portable library from Downloads when it finds one. Linux normally uses `~/.config/informant/`. Either desktop edition continues to use an existing adjacent `informant.db` or legacy `supertube.db` in its original location.
+RykerSoft offers INFORMANT 1.7.0 on Android, Windows and Linux. Run the Windows Setup installer or make the Linux AppImage executable and open it. Both include the app runtime. Close INFORMANT before updating. Windows libraries live in `%APPDATA%\INFORMANT`. On first launch, the installer edition copies a legacy portable library from Downloads when it finds one. Linux normally uses `~/.config/informant/`. Either desktop edition continues to use an existing adjacent `informant.db` or legacy `supertube.db` in its original location.
 
 Keep the application profile when replacing the app. Export items or projects before switching machines. For a full backup, close INFORMANT and copy the data folder, including any SQLite sidecars. Check the saved library before removing an older folder.
 
@@ -41,6 +41,11 @@ Keep the application profile when replacing the app. Export items or projects be
 3. Tap a transcript line or a timestamp citation to seek the player.
 4. Tap the permanent **Bookmark** action beside Share, Copy, and Export while watching. INFORMANT uses the complete transcript sentence nearest the playback position as the default title.
 5. Edit a bookmark's title with **Edit**, or tap its bookmark/timestamp control to open the exact fractional-second timestamp editor. Jump back from the Bookmarks tab later.
+
+### Finding similar videos
+Open a video and choose **Find similar** under the player, or the magnifying glass in the compact header. The configured Chat model uses the title, tags, description and samples of any saved transcript to suggest a research focus and editable searches. You can also type a query without AI. Searching requires a YouTube Data API key or a connected YouTube account.
+
+Choose **Find 5 videos**, then **3 more** or **5 more** to continue. Switching queries keeps one pool of unique results. Closing the research window keeps the pool while the source video stays open. Select a result to preview it, then add it to Home or an existing project. **New project with original video** copies the source and its saved work alongside the result. The new project stays selected for subsequent additions.
 
 ## 3. Picture-in-Picture while working
 

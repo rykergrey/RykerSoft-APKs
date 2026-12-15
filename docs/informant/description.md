@@ -1,6 +1,7 @@
 Local workspace for researching YouTube videos, articles, and Reddit posts. Import directly as individual home items, organize them into projects when ready, and keep notes and bookmarks on each item. Run chat or analysis against the material you collected. No YouTube account login — API keys go in Settings.
 
 ## Features
+- **Find similar** suggests YouTube searches for an open video. Combine results, preview them and save a pair of videos to a new project.
 - Paste links directly on Home or while reading. Import multiple Wire entries into a new or existing project.
 - **Home** shows open tab counts and a floating **+** with a clipboard preview and manual text entry.
 - **Share items and projects** as independent copies, read-only links, or shared copies with per-tab permissions. Include only the material you choose.
@@ -54,9 +55,9 @@ Items marked * require administrator-granted RykerSoft Pro access for this packa
 * **Family-and-friends Pro access** — After an administrator grants INFORMANT to a specific RykerSoft UID, the app loads its package-scoped Story Engine, Gemini, OpenAI, YouTube, transcript, Webshare, and ElevenLabs credentials for that signed-in session, and defaults text-to-speech to Story Engine
 
 ## Platforms
-- **Android 1.6.3 (versionCode 45)** uses Capacitor and on-device storage. Install the signed APK from RykerSoft.
-- **Windows 1.6.3 (x64)** uses the Setup installer with built-in updates.
-- **Linux 1.6.3 (x64)** is available as an AppImage or a `tar.gz` bundle.
+- **Android 1.7.0 (versionCode 47)** uses Capacitor and on-device storage. Install the signed APK from RykerSoft.
+- **Windows 1.7.0 (x64)** uses the Setup installer with built-in updates.
+- **Linux 1.7.0 (x64)** is available as an AppImage or a `tar.gz` bundle.
 
 ## Requirements
 Notes, bookmarks, portable project exchange, and System/Piper TTS need no provider account. Public users bring their own provider keys. Family and friends receive Pro only after an administrator grants `com.rykersoft.informant` to their authenticated RykerSoft UID; INFORMANT then loads only that package's keys into memory for the signed-in session. No reusable unlock code or global family role is used. Legacy password users can link Google without changing their Firebase UID or entitlement data.

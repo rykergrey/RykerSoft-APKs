@@ -3,9 +3,9 @@
 ## Package
 - **App name:** INFORMANT
 - **Android package ID:** `com.rykersoft.informant`
-- **Current Android version** 1.6.3 (versionCode 45)
-- **Published Windows download** 1.6.3 (x64 Setup installer)
-- **Published Linux downloads** 1.6.3 (x64 AppImage and `tar.gz`)
+- **Current Android version** 1.7.0 (versionCode 47)
+- **Published Windows download** 1.7.0 (x64 Setup installer)
+- **Published Linux downloads** 1.7.0 (x64 AppImage and `tar.gz`)
 
 ## Sharing on Android and desktop
 - Independent JSON copies contain selected sources and saved tabs. Local audio and video files stay on the sending device.
@@ -73,6 +73,6 @@
 
 ## Distribution
 - RykerSoft hub installs the signed APK from `rykergrey/RykerSoft-APKs` releases (`informant-v<version>`)
-- Android, Windows and Linux use `informant-v1.6.3`.
+- Android, Windows and Linux use `informant-v1.7.0`.
 - Hub docs are served from `RykerSoft-APKs/docs/informant/`
 - Hub gallery screenshots live in `rykergrey/RykerSoft` → `screenshots/informant/`

@@ -1,5 +1,11 @@
 # Release notes
 
+## 1.7.0 · 2026-12-15
+- Open Find similar on a video to get suggested YouTube searches based on its details and saved transcript, or type your own query.
+- Combine searches in one list, ask for 3 or 5 more videos at a time and preview each result inside INFORMANT.
+- Save a result to Home or an existing project, or create a project with the original video and its notes.
+- Scroll down to make room for content. Scroll back up to bring the toolbar and tabs back into view.
+
 ## 1.6.4 · 2026-12-15
 - Open App updates in Settings → General to check for a new version and review the release notes.
 - On Android, the app verifies the download before asking you to confirm installation.
