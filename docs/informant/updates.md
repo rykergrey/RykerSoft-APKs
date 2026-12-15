@@ -1,5 +1,9 @@
 # Release notes
 
+## 1.7.1 · 2026-12-15
+- Find similar now uses a YouTube play icon that matches the other video toolbar buttons.
+- Choose 3 more or 5 more and the list scrolls to the bottom as soon as new videos appear.
+
 ## 1.7.0 · 2026-12-15
 - Open Find similar on a video to get suggested YouTube searches based on its details and saved transcript, or type your own query.
 - Combine searches in one list, ask for 3 or 5 more videos at a time and preview each result inside INFORMANT.
