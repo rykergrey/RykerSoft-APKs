@@ -2,7 +2,7 @@
 
 ## Start on Home
 
-Choose **Edit Home** to select shortcuts in the order you want. **Continue** reopens recent albums, songs and reading positions. Use **Discover** to try an instrumental, a deep cut or an unrated song. Filter by decade and choose **Another** to change the pick.
+Open **Customize** beside Explore to choose shortcuts and reorder Home cards. **Continue** reopens recent albums, songs and reading positions, and **Artwork Vault** lets you browse covers right from Home. Use **Discover** to spin a random vinyl pick—an instrumental, a deep cut or an unrated song—filter by decade and swipe or tap **Spin Another** for a new pick.
 
 ## Find a line or compare versions
 

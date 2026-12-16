@@ -1,6 +1,6 @@
 # Rush for Android
 
-- Version 1.1.0, build 5
+- Version 1.2.0, build 6
 - Android 8.0 or newer
 - Android package `com.rykersoft.rush`
 - Free to use without an account

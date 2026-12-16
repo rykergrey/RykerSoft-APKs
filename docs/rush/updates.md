@@ -1,5 +1,12 @@
 # Rush release history
 
+## 1.2.0 · 2026-12-16
+- Redesigned every screen around Rush's album covers, stage photography and dynamic color palettes sampled live from each release.
+- Added 3D front-and-back album sleeve flips and a peeking spinning vinyl disc on Album pages and Vinyl Discovery.
+- Added a 3D cover-flow Artwork Gallery, a home Artwork Vault carousel and a Customize Home sheet.
+- Upgraded the Immersive Lyrics Reader with ambient artwork lighting, a floating transport dock and smooth fade framing.
+- Refreshed Tours, Concert Tickets, Musicians & Gear, Screening Room videos, Dream Setlists, Statistics and Rush Trivia with artwork zoom-out reveals.
+
 ## 1.1.0 · 2026-12-15
 - Find a lyric, jump to the matching line and compare recordings of the same song.
 - Adjust the reader, save colored quotes and follow a local recording with a matching LRC file.
