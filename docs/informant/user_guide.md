@@ -30,7 +30,7 @@ In an installed Windows copy or a Linux AppImage, open **Settings → General �
 
 If an older copy says that `latest.yml` or `latest-linux.yml` is missing, check again after refreshing the app. You can also close INFORMANT and run the latest Windows Setup installer or replace the Linux AppImage. Keep your library and settings. Portable Windows and Linux archive users update manually.
 
-RykerSoft offers INFORMANT 1.7.1 on Android, Windows and Linux. Run the Windows Setup installer or make the Linux AppImage executable and open it. Both include the app runtime. Close INFORMANT before updating. Windows libraries live in `%APPDATA%\INFORMANT`. On first launch, the installer edition copies a legacy portable library from Downloads when it finds one. Linux normally uses `~/.config/informant/`. Either desktop edition continues to use an existing adjacent `informant.db` or legacy `supertube.db` in its original location.
+RykerSoft offers INFORMANT 1.8.0 on Android, Windows and Linux. Run the Windows Setup installer or make the Linux AppImage executable and open it. Both include the app runtime. Close INFORMANT before updating. Windows libraries live in `%APPDATA%\INFORMANT`. On first launch, the installer edition copies a legacy portable library from Downloads when it finds one. Linux normally uses `~/.config/informant/`. Either desktop edition continues to use an existing adjacent `informant.db` or legacy `supertube.db` in its original location.
 
 Keep the application profile when replacing the app. Export items or projects before switching machines. For a full backup, close INFORMANT and copy the data folder, including any SQLite sidecars. Check the saved library before removing an older folder.
 
@@ -60,6 +60,7 @@ Choose **Find 5 videos**, then **3 more** or **5 more** to continue. The list sc
 On Android, paste an article link and press **Import**, or share a link to INFORMANT. The app retrieves the article directly on your phone and displays cleaned paragraphs, captions and images. Article import does not require a transcript or proxy key and does not automatically fall back to a third-party scraping service. Sites requiring interactive verification or JavaScript rendering may still fail. Use **Re-scrape article** to retry.
 
 - Articles open a reader tab; highlight text to bookmark quotes.
+- **Google Docs and Google Sheets** import like articles, saving a permanent local snapshot of the text, formatting, tables, and embedded images so your archive remains intact if the original document is changed or deleted. Sign in once with Google under **Settings → RykerSoft Account** (or **Google Account**) to import private Docs and Sheets you have access to alongside private YouTube playlists.
 - Reddit posts show the post body plus comments when available.
 - Notes, chat, and AI actions work the same way as on videos.
 
@@ -121,6 +122,7 @@ Every content tab has a speaker button. Opening it turns on **TTS mode** for tha
    - Stop / cancel generation
 8. Tap **Stop** anytime to cancel playback and queued generation without freezing the app.
 9. Unchanged Piper/ElevenLabs text is replayed from cache — it is not regenerated.
+10. On articles and Google Docs with images, toggle **IMG** in the TTS toolbar to speak context-aware image descriptions—including reading and explaining screenshots of text messages—prefetched ahead of playback and cached locally. You can choose which multimodal model handles image descriptions under **Settings → Models**.
 
 Tab scripts (when playing the whole tab from the start):
 - **Comments** — “Username said…” / “Username replied…”

@@ -3,9 +3,9 @@
 ## Package
 - **App name:** INFORMANT
 - **Android package ID:** `com.rykersoft.informant`
-- **Current Android version** 1.7.1 (versionCode 48)
-- **Published Windows download** 1.7.1 (x64 Setup installer)
-- **Published Linux downloads** 1.7.1 (x64 AppImage and `tar.gz`)
+- **Current Android version** 1.8.0 (versionCode 49)
+- **Published Windows download** 1.8.0 (x64 Setup installer)
+- **Published Linux downloads** 1.8.0 (x64 AppImage and `tar.gz`)
 
 ## Sharing on Android and desktop
 - Independent JSON copies contain selected sources and saved tabs. Local audio and video files stay on the sending device.
@@ -23,8 +23,7 @@
 - **Android:** minSdk 24, targetSdk/compileSdk 36; release builds need `android/keystore.properties`
 - **Packaged desktop:** Windows or Linux x64; Electron and its Node runtime are included, so end users do not need to install Node.js separately
 - **Development only:** Node.js is required to run or build the application from source
-- **Optional APIs:** Gemini, OpenAI Responses/Models APIs, YouTube Data API, YouTube Transcript API, ElevenLabs, Story Engine (`voicehouseConnection`), ScribeHouse (`scribehouseUrl` / optional `scribehouseApiKey`)
-- **Cloud Sync:** Optional per-user cross-device sync over Firebase Firestore (`users/{uid}/informantSync`, `informantItems`, `informantProjects`, `informantWire`) gated to the signed-in Google account owner; uses delta cursors, on-demand artifact hydration, and gzip compression for large payloads
+- **Optional APIs:** Gemini, OpenAI Responses/Models APIs, YouTube Data API, YouTube Transcript API, ElevenLabs
 - **Pro unlock:** Google authentication uses the named RykerSoft hub Firebase app (`rykersoft-abe84`); Android uses native Credential Manager, web uses Firebase popup auth, and packaged Electron uses a temporary loopback helper in the system browser
 - **Provider access:** Public users bring their own keys. Family-and-friends Pro is an administrator-managed Boolean grant at `users/{hubUid}/entitlements/apps` for the exact package `com.rykersoft.informant`; there is no reusable unlock code or global family role
 - **Provider security:** Manual keys remain local and take priority. An entitled account may read only `providerKeys/com.rykersoft.informant`; those keys are loaded into process memory for the signed-in session, cleared on sign-out, and never embedded in distributable artifacts
@@ -32,12 +31,13 @@
 
 ## Article retrieval
 - Android retrieves article HTML through native HTTP on the device and extracts a sanitized body using semantic article candidates and Readability. Article imports do not require transcript/proxy keys or automatically use a remote scraper.
+- Google Docs and Google Sheets URLs download public exports or authenticated Drive/Docs/Sheets exports using the unified Google OAuth session, archive embedded images locally (`media/{contentId}/` on desktop, embedded data URIs on Android), and survive upstream edits or deletion.
 - Navigation, consent and verification pages are rejected instead of being saved as articles. Sites requiring JavaScript rendering or interactive verification can still fail; Android rendered-browser capture is not included in this release.
 
 ## Desktop storage
 
-- Installed Windows builds store library files (`informant.db` and `projects/`) in `%APPDATA%\INFORMANT` and include a built-in auto-updater. On first launch, any legacy Windows portable library found in `Downloads` (`informant.db` / `supertube.db` and `projects/`) is copied non-destructively into `%APPDATA%\INFORMANT`.
-- New Linux installations use the standard application data directory, normally `~/.config/informant/`. On either desktop OS, an existing adjacent `informant.db` or legacy `supertube.db`, or an explicitly selected data directory, retains its original location.
+- Windows portable libraries stay beside the executable in its portable folder. Keep `informant.db`, any remaining SQLite sidecars, and `projects/` when updating or moving the app.
+- New Linux installations use the standard application data directory, normally `~/.config/informant/`. An existing adjacent `informant.db` or legacy `supertube.db`, or an explicitly selected portable/data directory, retains its original location.
 - The app profile also retains browser-based settings and local queues. Close INFORMANT normally before copying a data folder; item/project JSON exports provide a separate way to carry saved content between devices.
 
 ## Shared Reader queue
@@ -49,7 +49,7 @@
 ## Direct reader sending
 
 - Android, Windows and Linux send reviewed current-tab content directly to CrossPoint without requiring the standalone Inbox app or a pairing JSON file.
-- The reader must be awake in **Menu → Book covers → Direct transfer** (called **Receive from phone** on older firmware) on the same Wi-Fi or a joined reader hotspot. Android offers QR scanning or manual address entry; Windows/Linux use manual entry.
+- The reader must be awake in **Menu → Book covers → Direct transfer** on the same Wi-Fi or a joined reader hotspot. Android offers QR scanning or manual address entry; Windows/Linux use manual entry.
 - The remembered manual draft accepts a bare address such as `192.168.1.50`; an unpaired fresh field starts with the editable `192.168.1.` prefix. Explicit **Connect reader** validates the address and saved reader identity.
 - Transfers use trusted local HTTP, which is unencrypted. Success requires exact EPUB byte verification; readers advertising Library receipt support must also return a matching Library confirmation.
 - The local **Reader queue** retains exact snapshots for foreground sending later. Optional **Desktop inbox** publishing uses separate pairing and reader Inbox sync; it is not required for direct transfer.
@@ -68,11 +68,11 @@
 - All remaining password/API-key fields start hidden and include accessible in-field show/hide controls
 - Android file save via native `FileSave` plugin (`ACTION_CREATE_DOCUMENT`); share via Capacitor Share
 - TTS engines: System (Android TextToSpeech / desktop Web Speech), Piper WASM in a Web Worker (`@diffusionstudio/vits-web`), ElevenLabs (desktop Express proxy / mobile direct)
-- TTS audio cache in IndexedDB (`informant-tts-cache`); section queue with single look-ahead prefetch
+- TTS audio cache in IndexedDB (`informant-tts-cache`); section queue with look-ahead prefetch and optional context-aware multimodal image narration (`IMG` toggle) cached in SQLite (`image_descriptions`) and IndexedDB
 - TTS fencing / tap-to-play only while the tab TTS toolbar is open
 
 ## Distribution
 - RykerSoft hub installs the signed APK from `rykergrey/RykerSoft-APKs` releases (`informant-v<version>`)
-- Android, Windows and Linux use `informant-v1.7.1`.
+- Android, Windows and Linux use `informant-v1.8.0`.
 - Hub docs are served from `RykerSoft-APKs/docs/informant/`
 - Hub gallery screenshots live in `rykergrey/RykerSoft` → `screenshots/informant/`

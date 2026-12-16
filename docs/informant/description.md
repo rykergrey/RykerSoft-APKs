@@ -1,6 +1,8 @@
 Local workspace for researching YouTube videos, articles, and Reddit posts. Import directly as individual home items, organize them into projects when ready, and keep notes and bookmarks on each item. Run chat or analysis against the material you collected. No YouTube account login — API keys go in Settings.
 
 ## Features
+- **Google Docs & Google Sheets archival import** saves a permanent local copy of text, formatting, tables, and embedded images so documents remain intact even if edited or deleted upstream. Sign in once with Google to import private Docs and Sheets alongside private YouTube playlists.
+- **Image narration in Text-to-Speech** lets you toggle **IMG** on any article or Google Doc to analyze embedded images in context—including reading and explaining screenshots of text messages—prefetched ahead of playback and cached locally.
 - **Find similar** suggests YouTube searches for an open video. Combine results, preview them and save a pair of videos to a new project.
 - Paste links directly on Home or while reading. Import multiple Wire entries into a new or existing project.
 - **Home** shows open tab counts and a floating **+** with a clipboard preview and manual text entry.
@@ -9,8 +11,7 @@ Local workspace for researching YouTube videos, articles, and Reddit posts. Impo
 - Standalone URL imports appear beside projects on the home screen and open videos full-screen on Info
 - Add to project beneath the player moves the video and saved work into an existing project
 - Optional projects: create, search, sort, rename, export, and delete projects
-- Import YouTube, audio, article, and Reddit URLs (single links or mixed batches), or upload local audio files with timestamped transcription and an in-app audio player
-- Multi-select Library items to group into a new project, add to an existing project, or delete in bulk
+- Import YouTube, article, Google Docs, Google Sheets, and Reddit URLs (single links or mixed batches)
 - Improved Android article extraction, including Daily Mail, with direct on-device retrieval and no automatic third-party scraper fallback
 - Choose Direct transfer from a tab menu to review and send content over local Wi-Fi.
 - Sign in to share a Reader queue across devices. Link a compatible XTEINK X4 Pro with a QR code on Android or a manual code on desktop. Signed-out queues stay local.
@@ -24,15 +25,8 @@ Local workspace for researching YouTube videos, articles, and Reddit posts. Impo
 - Project-wide chat and AI actions across selected items, with a Texts tab for context
 - One floating YouTube player (inline, expanded, or PiP) with saved playback position
 - From expanded view, PiP fullscreenes the tabs so you can keep reading while the mini-player plays
-- Compact text-to-speech mode on any tab including AI action results (Story Engine, ElevenLabs, offline Piper TTS, or System TTS) with stable section fencing, 3-section look-ahead buffering, prev/next, and long-press clip options
-- Transcript TTS switches to a clean sentence view that omits spoken timestamps and splits by sentence, colon, and semicolon instead of raw caption lines
+- Compact text-to-speech mode on any tab including AI action results (ElevenLabs, offline Piper TTS, or System TTS) with stable section fencing, prev/next, and long-press clip options
 - Segmented TTS generation with caching — first section plays quickly; unchanged text replays from cache; status colors stay applied while TTS mode is open
-- **Listen / Podcast Studio & Recurring Shows** — turn any item or multi-source project into a multi-host podcast episode using built-in presets or custom directions, schedule recurring shows filtered by topic/keywords and rolling windows (with uncovered-only deduplication and continuous Briefing Queue playback), and record one-tap Voice Memos directly from the `+` Capture Sheet
-- **Unified Deep Search & Semantic Retrieval** — search across all stored transcripts, notes, bookmarks, AI analyses, chats, and comments (`Ctrl+Shift+F`) with exact timestamp/quote deep links and zero-cost local conceptual matching, plus a collapsible Related in Archive rail
-- **Claims & Grounded Verification** — extract atomic claims with clickable timestamps/quotes on any item or compare Consensus vs. Contradictions across project sources with one-click web-grounded verification
-- **Real-time Streaming & Keyframes** — stream Gemini/OpenAI chat and AI action tokens live with Stop controls and Context Token Budget telemetry, stream ElevenLabs TTS audio progressively, and capture compact video bookmark keyframe stills (max 640px JPEG)
-- **Local Docs, RSS/YouTube Wire, Browser Extension & Markdown Vault Export** — import offline PDFs, EPUBs, Markdown/TXT, Quick Clips, and local video files; follow RSS feeds or YouTube channels (even by pasting a video link) with optional auto-import; capture rendered pages from Chrome/Edge/Firefox; and export Obsidian/Logseq Markdown Vault `.zip` archives
-- **Google Account Cloud Sync** — sign in once with Google to restore and live-sync your Library, Projects, Notes, Bookmarks, Transcripts, AI Analyses, Claims, Chats, Comments, Podcast Shows, custom AI Actions, Model assignments, App Settings, and the Wire (sources plus imported/dismissed states) across all your devices
 - Export/import portable RykerSoft project JSON with selectable resources and tabs, normalized for cross-app use while preserving INFORMANT restoration data
 - Save a single video/article as its own INFORMANT JSON (pick which tabs to include) and import it into any other project
 - On Android, Save opens the system Downloads / Save As dialog; Share remains available for Drive or messaging
@@ -52,12 +46,12 @@ Items marked * require administrator-granted RykerSoft Pro access for this packa
 
 * **AI chat** — Ask questions about the current video, article, or selected project items
 * **AI actions** — Run summary, analysis, key takeaways, custom prompts, and related tools
-* **Family-and-friends Pro access** — After an administrator grants INFORMANT to a specific RykerSoft UID, the app loads its package-scoped Story Engine, Gemini, OpenAI, YouTube, transcript, Webshare, and ElevenLabs credentials for that signed-in session, and defaults text-to-speech to Story Engine
+* **Family-and-friends Pro access** — After an administrator grants INFORMANT to a specific RykerSoft UID, the app loads its package-scoped Gemini, OpenAI, YouTube, transcript, Webshare, and ElevenLabs keys for that signed-in session
 
 ## Platforms
-- **Android 1.7.1 (versionCode 48)** uses Capacitor and on-device storage. Install the signed APK from RykerSoft.
-- **Windows 1.7.1 (x64)** uses the Setup installer with built-in updates.
-- **Linux 1.7.1 (x64)** is available as an AppImage or a `tar.gz` bundle.
+- **Android 1.8.0 (versionCode 49)** uses Capacitor and on-device storage. Install the signed APK from RykerSoft.
+- **Windows 1.8.0 (x64)** uses the Setup installer with built-in updates.
+- **Linux 1.8.0 (x64)** is available as an AppImage or a `tar.gz` bundle.
 
 ## Requirements
 Notes, bookmarks, portable project exchange, and System/Piper TTS need no provider account. Public users bring their own provider keys. Family and friends receive Pro only after an administrator grants `com.rykersoft.informant` to their authenticated RykerSoft UID; INFORMANT then loads only that package's keys into memory for the signed-in session. No reusable unlock code or global family role is used. Legacy password users can link Google without changing their Firebase UID or entitlement data.

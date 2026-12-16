@@ -1,5 +1,10 @@
 # Release notes
 
+## 1.8.0 · 2026-12-16
+- Import Google Docs and Google Sheets links like articles, saving a permanent local copy of the text, formatting, and embedded images so it stays intact even if the original is edited or deleted.
+- Sign in once with your Google account to unlock private Google Docs, Google Sheets, and YouTube playlists alongside RykerSoft Pro and Cloud Sync.
+- Toggle IMG in Text-to-Speech on any article or Google Doc to have embedded images analyzed in context—including reading and explaining screenshots of text messages—prefetched ahead of playback and cached for instant replay.
+
 ## 1.7.1 · 2026-12-15
 - Find similar now uses a YouTube play icon that matches the other video toolbar buttons.
 - Choose 3 more or 5 more and the list scrolls to the bottom as soon as new videos appear.
@@ -48,11 +53,12 @@
 
 ## v1.5.5 — Android and Linux
 
-- Add **Google Account Cloud Sync** across devices: sign in once with your Google account to automatically restore and live-sync your Library, Projects, Notes, Bookmarks, Transcripts, AI Analyses, Claims, Chats, Comments, Podcast Shows, custom AI Actions, Model assignments, and App Settings across all your devices
+- Add **Google Account Cloud Sync** across Android, Windows, and Linux: sign in once with your Google account to automatically restore and live-sync your entire Library, Projects, Notes, Bookmarks, Transcripts, AI Analyses, Claims, Chats, Comments, Podcast Shows, custom AI Actions, Model assignments, and App Settings across all your devices
 - Sync **the Wire** end-to-end across devices: subscribed RSS feeds, YouTube channels, playlists, auto-import rules, and imported or dismissed item states stay consistent everywhere
+- Use delta cursor sync, on-demand artifact hydration, and automatic gzip compression so cross-device syncing stays fast and lightweight on Firebase
 - Unify **RykerSoft Account, Pro & Cloud Sync** in Settings with live sync status, synced Library/Project/Wire counts, and a manual **Sync now** control
 - Make **Listen / Podcast** and **TTS** speak video/audio timestamp references naturally (e.g. `"At 2 minutes and 30 seconds, he says…"` or `"from 2 minutes and 30 seconds to 3 minutes and 15 seconds"`) instead of reading bare numeric timestamps verbatim, while keeping clickable timestamps in the on-screen transcript and leaving clock times (`3:30 PM`) untouched
-- Preserve existing saved libraries, projects, and the Android signing identity (versionCode 42); the Windows installer remains at v1.5.4 until packaged on Windows
+- Bump signed Android release to versionCode 42
 
 ## v1.5.4 — Android, Windows and Linux
 
@@ -61,26 +67,7 @@
 - Redesign **Video Bookmarks** into larger full-width keyframe cards with overlaid timestamps, actions, and multi-line excerpts (replacing single-line truncation)
 - Make timestamp references clickable inside **Listen / Podcast** transcripts (single-item, project podcast, and shows script previews) to pause podcast audio and jump straight to that moment in the video
 - Refine **Claims** tab layout and iconography: move TTS + Copy MD up to the top-right row, switch the Claims tab to icon-only, use a checkbox icon for Verify, and rename the external verifier button to **Research** with a globe icon
-- Preserve existing saved libraries, projects, and the Android signing identity (versionCode 41)
-
-## v1.5.3 — Android, Windows and Linux
-
-- Add a dedicated **Search** button next to **Verify** on every claim card in **Claims** and every topic in the **Project Claims Matrix**, opening the **External Search Verifier** pre-filled with the claim and `"please verify these claims"` preset so you can manually check claims across any single or multiple search engines
-- Add one-click **TTS playback buttons** directly on every **Grounded Verdict** / **Grounded Web Evidence** box, every **Claim / Matrix Topic** card, and every **AI Chat question & answer** bubble, plus full tab-level TTS controls on both Claims tabs
-- Preserve existing saved libraries, projects, and the Android signing identity (versionCode 40)
-
-## v1.5.2 — Android, Windows and Linux
-
-- Fix **widescreen desktop Article layout** so articles, Reddit threads, and imported documents render full-width with a centered `42rem` editorial reading column, flush action toolbar, and no empty split-pane void
-- Add **dark & light Dossier Wire scrollbars** (`color-scheme` + thin styled scrollbars) across desktop Electron and browsers
-- Unify read-only **YouTube OAuth (`youtube.readonly`)** into the single **RykerSoft Pro Access** Google Sign-In across Electron, Web, and Android — browse and follow **Private**, **Unlisted**, and **Public** YouTube playlists directly from **Wire → My Playlists** (or paste any `youtube.com/playlist?list=...` URL), with optional persistent desktop OAuth refresh tokens in Settings → Keys
-- Clear stale Chromium **Workbox Service Worker** and HTTP caches automatically whenever the desktop app version upgrades
-- Preserve existing saved libraries, projects, and the Android signing identity (versionCode 39)
-
-## v1.5.1 — Android, Windows and Linux
-
-- ScribeHouse is now the default speech-to-text engine for voice memos, audio imports, and local videos, with automatic fallback to Groq Whisper and VPS Whisper
-- ScribeHouse credentials sync automatically through RykerSoft Pro access, with personal endpoint and key settings in Settings
+- Bump signed Android release to versionCode 41
 
 ## v1.5.0 — Android, Windows and Linux
 
@@ -89,50 +76,42 @@
 - Expand the **Audio & Podcast Studio** with a **Project-Wide Multi-Source Podcast** tab, **Recurring Scheduled Shows** (topic/keyword filters, rolling lookback windows, uncovered-only deduplication, cadence scheduling, and Briefing Queue continuous playback), and **One-Tap Voice Memo** recording inside the `+` Capture Sheet
 - Upgrade AI Chat and AI Actions to **real-time SSE text streaming** with a **Stop** control and live **Context Token Budget** telemetry, plus progressive low-latency **ElevenLabs audio streaming**
 - Capture compact medium-resolution **still-frame keyframes** (max 640px JPEG) automatically on video bookmarks with click-to-lightbox preview
-- Add **Local Document & Media Ingestion** (offline PDF, EPUB, Markdown/TXT, Quick Text Clips, and Local Video files with HTTP Range playback and transcription)
+- Add **Local Document & Media Ingestion** (offline PDF, EPUB, Markdown/TXT, Quick Text Clips, and Local Video files with Range playback and transcription)
 - Add a zero-OAuth **RSS & YouTube Channel Wire** (paste any YouTube video, `@handle`, or RSS URL, or tap Follow on a video to review and import or auto-import new dispatches)
 - Include a cross-browser **Chrome / Edge / Firefox MV3 Extension** (`browser-extension/`) for one-click rendered DOM and selection capture to local INFORMANT
 - Add **Markdown Vault Export (`.zip`)** for Obsidian/Logseq inside the existing item and project export dialogs (YAML frontmatter, `?t=` timestamp deep-links, embedded bookmark keyframes, Claims tables, Mermaid mind maps, and project `_Index.md` MOC)
-- Preserve existing saved libraries, projects, and the Android signing identity (versionCode 37)
+- Bump signed Android release to versionCode 37
 
-## v1.4.19 — Android, Windows and Linux
+## v1.4.16 — Android, Windows and Linux
 
-- Replace the Windows portable executable with an NSIS **Windows Setup installer** (`INFORMANT-Setup-1.4.19.exe`) with Start Menu and Desktop shortcuts, standard `%APPDATA%\INFORMANT` library storage, automatic one-time non-destructive migration of existing portable libraries from `Downloads`, and a built-in desktop **auto-updater**
-- Overhaul the interface app-wide to the **Dossier Wire** design system with refined typography, contrast, and polish across tabs, cards, editors, and settings
-- Fix **find-in-tab** search highlighting and navigation across transcripts, notes, comments, rich-text editors, AI actions, and project multi-video panels
-- Sync Story Engine connection credentials automatically via RykerSoft Pro access (`providerKeys/com.rykersoft.informant`)
-- Preserve existing saved libraries, projects, and the Android signing identity (versionCode 36)
+- Replace header text labels on Settings and Reader Queue with compact square icon buttons (with a subtle numeric badge when reader drafts are queued)
+- Add multi-select to the Library page so multiple individual items can be selected at once to create a new project, move into an existing project, or delete in bulk
+- Redesign project creation with a clear **New Project** dialog that lets you name the project and pick existing Library items right away, and allow creating a new project inline when moving a standalone item
+- Add first-class **Audio** support in the Library alongside Videos, Articles, Reddit, PDFs, and Projects: import direct audio/podcast URLs or upload local audio files (transcribed with timestamps via VPS Groq Whisper) and play them back with a built-in audio player synced to transcript timestamps and bookmarks
+- Bump signed Android release to versionCode 33
 
-## v1.4.18 — Android, Windows and Linux
+## v1.4.15 — Android, Windows and Linux
 
-- Add a new **Listen / Podcast** tab with multi-tab source selection (article, transcript, chat, notes, bookmarks, comments, summary, and any custom AI action tab), six built-in show presets (Science Radio, Deep Dive Duo, Roast & Satire, Roundtable, Documentary, Quick Brief), and a natural-language custom episode builder with saveable presets
-- Integrate Story Engine's multi-voice actor directory, per-line expressive deliveries, inline pause tags, instant voice previews, on-demand Voice Designer, and optional Story Engine ghostwriter writing
-- Stream podcast episodes progressively: playback begins as soon as the opening section is ready while buffering up to 3 sections ahead, with an interactive auto-scrolling read-along transcript and one-tap **Download MP3** export
-- Add a bottom **Listener Call-In / Follow-Up Q&A** bar that answers questions in character as a caller/listener message using the same show settings and cast
-- Add true Android background audio playback via a native `mediaPlayback` Foreground Service with lock-screen MediaSession controls, audio focus, wake lock, and headphone-disconnect pause, plus Web/Desktop MediaSession controls
-- Move **Send to reader** off the tab bar into the long-press / right-click tab context menu (with Send to reader, Queue for reader, Reader queue, Listen / Podcast, Copy content, and Close tab) so the tab bar stays focused on tabs
-- Add live collaborative session sharing via link for any standalone item or project using Google Sign-In, with real-time Firestore sync across tabs, notes, chats, transcripts, and podcasts
-- Preserve existing saved libraries, projects, and the Android signing identity (versionCode 35)
+- Harden YouTube transcript retrieval across both desktop and mobile with a 5-tier VPS cascade (cached rotating Webshare proxies, `youtube-transcript-api`, Innertube, `yt-dlp`, and Groq Whisper audio fallback for captionless videos) plus automatic local residential-IP Innertube fallback
+- Connect both desktop and Android article, PDF, and Reddit imports to the VPS Content Engine (`curl_cffi`, headless Chromium Playwright, Wayback fallback, `pypdf`, and live proxy-backed Reddit JSON)
+- Support YouTube Live, `m.youtube.com`, `music.youtube.com`, YouTube playlists, and PDF URLs with automatic tracking-parameter cleanup
+- Fix Gemini `thinkingLevel` configuration so `High` and `Low` thinking settings apply cleanly on Gemini 2.5 and 3.x models
+- Streamline the Home screen with a compact editorial masthead, smart single-row import bar with live content-type badges (`Ctrl/Cmd+K`), library filter tabs (`All`, `Videos`, `Articles`, `Reddit`, `Projects`), richer standalone cards, and custom 90° confirmation dialogs
+- Add a live Content Engine (VPS) status and cache diagnostics panel inside Settings → Keys
+- Improve mobile ergonomics and performance: 11px+ readable metadata floor, 40–44px mobile touch targets, Escape-to-close dialogs, removed blocking Google Fonts CDN import, and replaced `transition-all` with targeted transitions
+- Bump signed Android release to versionCode 32
 
-## v1.4.17 — Android, Windows and Linux
+## v1.4.14 — Android, Windows and Linux
 
-- Add Story Engine text-to-speech and make it the default TTS engine for RykerSoft Pro accounts (loaded automatically in session memory via RykerSoft Hub, with personal connection code override, voice/delivery picker, and instant voice sample preview)
-- Switch transcripts to a TTS-optimized sentence view when TTS mode is enabled, ignoring timestamps, merging mid-sentence caption line breaks, and splitting cleanly on sentences, colons, and semicolons
-- Buffer three TTS sections ahead of playback with no added inter-clip pause
-- Add first-class audio support for audio URLs and local file uploads with an in-app audio player and timestamped transcription
-- Add Library multi-select, a dedicated project creation dialog, and icon-only Reader Queue and Settings header controls
-- Harden YouTube transcript and article retrieval with multi-tier and direct Innertube fallbacks
-- Preserve existing saved libraries, projects, and the Android signing identity (versionCode 34)
+- Wait for Pro session keys before reporting a missing transcript key, retry automatically once keys arrive, and link straight to Settings → Keys
+- Cap the expanded video player height on short windows so the tabs and content beneath it stay usable
+- Retry desktop article imports that return HTTP 403 (such as Cloudflare challenges) in the local browser
+- Preserve existing saved items and projects during the signed Android update (versionCode 31)
 
-## v1.4.13 — Android, Windows and Linux
+## v1.4.13 — Android
 
 - Keep the article header word count and reading-time estimate in sync with the current body after re-scraping previously saved articles
 - Retain the improved direct on-device article retrieval and preserved libraries from 1.4.12 (versionCode 30)
-- Publish Windows x64 portable and Linux x64 AppImage / `tar.gz` editions from the same released 1.4.13 source; the existing signed Android APK remains unchanged
-- Include the desktop runtime so packaged Windows and Linux users do not need to install Node.js separately
-- Send reviewed content directly to an awake CrossPoint reader on the same Wi-Fi; remember editable reader addresses and verify transfers without requiring Inbox or a pairing file
-- Keep exact snapshots in the local Reader queue for later foreground sending, with optional desktop Inbox publishing available separately
-- Preserve stable IDs when opening legacy analyses and finish pending desktop saves before normal window closure
 
 ## v1.4.12 — Android
 
