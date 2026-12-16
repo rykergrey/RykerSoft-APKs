@@ -1,5 +1,10 @@
 # Release notes
 
+## 1.8.1 · 2026-12-16
+- Import high-traffic or export-restricted public Google Docs and Google Sheets reliably, even when Google temporarily rate-limits standard export downloads.
+- Archive embedded images faster in parallel while preserving exact document order across multi-image paragraphs on both Android and desktop.
+- Keep Cloud Sync fast and reliable when archiving Google Docs with dozens of embedded images.
+
 ## 1.8.0 · 2026-12-16
 - Import Google Docs and Google Sheets links like articles, saving a permanent local copy of the text, formatting, and embedded images so it stays intact even if the original is edited or deleted.
 - Sign in once with your Google account to unlock private Google Docs, Google Sheets, and YouTube playlists alongside RykerSoft Pro and Cloud Sync.
