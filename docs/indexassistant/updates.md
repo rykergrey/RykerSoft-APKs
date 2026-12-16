@@ -1,5 +1,13 @@
 # Index Assistant updates
 
+## 1.82.0 · 2026-12-16
+Talk to Index from other apps, hear new family replies aloud and compare voices directly in the list.
+
+- Enable **Floating mic** in Settings and allow Index to appear on top. Tap the flower for a new chat, hold to choose a chat or drag to move it. Use **Stop and send** to submit a request.
+- Tap the speaker in a family chat to hear new messages while it’s open. Each conversation remembers its own setting on this phone.
+- Search available voices and play samples without changing your selection. Tap a name to select it, then save when you’re ready.
+- Swipe left twice to delete a chat, or tap **Cancel** after the first swipe.
+
 ## 1.81.2 · 2026-12-15
 Swipe chats to archive or delete, browse archived threads, and jump straight from Workshop cards to Workshop or T3 Code.
 

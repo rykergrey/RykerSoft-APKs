@@ -4,6 +4,7 @@
 - [Updating Index](#updating-index)
 - [Reporting problems with Patch](#reporting-problems-with-patch)
 - [Chats, topics, and threads](#chats-topics-and-threads)
+- [Floating mic and voice previews](#floating-mic-and-voice-previews)
 - [Family contacts and messages](#family-contacts-and-messages)
 - [Workshop](#workshop)
 - [Alerts and callbacks](#alerts-and-callbacks)
@@ -50,11 +51,19 @@ Closing a report or disconnecting stops tracking on this phone. Work or publicat
 
 - Tap your main assistant at the top of Chats to jump straight into your ongoing thread, or tap New thread / Group chat to start a separate conversation.
 - Inside any chat, tap + to add or remove colleagues, type `@` to mention someone directly, or hold/tap the mic to record with live voice metering.
-- Open any saved chat to continue after a pause. Use **Archive** to hide a chat, then reopen it from **Archive** or search. Opening it restores it to your list.
+- Open any saved chat to continue after a pause. Swipe right to archive a chat. Find it under **Archived** or in search. Sending a new message restores it to your list. Swipe left twice to delete, or tap **Cancel** after the first swipe.
 - Under **Settings → Assistant Defaults**, optionally auto-archive inactive chats after 7, 30 or 90 days. The default is Off. Pinned chats and chats needing attention stay visible.
 - Tap **New thread** inside any chat whenever you want a separate empty thread for a distinct topic.
 - Search by person, subject, filename or words from the conversation. Search includes archived chats. Open a result to jump to its matching message. Choose **Needs you** to see outstanding actions.
 - Play a reply from a multi-contact exchange to hear that speaker and the remaining speakers in order. Stop playback to end the sequence.
+
+## Floating mic and voice previews
+
+1. Open **Settings → Voice & hardware → Floating mic**. Allow Index Assistant to appear over other apps, then return. The flower appears when you leave Index. Some protected screens hide overlays.
+2. Tap the flower to start a new chat with your main contact. Hold and release to choose the current chat or a recent thread. Drag to move the flower.
+3. Allow microphone access if asked. Check the destination and wait for **Stop and send** before speaking. Try “Remind me to leave at four.” Tap **Stop and send** to submit or **Cancel** to discard. Check Chats for the result and any follow-up questions. Turn the shortcut off in Settings or from its notification.
+
+To compare voices, open **Settings → Voices & Story Engine** or **My radio voice** in a family chat. Tap **Voice**, search by name or description and tap Play beside a voice. Listening keeps your current choice. Tap a name to select it, then save.
 
 ## Family contacts and messages
 
@@ -65,6 +74,8 @@ Closing a report or disconnecting stops tracking on this phone. Work or publicat
 5. For a recurring message, try “Remind Sam to do homework every day at 5 PM.” Check the time zone and wording. Choose **Schedule daily** or say **confirm daily reminder** when offered. **Confirm reminder** is for a one-time reminder. Stop future occurrences from the card or **Settings → Family → Outgoing reminders**. The sending phone needs connectivity. Delivery may be late.
 6. Recipients can read, play and answer a message from your AI contact without adding it to their own roster. The contact’s name and your name appear together. Recipients have no access to your private chat, credentials or tools.
 7. Open your original message card to see up to four later messages from recipients in that room. These may include other topics. **Get a private report** sends your original message and those updates to the contact’s model for a summary. **Draft a follow-up** lets you review the quoted text and request a reply. Each outgoing follow-up needs approval.
+
+Tap the speaker in a family chat to hear new replies while that conversation is open. This starts muted and is saved separately for each conversation on this phone. Open **Conversation options → My radio voice** to choose how others hear you. Story Engine playback sends the message text to the connected studio.
 
 ## Workshop
 
