@@ -18,7 +18,7 @@ Manage your full schedule directly in the built-in **Calendar & To-Do** tab with
 - **Built-in Calendar & To-Do tab** with multi-account two-way Google Calendar & Google Tasks sync, Month & List views, RSVP, bulk-complete with Undo, near real-time background sync, and device-local alert controls
 - 2-Way Push-to-Talk Radio mode for 1-on-1 and group chats with Hold-to-Talk, hardware Volume Down PTT, live audio meters, and a docked thread view
 - Personal Wiki storing editable Markdown pages for people, projects, and facts with wikilinks, health checks, and 1-tap Undo
-- Hybrid New topic and New thread controls: reset conversation context by button, voice command, or configurable idle break while keeping scroll history and Wiki intact, or spin off a separate thread anytime
+- Keep context across pauses, reopen archived chats and start a separate thread whenever you need one
 - Hold-to-talk from the Index 01 ring, a Bluetooth mic, or the phone, with smart initial spoken acknowledgements and Story Engine / ScribeHouse support
 - Full Google Workspace integration (Calendar, Tasks, Gmail, Drive, and Sheets) where anything reaching another person waits for your tap on Send
 

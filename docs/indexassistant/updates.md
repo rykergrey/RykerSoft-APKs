@@ -1,6 +1,18 @@
 # Index Assistant updates
 
+## 1.81.2 · 2026-12-15
+Swipe chats to archive or delete, browse archived threads, and jump straight from Workshop cards to Workshop or T3 Code.
+
+- Swipe right on any chat thread to archive it, or swipe left to delete it with confirmation.
+- Expand Archived at the bottom of Chats to view, open, or un-archive threads; sending a new message in an archived thread automatically un-archives it.
+- Workshop build cards now include Workshop and T3 Code thread pills so you can jump straight to the Workshop item or open the exact T3 Code thread on your Android device.
+- Use the movable floating microphone on Chats to record for your most recent chat, or hold and slide left to switch chats or start a new voice thread.
+- Guided Patch setup walks administrators through choosing a build computer and configuring a read-only GitHub token.
+- Improved Workshop builds with transfers up to 500 MiB, Markdown updates, cancellation and archival controls, multi-date calendar handling, and spoken false-start handling for local device commands.
+
 ## 1.80.0 · 2026-12-15
+If a reply goes missing, you can ask Operator to help report it.
+
 - Index maintainers can set up Patch in Settings → T3 Code. Ask Operator about a missed reply or failed action, then review the recent messages and diagnostics before starting a repair.
 - Follow progress, answer questions and install a private test build from the Patch chat. Report what still needs work or approve the tested version for RykerSoft.
 - Patch can flag stalled replies and recurring problems privately. You decide which reports to send.

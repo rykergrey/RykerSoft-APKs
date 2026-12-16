@@ -33,7 +33,11 @@ Index checks when you open the app and periodically in the background. Starting 
 
 If a contact misses a reply or an action seems incomplete, describe what happened and ask Operator to log an Index issue. Check whether the action already happened before trying it again. If you have T3 Code access, the chat menu also offers **Troubleshoot in T3 Code**.
 
-**Patch** is an optional developer contact for administrators of the private Index source repository. On the owner’s phone, open **Settings → T3 Code**, connect your personal Linux release computer with Start and steer access, refresh its projects and choose **Set up Patch**. Select the Index project. Use the GitHub settings button to create a fine-grained token for that repository alone with read-only Contents access. Enter it in the secure field and choose **Enable Patch**. Keep tokens out of chat and reports.
+**Patch** helps Index administrators try fixes privately before deciding whether to publish them. Regular updates work without Patch. On the owner’s phone, go to **Settings → T3 Code → Set up Patch**.
+
+- **Choose a computer.** Pick the Linux computer that builds Index. If it is missing, connect it under **Add a computer** with Start and steer access, then refresh its projects.
+- **Get private test builds.** Your phone needs a GitHub token to download fixes. Use **Review tokens** to check an existing token or **I need a token** to create one. Select **Only select repositories → rykergrey/Index-Assistant**, **Contents → Read-only** and the required read-only Metadata. Keep write access on the computer.
+- Paste the token value only in **GitHub read token**, never in chat. Choose **Check access and enable Patch**. Use **Manage access** when your token expires.
 
 1. Ask Operator or Patch to investigate a failed action with T3, or use **Review with Patch** from the affected conversation. Inspect the messages and diagnostic events. Remove anything unrelated or private. **Investigate and fix** sends the reviewed report to T3 and its coding provider and authorizes a separate repair branch and private test build.
 2. Check the private Patch conversation for progress and questions. Some computer permissions need attention in T3. Background updates can be delayed. You can reopen active reports or turn recurring failure alerts off in T3 Code settings.
@@ -46,8 +50,8 @@ Closing a report or disconnecting stops tracking on this phone. Work or publicat
 
 - Tap your main assistant at the top of Chats to jump straight into your ongoing thread, or tap New thread / Group chat to start a separate conversation.
 - Inside any chat, tap + to add or remove colleagues, type `@` to mention someone directly, or hold/tap the mic to record with live voice metering.
-- Tap **New topic** at the bottom of a chat (or in the `⋮` menu), or simply say **"new topic"** / **"New topic: ..."** to clear the model's prompt context in place while keeping earlier messages visible in scroll and in your Personal Wiki.
-- Long pauses automatically insert a fresh topic break after your configured idle interval (default 2 hours; change or turn off under Settings → Assistant settings → Auto-fresh topic after idle).
+- Open any saved chat to continue after a pause. Use **Archive** to hide a chat, then reopen it from **Archive** or search. Opening it restores it to your list.
+- Under **Settings → Assistant Defaults**, optionally auto-archive inactive chats after 7, 30 or 90 days. The default is Off. Pinned chats and chats needing attention stay visible.
 - Tap **New thread** inside any chat whenever you want a separate empty thread for a distinct topic.
 - Search by person, subject, filename or words from the conversation. Search includes archived chats. Open a result to jump to its matching message. Choose **Needs you** to see outstanding actions.
 - Play a reply from a multi-contact exchange to hear that speaker and the remaining speakers in order. Stop playback to end the sequence.
@@ -56,13 +60,17 @@ Closing a report or disconnecting stops tracking on this phone. Work or publicat
 
 1. Sign in to your RykerSoft account. In **Settings → Family**, create a household or join with a one-time invitation. Confirm your relationship with each person. Everyone in a group must be connected to one another.
 2. Edit a member’s **Nicknames / aliases**. Put your preferred name first and separate alternatives with commas. The names are saved on your phone. An assistant can receive the matching name when you refer to someone in a request.
-3. Start a new conversation with people and AI contacts, type **@Sam @Max**, or choose **Continue with family** from an existing chat. The Family room keeps earlier private assistant messages out of the shared conversation. Choose **Settings → Assistant Defaults → Thread invitations** to allow people and AI contacts, AI contacts only (the default), or always ask. Save the setting.
+3. To bring someone into an existing conversation, choose **+ → Add family members** or say “Add Sam to this chat.” In a Family chat, use the add-person button. Check the audience and the entire text before tapping **Share and continue**. The shared room receives a copy of that text. Files, interactive controls and future private replies remain separate. Choose **Settings → Assistant Defaults → Thread invitations** to allow people and AI contacts, AI contacts only (the default), or always ask. Save the setting.
 4. Try “Ask my son what he wants for his birthday.” Check the sender, names and full question. You can edit it, ask your contact to rewrite it or choose **Don’t send**. Tap **Send** or, when offered, say **confirm send** as your next turn in the same chat within two minutes. A simple “yes” cannot send a message. Edited and rewritten drafts require a tap.
 5. For a recurring message, try “Remind Sam to do homework every day at 5 PM.” Check the time zone and wording. Choose **Schedule daily** or say **confirm daily reminder** when offered. **Confirm reminder** is for a one-time reminder. Stop future occurrences from the card or **Settings → Family → Outgoing reminders**. The sending phone needs connectivity. Delivery may be late.
 6. Recipients can read, play and answer a message from your AI contact without adding it to their own roster. The contact’s name and your name appear together. Recipients have no access to your private chat, credentials or tools.
 7. Open your original message card to see up to four later messages from recipients in that room. These may include other topics. **Get a private report** sends your original message and those updates to the contact’s model for a summary. **Draft a follow-up** lets you review the quoted text and request a reply. Each outgoing follow-up needs approval.
 
 ## Workshop
+
+Tap the Workshop action on a completion message to expand the matching task. Use **Request changes** on the latest delivery to continue the original project. If the original run has changed unexpectedly, Index stops the revision so you can review it.
+
+Choose **Cancel task** to request a stop. Wait for confirmation before assuming the work has stopped. Use **Close and archive** on a finished or cancelled item to hide it on this device. Find it again under **Archived** and choose **Restore task**. An unconfirmed launch must be reconciled from the original chat before it can be stopped.
 
 In a private chat, ask a contact to make something. For example, attach a PDF and ask “Turn this into a video.” Include the details and files for this request. Open **Workshop → Needs you** to answer a question, **Working** to check progress or **Finished** to open files and request changes. Choose **Check for updates** if you miss a notification.
 
@@ -86,7 +94,7 @@ Household owners can select a member in **Settings → Administration** to set l
 
 - Tap the radio icon on any contact card or chat header to open a live 1-on-1 or group 2-way radio channel.
 - Press and hold **Hold to Talk** (or hardware **Volume Down**) to transmit, then release to send.
-- Tap **New topic** on the radio deck to reset context mid-channel, **Patch in** to add a colleague live, or **Thread** to view the conversation while keeping the radio docked at the top.
+- Tap **Patch in** to add a colleague live, or **Thread** to view the conversation while keeping the radio docked at the top.
 
 ## Personal Wiki
 
