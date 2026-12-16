@@ -30,7 +30,7 @@ In an installed Windows copy or a Linux AppImage, open **Settings → General �
 
 If an older copy says that `latest.yml` or `latest-linux.yml` is missing, check again after refreshing the app. You can also close INFORMANT and run the latest Windows Setup installer or replace the Linux AppImage. Keep your library and settings. Portable Windows and Linux archive users update manually.
 
-RykerSoft offers INFORMANT 1.8.1 on Android, Windows and Linux. Run the Windows Setup installer or make the Linux AppImage executable and open it. Both include the app runtime. Close INFORMANT before updating. Windows libraries live in `%APPDATA%\INFORMANT`. On first launch, the installer edition copies a legacy portable library from Downloads when it finds one. Linux normally uses `~/.config/informant/`. Either desktop edition continues to use an existing adjacent `informant.db` or legacy `supertube.db` in its original location.
+RykerSoft offers INFORMANT 1.8.2 on Android, Windows and Linux. Run the Windows Setup installer or make the Linux AppImage executable and open it. Both include the app runtime. Close INFORMANT before updating. Windows libraries live in `%APPDATA%\INFORMANT`. On first launch, the installer edition copies a legacy portable library from Downloads when it finds one. Linux normally uses `~/.config/informant/`. Either desktop edition continues to use an existing adjacent `informant.db` or legacy `supertube.db` in its original location.
 
 Keep the application profile when replacing the app. Export items or projects before switching machines. For a full backup, close INFORMANT and copy the data folder, including any SQLite sidecars. Check the saved library before removing an older folder.
 
@@ -122,7 +122,7 @@ Every content tab has a speaker button. Opening it turns on **TTS mode** for tha
    - Stop / cancel generation
 8. Tap **Stop** anytime to cancel playback and queued generation without freezing the app.
 9. Unchanged Piper/ElevenLabs text is replayed from cache — it is not regenerated.
-10. On articles and Google Docs with images, toggle **IMG** in the TTS toolbar to speak context-aware image descriptions—including reading and explaining screenshots of text messages—prefetched ahead of playback and cached locally. You can choose which multimodal model handles image descriptions under **Settings → Models**.
+10. On articles and Google Docs with images, toggle the image icon in the TTS toolbar on or off before pressing **Play**—image descriptions and speech begin generating only once playback starts, with a pulsing orange highlight on every text or image segment currently generating. You can choose which multimodal model handles image descriptions under **Settings → Models**.
 
 Tab scripts (when playing the whole tab from the start):
 - **Comments** — “Username said…” / “Username replied…”

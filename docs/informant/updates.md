@@ -1,5 +1,9 @@
 # Release notes
 
+## 1.8.2 · 2026-12-16
+- Toggle the image icon in the Text-to-Speech bar on or off without starting any generation early—analysis and speech begin only when you press Play.
+- See every text paragraph and image currently being generated with a matching pulsing orange highlight until audio is ready to play.
+
 ## 1.8.1 · 2026-12-16
 - Import high-traffic or export-restricted public Google Docs and Google Sheets reliably, even when Google temporarily rate-limits standard export downloads.
 - Archive embedded images faster in parallel while preserving exact document order across multi-image paragraphs on both Android and desktop.
