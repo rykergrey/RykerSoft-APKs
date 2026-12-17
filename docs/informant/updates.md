@@ -1,5 +1,10 @@
 # Release notes
 
+## 1.8.4 · 2026-12-17
+- Fix AI Action context checkboxes so unchecking Transcript genuinely omits it from the prompt when you want to analyze only Comments, Notes, Chat, or another generated tab.
+- Allow checking the Chat tab inside AI Actions to include saved conversation history (from both local cache and persistent library storage).
+- Load saved Comments from the local library automatically into AI Action and Chat context pickers even before opening the Comments tab in the current session.
+
 ## 1.8.3 · 2026-12-17
 - Set Gemini 3.8 Flash as the new default model across chat, app functions, and standard AI actions, with Gemini 4 Neon active as the high-effort model option and High-thinking escalation target.
 - Migrate existing saved Gemini model lists, function assignments, and built-in or custom actions automatically from older Gemini 3.x models to Gemini 3.8 Flash and Gemini 4 Neon.
