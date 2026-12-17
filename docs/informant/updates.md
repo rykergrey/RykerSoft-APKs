@@ -1,5 +1,10 @@
 # Release notes
 
+## 1.8.3 · 2026-12-17
+- Set Gemini 3.8 Flash as the new default model across chat, app functions, and standard AI actions, with Gemini 4 Neon active as the high-effort model option and High-thinking escalation target.
+- Migrate existing saved Gemini model lists, function assignments, and built-in or custom actions automatically from older Gemini 3.x models to Gemini 3.8 Flash and Gemini 4 Neon.
+- Add the new built-in **Tips & Knowledge Extractor** action powered by Gemini 4 Neon to extract high-leverage tips, workflows, facts, and key arguments with exact bare timestamps and zero filler across technical and general content.
+
 ## 1.8.2 · 2026-12-16
 - Toggle the image icon in the Text-to-Speech bar on or off without starting any generation early—analysis and speech begin only when you press Play.
 - See every text paragraph and image currently being generated with a matching pulsing orange highlight until audio is ready to play.
