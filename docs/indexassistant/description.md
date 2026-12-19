@@ -8,7 +8,8 @@ Manage your full schedule directly in the built-in **Calendar & To-Do** tab with
 
 ## Features
 
-- A movable flower microphone for starting a new chat or continuing a thread from another app
+- A slim customizable floating edge handle for starting a new chat, picking a thread, or copying a voice transcript from any app
+- Unified unread-first Chats where family and AI conversations share the same layout and controls, plus instant Hold push-to-talk for every contact
 - Spoken family replies in the conversations you choose and voice samples you can play directly from the list
 - Optional Patch contact for Index maintainers to investigate missed replies, test private builds and approve a release from the original chat
 - Operator sends an update message with a download button when a new Index version is available. Android asks you to confirm installation.

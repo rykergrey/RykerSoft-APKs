@@ -3,7 +3,7 @@
 - Patch is optional and limited to Index source repository administrators. It requires a personal T3 Code environment on a configured Linux release computer and a fine-grained GitHub token with read access to that private repository. A household uses the owner’s account. Ordinary chat and public updates work without Patch.
 - Automatic Family Workshop tasks require a paired computer running Java 17 or later, a separate restricted T3 Code environment for each member and tools for the requested output. Manual review remains available without pairing.
 - Android 10 (API 29) or later
-- The optional floating mic needs permission to display over other apps. Recording starts only after you tap the flower or select a chat.
+- The optional floating edge handle needs permission to display over other apps. Recording starts only after you tap the handle or pick a thread.
 - Updates require internet access and permission to install apps from Index. Faster notices use Firebase Cloud Messaging on devices with Google Play services. Background checks also work without it.
 - Package `com.rykersoft.indexassistant`
 - Internet connection for AI answers, cloud transcription, and remote voices (optional offline English speech model can be downloaded on device)

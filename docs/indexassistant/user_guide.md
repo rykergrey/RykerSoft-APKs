@@ -49,6 +49,8 @@ Closing a report or disconnecting stops tracking on this phone. Work or publicat
 
 ## Chats, topics, and threads
 
+- Unread conversations appear together at the top under **Unread**, followed by all other conversations in most-recent order. Family and regular threads share the same layout, filters, pin, rename, archive and delete controls.
+- Tap **New chat** to pick one or more people, or press and hold **Hold** to start talking immediately to Operator (or slide up to any AI contact or confirmed family member).
 - Tap your main assistant at the top of Chats to jump straight into your ongoing thread, or tap New thread / Group chat to start a separate conversation.
 - Inside any chat, tap + to add or remove colleagues, type `@` to mention someone directly, or hold/tap the mic to record with live voice metering.
 - Open any saved chat to continue after a pause. Swipe right to archive a chat. Find it under **Archived** or in search. Sending a new message restores it to your list. Swipe left twice to delete, or tap **Cancel** after the first swipe.
@@ -59,9 +61,9 @@ Closing a report or disconnecting stops tracking on this phone. Work or publicat
 
 ## Floating mic and voice previews
 
-1. Open **Settings → Voice & hardware → Floating mic**. Allow Index Assistant to appear over other apps, then return. The flower appears when you leave Index. Some protected screens hide overlays.
-2. Tap the flower to start a new chat with your main contact. Hold and release to choose the current chat or a recent thread. Drag to move the flower.
-3. Allow microphone access if asked. Check the destination and wait for **Stop and send** before speaking. Try “Remind me to leave at four.” Tap **Stop and send** to submit or **Cancel** to discard. Check Chats for the result and any follow-up questions. Turn the shortcut off in Settings or from its notification.
+1. Open **Settings → Voice & hardware → Floating button**. Turn on **Show over other apps** and allow Index Assistant to appear on top. You can also choose whether to show the handle inside Index, pick the right or left edge, adjust handle size and idle visibility, and choose what a quick tap records to.
+2. Drag the slim edge handle up or down along the edge to position it. Tap to start recording, or slide inward to fan open recent threads or **New thread**.
+3. While recording, the edge handle shows a red outline and a live voice input meter in its center bar. Tap it to **Stop and send**, or slide inward to choose **Stop and send**, **Stop and copy** (copies the transcript to your clipboard), or **Cancel**. Turn the handle off anytime in **Settings → Floating button** or from its notification.
 
 To compare voices, open **Settings → Voices & Story Engine** or **My radio voice** in a family chat. Tap **Voice**, search by name or description and tap Play beside a voice. Listening keeps your current choice. Tap a name to select it, then save.
 

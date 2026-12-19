@@ -1,5 +1,14 @@
 # Index Assistant updates
 
+## 1.82.2 · 2026-12-19
+Unified unread-first Chats, a slim customizable floating edge handle with slide-out controls, and instant push-to-talk for every contact.
+
+- **Unread-first unified Chats**: Unread conversations now appear together at the top under **Unread**, followed by all other chats in most-recent order. Family and regular conversations share the exact same layout, search filters, pin, rename, archive and delete controls.
+- **Floating edge handle & settings**: Configure the slim edge handle under **Settings → Floating button** (show over other apps, optional in-app display, left or right edge, handle size, idle visibility and quick-tap target). Drag up or down along the edge to move it, or slide inward to bloom the thread selector.
+- **Minimal recording controls**: While recording from the floating handle, the handle itself shows a red outline with a live voice level meter. Tap to **Stop and send**, or slide inward for **Stop and send**, **Stop and copy** (copies the transcript to your clipboard), or **Cancel**.
+- **Instant Hold push-to-talk**: Chats pairs a larger **New chat** button with a compact **Hold** button that starts immediately on touch-down, defaults to Operator, and includes all AI contacts and confirmed family members.
+- **Reliability**: Improved Ring receiver reconnect logging and status reporting, plus Patch and Workshop routing refinements.
+
 ## 1.82.0 · 2026-12-16
 Talk to Index from other apps, hear new family replies aloud and compare voices directly in the list.
 
