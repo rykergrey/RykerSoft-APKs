@@ -8,6 +8,7 @@ Manage your full schedule directly in the built-in **Calendar & To-Do** tab with
 
 ## Features
 
+- Tap any message—including your own—to play or stop stored speech with a live progress fill and horizontal drag-to-scrub
 - A slim customizable floating edge handle for starting a new chat, picking a thread, or copying a voice transcript from any app
 - Unified unread-first Chats where family and AI conversations share the same layout and controls, plus instant Hold push-to-talk for every contact
 - Spoken family replies in the conversations you choose and voice samples you can play directly from the list

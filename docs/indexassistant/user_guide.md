@@ -57,7 +57,7 @@ Closing a report or disconnecting stops tracking on this phone. Work or publicat
 - Under **Settings → Assistant Defaults**, optionally auto-archive inactive chats after 7, 30 or 90 days. The default is Off. Pinned chats and chats needing attention stay visible.
 - Tap **New thread** inside any chat whenever you want a separate empty thread for a distinct topic.
 - Search by person, subject, filename or words from the conversation. Search includes archived chats. Open a result to jump to its matching message. Choose **Needs you** to see outstanding actions.
-- Play a reply from a multi-contact exchange to hear that speaker and the remaining speakers in order. Stop playback to end the sequence.
+- Tap any message—including your own—to play its stored speech aloud, and tap again to stop (links, buttons, pills, and attachments still work normally). While playing, a green outline and subtle left-to-right fill track position; drag horizontally anywhere on the message to scrub in real time. In a multi-contact exchange, playback continues through the remaining speakers in order until you stop it.
 
 ## Floating mic and voice previews
 

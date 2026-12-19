@@ -1,5 +1,13 @@
 # Index Assistant updates
 
+## 1.83.0 · 2026-12-19
+Tap any message to play or stop cached speech, hear your own messages in your voice, and drag horizontally to scrub playback.
+
+- **Tap any message to play or stop**: Per-message Play buttons have been replaced with universal tap-to-play across regular chats and family chats. Tap any message body to start speaking it, and tap again to stop—links, buttons, pills, and attachments keep working normally.
+- **Stored speech replay**: Spoken messages are saved automatically after their initial playback so replaying them reuses the stored audio instead of regenerating speech each time.
+- **Play your own messages**: Tap your own messages in regular or family chats to hear them read aloud using your configured TTS voice (or your Family radio voice).
+- **Live progress fill & drag-to-scrub**: Active messages show a green outline and a subtle left-to-right background fill tracking playback position. While playing, touch and drag horizontally anywhere on the message to jump smoothly to any point in real time.
+
 ## 1.82.2 · 2026-12-19
 Unified unread-first Chats, a slim customizable floating edge handle with slide-out controls, and instant push-to-talk for every contact.
 
