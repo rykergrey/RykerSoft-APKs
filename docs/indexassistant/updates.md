@@ -1,5 +1,11 @@
 # Index Assistant updates
 
+## 1.83.2 · 2026-12-21
+Direct signed Relay companion support for Contacts, Threads, and New thread, plus instant timer and delegated reminder fixes.
+
+- **Signed Relay companion access**: Approve Relay under **Plug-ins → Connections** in Relay to browse Index contacts and threads, start a conversation with a chosen contact, and follow that thread automatically across app switches. Every request verifies Relay’s package, release signature, device lock state, and your consent switch.
+- **Instant countdown timers & delegated reminders**: Includes all 1.83.1 fixes so Operator starts countdown timers immediately without contact bounce-backs and delegated reminders save reliably without hitting tool step limits.
+
 ## 1.83.1 · 2026-12-21
 Timers now start right away without bouncing between contacts, and delegated reminders save reliably without hitting tool step limits.
 

@@ -1,5 +1,10 @@
 # Release notes
 
+## 1.17.0 · 2026-12-21
+- **Signed Relay food logging & staging**: Speak portions from Relay to stage items in your tray or log directly to your journal with one-use signed tickets, retry protection, and configurable match rules under **Profile → Preferences → Relay food logging**.
+- **Clarification chat for ambiguous meals**: When a spoken meal needs clarification, BetterTracking opens a dedicated chat thread with your original words and one-tap **Tray** or **Log** confirmation.
+- **Direct Relay review actions**: Supports direct Relay handoffs for Library search, New item drafts, Staging tray Quick Add, and unsent journal chat drafts across all six domains.
+
 ## 1.16.1 · 2026-12-15
 - Open App updates in Profile → Preferences to check for a new version and review the release notes.
 - On Windows portable and Linux AppImage, you can now download a verified update and restart to install it.

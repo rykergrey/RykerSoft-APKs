@@ -1,3 +1,7 @@
+## 2.26.2 · 2026-12-21
+- **Signed Relay companion access**: Approve Relay under **Plug-ins → Connections** in Relay to save new Inbox items, use Save and copy, append to existing Inbox items, run approved text actions, and launch Hyperscribe recording or playback controls.
+- **App updates screen fix**: Fixed the Settings → App updates launcher to use the current Android activity directly.
+
 ## 2.26.1 · 2026-12-15
 - Open App updates in Settings, below the section list to check for a new version and review the release notes.
 - On Android, the app verifies the download before asking you to confirm installation.
