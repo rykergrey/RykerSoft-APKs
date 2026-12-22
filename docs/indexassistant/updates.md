@@ -1,5 +1,12 @@
 # Index Assistant updates
 
+## 1.83.1 · 2026-12-21
+Timers now start right away without bouncing between contacts, and delegated reminders save reliably without hitting tool step limits.
+
+- **Instant countdown timers**: Asking Operator to set, check, or cancel a timer now runs directly on the phone without handing off to another contact or bouncing back.
+- **Direct handoff execution & anti-bounce guard**: Explicit timer handoffs now run local quick commands on the target contact's turn, and handed-off contacts no longer bounce requests back to Operator.
+- **Reliable delegated reminders**: Unified Calendar & Reminders guidance and capability discovery stay aligned on handed-off turns, tool argument validation gives specific field feedback and normalizes common model quirks, and repeated failing tool loops stop cleanly instead of hitting the tool step limit.
+
 ## 1.83.0 · 2026-12-19
 Tap any message to play or stop cached speech, hear your own messages in your voice, and drag horizontally to scrub playback.
 
