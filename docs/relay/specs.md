@@ -10,4 +10,4 @@
   - **Microphone** (`RECORD_AUDIO`) to capture speech when you tap to record
   - **Notifications** (`POST_NOTIFICATIONS` on Android 13+) for foreground service controls (Apps, Hide, Discard)
   - **Install unknown apps** (`REQUEST_INSTALL_PACKAGES`) only if you choose to install verified in-app updates from Settings → App updates
-- Optional companion apps: Index Assistant, Hyperscribe Mobile, Better Tracking, and SuperThinking (approved per app under Plug-ins → Connections)
+- Optional companion apps & hardware: Index Assistant (update to 1.84.0+ for Active thread live-following), Hyperscribe Mobile, Better Tracking, SuperThinking, T3 Code, Pebble watches (Time 2, 2 Duo, Time Round 2, Time, 2, Time Round), and Pebble Index 01 Ring (phone-local loopback on `127.0.0.1:18766`)

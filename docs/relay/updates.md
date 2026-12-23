@@ -1,5 +1,13 @@
 # Relay updates
 
+## 2.7.0 · 2026-12-23
+Pebble Index 01 Ring receiver, Index Assistant Active thread & automatic thread-following across phone, watch, and ring, plus one-tap Pebble watchapp install.
+
+- **Pebble Index 01 Ring receiver**: Enable a phone-local webhook listener (`127.0.0.1:18766`) under **Plug-ins → Pebble Index 01 Ring** for Hold & talk and Double click & hold gestures, with Relay transcription (ScribeHouse / Groq / Vosk) or Pebble transcript options and locked-screen delivery for companion apps.
+- **Index Assistant Active thread & auto-follow**: Added **Index Assistant · Active thread** to always route to whichever thread is currently active in Index Assistant—whether set from Relay, the Index Assistant Android app, or the Index Assistant Pebble app. Starting a **New thread** from Relay, a dedicated Pebble watch route, or the Index 01 ring automatically switches follow-up messages to that thread.
+- **One-tap Pebble watchapp install**: Install or update the bundled Relay watchapp directly from **Plug-ins → Pebble Watch** across Pebble Time 2, Pebble 2 Duo, Pebble Time Round 2, Pebble Time, Pebble 2, and Pebble Time Round.
+- **Dial & Plug-ins polish**: Selecting Contacts or Threads from Dial folders now reliably arms them, and Plug-ins hides companion catalogs for apps that aren’t installed.
+
 ## 2.6.0 · 2026-12-23
 Floating button edge actions, Pebble Time 2 watchapp and companion bridge, unified Microphone switcher, and T3 Code routing.
 

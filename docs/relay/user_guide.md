@@ -31,7 +31,8 @@
 ## Quick lists and Dial
 
 - **Dial** mirrors your floating menu. Drag handles reorder apps across your menu, tapping an app edits its ★ default shortcut and visible folders, and the dots at the bottom organize apps across multiple pages.
-- **Plug-ins** manages signed companion connections (Index Assistant, Hyperscribe Mobile, Better Tracking, SuperThinking), custom Search URLs (`https://...{text}`), and Android share/launch targets.
+- **Plug-ins** manages signed companion connections (Index Assistant, Hyperscribe Mobile, Better Tracking, SuperThinking), **Pebble Watch** (including one-tap watchapp install), **Pebble Index 01 Ring** (`127.0.0.1:18766` local webhook receiver), **T3 Code**, custom Search URLs (`https://...{text}`), and Android share/launch targets.
+- **Index Assistant threads**: Starting a **New thread** from the floating button, a dedicated Pebble watch route, or the Index 01 ring automatically switches follow-up messages to that thread until you explicitly start a new one. Choose **Index Assistant · Active thread** to always route to whichever thread is currently active in Index Assistant across Relay, the Index Assistant Android app, and the Index Assistant Pebble app.
 
 ## Actions and safe testing
 
