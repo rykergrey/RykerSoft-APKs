@@ -1,5 +1,13 @@
 # Relay updates
 
+## 2.6.0 · 2026-12-23
+Floating button edge actions, Pebble Time 2 watchapp and companion bridge, unified Microphone switcher, and T3 Code routing.
+
+- **Floating button quick actions**: Dragging inward on the floating button now opens dedicated action buttons above the button (**Mic** and **Relay** when idle; **Send** and **Relay** while recording) and a red **Cancel** option directly below the button during a recording so you can discard a take in one drag.
+- **Pebble Time 2 companion & watchapp**: Control Relay from your Pebble Time 2 with Watch mic, Phone mic, Bluetooth headset, or Pebble voice modes, live destination switching, and automatic fallback to Phone mic with an on-watch notice whenever no Bluetooth headset is connected.
+- **Microphone switcher**: Switch between your phone microphone, connected Bluetooth or wired/USB headsets, and Pebble watch mic from Dial, Settings, or directly from the floating button menu.
+- **T3 Code integration**: Route voice captures directly into connected T3 Code projects and threads from Relay and your Pebble watch.
+
 ## 2.5.0 · 2026-12-21
 First public RykerSoft release of Relay with RykerSoft Pro Google Sign-In for cloud transcription, redesigned 3-step visual onboarding, Quick lists, and verified in-app updates.
 
