@@ -5,6 +5,7 @@
 - [Getting started](#getting-started)
 - [Floating button and gestures](#floating-button-and-gestures)
 - [Quick lists and Dial](#quick-lists-and-dial)
+- [Pebble watch and Index 01 ring](#pebble-watch-and-index-01-ring)
 - [Actions and safe testing](#actions-and-safe-testing)
 - [Workshop: Faces, Sound, Touch, and Presets](#workshop-faces-sound-touch-and-presets)
 - [Transcription and privacy](#transcription-and-privacy)
@@ -33,6 +34,17 @@
 - **Dial** mirrors your floating menu. Drag handles reorder apps across your menu, tapping an app edits its ★ default shortcut and visible folders, and the dots at the bottom organize apps across multiple pages.
 - **Plug-ins** manages signed companion connections (Index Assistant, Hyperscribe Mobile, Better Tracking, SuperThinking), **Pebble Watch** (including one-tap watchapp install), **Pebble Index 01 Ring** (`127.0.0.1:18766` local webhook receiver), **T3 Code**, custom Search URLs (`https://...{text}`), and Android share/launch targets.
 - **Index Assistant threads**: Starting a **New thread** from the floating button, a dedicated Pebble watch route, or the Index 01 ring automatically switches follow-up messages to that thread until you explicitly start a new one. Choose **Index Assistant · Active thread** to always route to whichever thread is currently active in Index Assistant across Relay, the Index Assistant Android app, and the Index Assistant Pebble app.
+
+## Pebble watch and Index 01 ring
+
+- **On the watch**: Relay opens on its menu. Up and Down arm a destination, Select records, and Select again stops and sends. Every take ends on a receipt card with the destination and the outcome.
+- **The take report**: The line under a watch receipt says what the phone measured. `16K · MIC 74 · COMPLETE` is a clean take. `LOST 1.2s` is audio that never arrived, `8K LOW QUALITY` is the fallback the watch uses when the connection cannot carry full quality, `QUIET MIC` is speech too soft for good recognition, and `CUT SHORT` is a take that ended early. A take that is cut short is kept as a draft and never sent on its own.
+- **Connection trouble**: Recording continues. The watch keeps each piece of audio until the phone confirms it and sends it again if needed. A popup that stops the watch microphone, or leaving the watchapp, saves what arrived as a draft.
+- **Quick Launch buttons**: Point a Pebble Quick Launch gesture at Relay in the Pebble app or on the watch under **Settings → Quick Launch**. Then open **Plug-ins → Pebble Watch → Quick Launch buttons** and choose what each gesture does: arm its own destination, start recording as Relay opens, or both. A gesture you have not set opens Relay as it was. This works on Pebble Time 2, Pebble Round 2 and Pebble 2 Duo. Older Pebbles open Relay as it was.
+- **Leave when done**: Off by default. Turn it on under **Plug-ins → Pebble Watch** to return to your watchface after a take you started on the watch goes through. The receipt stays for its usual reading time first, and any button keeps Relay open.
+- **Ring takes on the watch**: With the watchapp open, the header says `RING TAKE IN` once the phone has a ring take, and a receipt follows with the outcome and how long the ring and Relay each took. Ring takes are delivered one at a time, in the order they arrived. **Plug-ins → Pebble Index 01 Ring** lists the last few.
+- **With the watchapp closed**: The receipt is a silent phone notification that the Pebble app shows on your wrist. Turn it off under **Pebble Watch → Receipts when the watchapp is closed**.
+- **After an update**: Open **Plug-ins → Pebble Watch** and tap **Install watchapp** so the watch runs the watchapp that came with the new version.
 
 ## Actions and safe testing
 

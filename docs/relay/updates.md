@@ -1,5 +1,16 @@
 # Relay updates
 
+## 2.8.0 · 2026-12-24
+Watch takes that are hard to lose, a report on every take, Quick Launch buttons, Leave when done, and the watch as the Index 01 ring's screen.
+
+- **Take report**: Every Pebble watch take now ends with a line on its receipt showing audio quality, mic level and whether anything was lost, such as `16K · MIC 74 · COMPLETE`. `LOST 1.2s`, `8K LOW QUALITY`, `QUIET MIC` and `CUT SHORT` tell you when a take needs a second look. A take that was cut short is kept as a draft and never sent on its own.
+- **Takes that are hard to lose**: Recording continues through connection trouble. The watch keeps each piece of audio until the phone confirms it and sends it again if needed. If a popup stops the watch microphone or you leave the watchapp, what arrived is saved as a draft.
+- **Quick Launch buttons**: Under **Plug-ins → Pebble Watch → Quick Launch buttons**, give each Pebble Quick Launch gesture its own destination, have it start recording as Relay opens, or both. Works on Pebble Time 2, Pebble Round 2 and Pebble 2 Duo.
+- **Leave when done**: An optional switch, off by default, that returns the watch to your watchface after a take you started on the watch goes through. Any button keeps Relay open.
+- **The watch is the ring's screen**: With the watchapp open, the watch shows when an Index 01 ring take has reached the phone, then a receipt with the outcome and how long each step took. Ring takes are delivered one at a time, in order, and **Plug-ins → Pebble Index 01 Ring** lists recent takes.
+- **Receipts with the watchapp closed**: A finished take can reach your wrist as a silent notification. Turn it off under **Pebble Watch → Receipts when the watchapp is closed**.
+- **Update the watchapp**: After updating Relay, open **Plug-ins → Pebble Watch** and tap **Install watchapp** to put the new watchapp on your watch.
+
 ## 2.7.0 · 2026-12-23
 Pebble Index 01 Ring receiver, Index Assistant Active thread & automatic thread-following across phone, watch, and ring, plus one-tap Pebble watchapp install.
 
