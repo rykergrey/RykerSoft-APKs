@@ -1,5 +1,10 @@
 # Release notes
 
+## 1.8.5 · 2026-12-24
+- Import YouTube Community posts (including multi-image carousels, polls, quizzes, attached videos, and live post comments without needing an API key), preserving full uncropped slide images in the reader and lightbox.
+- Automatically extract accurate verbatim text (OCR) and visual descriptions from embedded images whenever you run any built-in or custom AI action, AI Chat, Claims extraction, or Podcast generation on image-heavy posts, articles, or Google Docs.
+- Share extracted image OCR and descriptions in one local cache across AI actions, Chat, Claims, Podcast, and TTS image narration so images are analyzed once and reused immediately.
+
 ## 1.8.4 · 2026-12-17
 - Fix AI Action context checkboxes so unchecking Transcript genuinely omits it from the prompt when you want to analyze only Comments, Notes, Chat, or another generated tab.
 - Allow checking the Chat tab inside AI Actions to include saved conversation history (from both local cache and persistent library storage).

@@ -1,6 +1,7 @@
 Local workspace for researching YouTube videos, articles, and Reddit posts. Import directly as individual home items, organize them into projects when ready, and keep notes and bookmarks on each item. Run chat or analysis against the material you collected. No YouTube account login — API keys go in Settings.
 
 ## Features
+- **YouTube Community posts & automatic image OCR** import YouTube posts with all uncropped carousel slides, polls, quizzes, links, and live comments—and automatically extract verbatim text (OCR) and visual descriptions from embedded images whenever you run any standard or custom AI action, Chat, Claims, or Podcast analysis, sharing one local cache with TTS image narration.
 - **Google Docs & Google Sheets archival import** saves a permanent local copy of text, formatting, tables, and embedded images so documents remain intact even if edited or deleted upstream. Sign in once with Google to import private Docs and Sheets alongside private YouTube playlists.
 - **Image narration in Text-to-Speech** lets you toggle **IMG** on any article or Google Doc to analyze embedded images in context—including reading and explaining screenshots of text messages—prefetched ahead of playback and cached locally.
 - **Find similar** suggests YouTube searches for an open video. Combine results, preview them and save a pair of videos to a new project.
@@ -11,7 +12,7 @@ Local workspace for researching YouTube videos, articles, and Reddit posts. Impo
 - Standalone URL imports appear beside projects on the home screen and open videos full-screen on Info
 - Add to project beneath the player moves the video and saved work into an existing project
 - Optional projects: create, search, sort, rename, export, and delete projects
-- Import YouTube, article, Google Docs, Google Sheets, and Reddit URLs (single links or mixed batches)
+- Import YouTube videos, YouTube Community posts, articles, Google Docs, Google Sheets, and Reddit URLs (single links or mixed batches)
 - Improved Android article extraction, including Daily Mail, with direct on-device retrieval and no automatic third-party scraper fallback
 - Choose Direct transfer from a tab menu to review and send content over local Wi-Fi.
 - Sign in to share a Reader queue across devices. Link a compatible XTEINK X4 Pro with a QR code on Android or a manual code on desktop. Signed-out queues stay local.
@@ -49,9 +50,9 @@ Items marked * require administrator-granted RykerSoft Pro access for this packa
 * **Family-and-friends Pro access** — After an administrator grants INFORMANT to a specific RykerSoft UID, the app loads its package-scoped Gemini, OpenAI, YouTube, transcript, Webshare, and ElevenLabs keys for that signed-in session
 
 ## Platforms
-- **Android 1.8.4 (versionCode 53)** uses Capacitor and on-device storage. Install the signed APK from RykerSoft.
-- **Windows 1.8.4 (x64)** uses the Setup installer with built-in updates.
-- **Linux 1.8.4 (x64)** is available as an AppImage or a `tar.gz` bundle.
+- **Android 1.8.5 (versionCode 54)** uses Capacitor and on-device storage. Install the signed APK from RykerSoft.
+- **Windows 1.8.5 (x64)** uses the Setup installer with built-in updates.
+- **Linux 1.8.5 (x64)** is available as an AppImage or a `tar.gz` bundle.
 
 ## Requirements
 Notes, bookmarks, portable project exchange, and System/Piper TTS need no provider account. Public users bring their own provider keys. Family and friends receive Pro only after an administrator grants `com.rykersoft.informant` to their authenticated RykerSoft UID; INFORMANT then loads only that package's keys into memory for the signed-in session. No reusable unlock code or global family role is used. Legacy password users can link Google without changing their Firebase UID or entitlement data.

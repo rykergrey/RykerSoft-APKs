@@ -3,9 +3,9 @@
 ## Package
 - **App name:** INFORMANT
 - **Android package ID:** `com.rykersoft.informant`
-- **Current Android version** 1.8.4 (versionCode 53)
-- **Published Windows download** 1.8.4 (x64 Setup installer)
-- **Published Linux downloads** 1.8.4 (x64 AppImage and `tar.gz`)
+- **Current Android version** 1.8.5 (versionCode 54)
+- **Published Windows download** 1.8.5 (x64 Setup installer)
+- **Published Linux downloads** 1.8.5 (x64 AppImage and `tar.gz`)
 
 ## Sharing on Android and desktop
 - Independent JSON copies contain selected sources and saved tabs. Local audio and video files stay on the sending device.
@@ -32,6 +32,8 @@
 ## Article retrieval
 - Android retrieves article HTML through native HTTP on the device and extracts a sanitized body using semantic article candidates and Readability. Article imports do not require transcript/proxy keys or automatically use a remote scraper.
 - Google Docs and Google Sheets URLs download public exports or authenticated Drive/Docs/Sheets exports using the unified Google OAuth session, archive embedded images locally (`media/{contentId}/` on desktop, embedded data URIs on Android), and survive upstream edits or deletion.
+- YouTube Community post URLs (`/post/...`, `/@handle/community?lb=...`, `/channel/.../posts?lb=...`) parse uncropped carousel images, polls, quizzes, links, and attached videos directly and load live post comments via InnerTube without requiring a YouTube API key.
+- Embedded image OCR and visual descriptions extracted for standard/custom AI actions, Chat, Claims, Podcast, and TTS image narration share one SQLite/IndexedDB cache (`image_descriptions` / `ytl_img_desc_*`).
 - Navigation, consent and verification pages are rejected instead of being saved as articles. Sites requiring JavaScript rendering or interactive verification can still fail; Android rendered-browser capture is not included in this release.
 
 ## Desktop storage
@@ -73,6 +75,6 @@
 
 ## Distribution
 - RykerSoft hub installs the signed APK from `rykergrey/RykerSoft-APKs` releases (`informant-v<version>`)
-- Android, Windows and Linux use `informant-v1.8.4`.
+- Android, Windows and Linux use `informant-v1.8.5`.
 - Hub docs are served from `RykerSoft-APKs/docs/informant/`
 - Hub gallery screenshots live in `rykergrey/RykerSoft` → `screenshots/informant/`
