@@ -42,6 +42,12 @@ Keep the application profile when replacing the app. Export items or projects be
 4. Tap the permanent **Bookmark** action beside Share, Copy, and Export while watching. INFORMANT uses the complete transcript sentence nearest the playback position as the default title.
 5. Edit a bookmark's title with **Edit**, or tap its bookmark/timestamp control to open the exact fractional-second timestamp editor. Jump back from the Bookmarks tab later.
 
+### Clips
+Open the **Clips** tab, press **Set in** and **Set out** while watching, then **Save clip**. A clip only stores its start and end, so the source file never changes. Loop, rename, copy or delete it later. On the desktop, **Export** saves clips as separate files; INFORMANT shows the folder when it is done.
+
+### Voice
+Hold `` ` `` and talk, or use the microphone button. Say "What can I say?" for examples that fit the current screen. The same requests work when typed in Chat. Answers to questions arrive in Chat with timestamps. Change the key, choose a microphone or turn on the wake word in **Settings → Voice**.
+
 ### Finding similar videos
 Open a video and select the YouTube play icon (**Find similar**) in the toolbar. The configured Chat model uses the title, tags, description and samples of any saved transcript to suggest a research focus and editable searches. You can also type a query without AI. Searching requires a YouTube Data API key or a connected YouTube account.
 
@@ -165,6 +171,7 @@ Notes:
 - **Models** — add Gemini or OpenAI models by retrieving the provider's current account-visible catalog or entering a model ID manually; assign defaults for chat, app functions, and each built-in/custom action
 - External search engines for highlighted text
 - **TTS** — default engine, System / Piper / ElevenLabs voice settings, Preview per provider
+- **Voice** — talk key, microphone, wake word, reading answers aloud, turning the video down while you talk
 - **Keys** — optional local BYOK values (Gemini, OpenAI, YouTube Data, YouTube Transcript, ElevenLabs)
 - **RykerSoft AI unlock** — Google sign-in, legacy account linking/recovery, sign-out, and entitlement refresh
 

@@ -1,5 +1,10 @@
 # Release notes
 
+## 1.8.6 · 2026-12-24
+- Automatic, silent SponsorBlock ad skipping on YouTube and local videos across desktop and Android mobile—segments load automatically with privacy-preserving SHA-256 hash-prefix lookups and skip without pop-up notifications or extra setup.
+- Create manual Anti-Clips (`Skip In` → `Skip Out`) directly in the video view to skip custom segments automatically alongside SponsorBlock entries, toggle individual categories or ranges, and refresh SponsorBlock data on demand.
+- Includes voice control, in-chat assistant requests with Undo, and exportable timeline clips.
+
 ## 1.8.5 · 2026-12-24
 - Import YouTube Community posts (including multi-image carousels, polls, quizzes, attached videos, and live post comments without needing an API key), preserving full uncropped slide images in the reader and lightbox.
 - Automatically extract accurate verbatim text (OCR) and visual descriptions from embedded images whenever you run any built-in or custom AI action, AI Chat, Claims extraction, or Podcast generation on image-heavy posts, articles, or Google Docs.
