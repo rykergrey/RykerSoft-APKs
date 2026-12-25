@@ -1,5 +1,21 @@
 # Release notes
 
+## 1.8.9 · 2026-12-25
+- Send to reader is now one tap in the toolbar of every article, transcript, analysis and project panel, and the message tells you when the story is really on its way to your XTEINK X4 Pro.
+- Articles and analyses keep their headings, bold and italic text, lists and quotes on the reader.
+- Anything still waiting to go to your reader is sent as soon as INFORMANT opens online.
+
+## 1.8.8 · 2026-12-25
+- Android System Picture-in-Picture and background video playback: float YouTube and local videos over other apps, keep videos and audio playing with the screen off using lock-screen and headphone controls, and return cleanly to normal 16:9 mobile layout when exiting PiP.
+- Sticky one-click Copy buttons on rendered code blocks across Markdown, HTML, and rich-text notes, plus auto-suggested clip names derived from stored transcripts.
+- Smart TTS follow-along auto-scroll that respects manual scrolling, strips raw timestamps from speech, hardens instant seek and playback stall recovery with cached StoryEngine voices, and auto-detects Markdown formatting on pasted or imported text.
+- Includes the 1.8.7 faster Home load (-77% initial JS), compressed API/SQLite transfers, and parallel-safe dev/CI isolation upgrades.
+
+## 1.8.7 · 2026-12-25
+- Faster Home load with 77% smaller initial JavaScript bundle and lazy-loaded workspace views.
+- Compressed API payloads and optimized SQLite library queries (67% smaller transfers) for snappier desktop and mobile sync.
+- Parallel-safe local dev/CI environment isolation and codebase cleanup.
+
 ## 1.8.6 · 2026-12-24
 - Automatic, silent SponsorBlock ad skipping on YouTube and local videos across desktop and Android mobile—segments load automatically with privacy-preserving SHA-256 hash-prefix lookups and skip without pop-up notifications or extra setup.
 - Create manual Anti-Clips (`Skip In` → `Skip Out`) directly in the video view to skip custom segments automatically alongside SponsorBlock entries, toggle individual categories or ranges, and refresh SponsorBlock data on demand.

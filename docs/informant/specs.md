@@ -46,12 +46,12 @@
 
 - Android, Windows and Linux use the signed-in RykerSoft account. One XTEINK X4 Pro with compatible INFORMANT companion firmware can link to the account. Android supports camera scanning. All platforms support manual entry.
 - Up to 200 queued items and 2 MiB per EPUB. The service stores snapshots in Firebase until verified delivery or removal. It retains operation IDs to prevent duplicate retries. Signed-out drafts stay local.
-- The reader joins a saved network only for manual queue checks and requires at least 20% battery for account Sync.
+- The reader joins a saved network for one check on wake, which can be turned off, and for manual checks. It requires at least 20% battery.
 
 ## Direct reader sending
 
 - Android, Windows and Linux send reviewed current-tab content directly to CrossPoint without requiring the standalone Inbox app or a pairing JSON file.
-- The reader must be awake in **Menu → Book covers → Direct transfer** on the same Wi-Fi or a joined reader hotspot. Android offers QR scanning or manual address entry; Windows/Linux use manual entry.
+- The reader must be awake in **More → Book covers → Direct transfer** on the same Wi-Fi or a joined reader hotspot. Android offers QR scanning or manual address entry; Windows/Linux use manual entry.
 - The remembered manual draft accepts a bare address such as `192.168.1.50`; an unpaired fresh field starts with the editable `192.168.1.` prefix. Explicit **Connect reader** validates the address and saved reader identity.
 - Transfers use trusted local HTTP, which is unencrypted. Success requires exact EPUB byte verification; readers advertising Library receipt support must also return a matching Library confirmation.
 - The local **Reader queue** retains exact snapshots for foreground sending later. Optional **Desktop inbox** publishing uses separate pairing and reader Inbox sync; it is not required for direct transfer.

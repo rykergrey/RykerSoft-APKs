@@ -180,13 +180,15 @@ Notes:
 
 ### Shared queue for the XTEINK X4 Pro
 
-This feature requires INFORMANT companion firmware with **Menu → Link account**. Installing the app does not update reader firmware. If you use the earlier desktop pairing, switching to an account leaves your previous files in Library.
+This needs the INFORMANT reader firmware. Installing the app does not update the reader. Older reader firmware uses the names **Menu → Link account** and **Menu → Sync now**, and checks only when asked.
 
 1. Sign in to the same RykerSoft account on your phone and computer. Save a Wi-Fi network on the reader.
-2. Open **Menu → Link account** on the reader. In **Reader queue** on Android, choose **Scan QR code**, compare the characters and tap **Link reader**. Desktop users can enter the 24 characters manually. Keep the code private.
-3. Right-click or press and hold a content tab and choose **Queue for reader**. This uploads a snapshot to your account. If you see **Waiting for upload**, reopen that app online and wait for the snapshot to reach the account queue.
-4. Choose **Menu → Sync now** on the reader. You can close the apps after upload. The reader checks only on request. Verified items leave the queue after confirmation. Press Sync again for any remaining items.
-5. **Reader queue → Reader settings** lets you disconnect. **Last sync** shows the last verified delivery or successful empty check. Saved EPUBs and reading progress stay on the reader.
+2. Choose **Link to INFORMANT** on the reader. In **Reader queue** on Android, choose **Scan QR code**, compare the characters and tap **Link reader**. Desktop users can enter the 24 characters manually. Keep the code private.
+3. Open an article, transcript, analysis or other content tab and choose **Send to reader** in its toolbar. The message says when the story is on its way. If you are offline, it is saved and goes up when INFORMANT is next open online.
+4. Wake the reader. It checks for new stories and shows what arrived. **Get new stories** on the reader checks at any time. The apps can be closed. A story leaves the queue only after the reader confirms it.
+5. **Reader queue → Reader settings** lets you disconnect. **Last sync** shows the last verified delivery or successful empty check. Stories and reading progress stay on the reader.
+
+Articles and analyses keep their headings, bold and italic text, lists and quotes. Pictures are not included.
 
 Items under **Waiting for reader** are ready for download. **Not uploaded yet** lists items still on this device, including any upload errors. **Only on this phone** or **Only on this computer** opens older local copies. Signing in leaves those copies local.
 
@@ -194,7 +196,7 @@ Items under **Waiting for reader** are ready for download. **Not uploaded yet** 
 
 Use direct sending from Android, Windows or Linux. On older firmware, look for **Receive from INFORMANT** or **Receive from phone**. The standalone CrossPoint Inbox app and pairing JSON files are optional for this flow.
 
-1. Connect the sending phone or computer and the reader to the **same Wi-Fi** first. Wake the reader and open **Menu → Book covers → Direct transfer**; INFORMANT cannot wake it or start this mode remotely.
+1. Connect the sending phone or computer and the reader to the **same Wi-Fi** first. Wake the reader and open **More → Book covers → Direct transfer** (**Menu** on older firmware); INFORMANT cannot wake it or start this mode remotely.
 2. Select the exact content tab in INFORMANT. Choose **Direct transfer** in the tab menu. Review the title, category, content type and text; only this snapshot is sent.
 3. Keep the default **Phone → reader** on Android or **Computer → reader** on Windows/Linux. Acknowledge the local-network notice: direct HTTP transfers are unencrypted, so use a network you trust.
 4. Enter the address shown on the reader, such as **192.168.1.50**, then choose **Connect reader**. No `http://` prefix is needed. Android also offers **Scan reader QR**; Windows and Linux use manual entry.
@@ -207,7 +209,7 @@ INFORMANT remembers each app's verified reader connection and keeps the editable
 
 ### Signed-out queue and earlier local drafts
 
-When signed out, choose **Queue for reader** from the reader menu to save the current tab's exact snapshot on this device without connecting or sending. **Queue for later** in the editable review saves that edited snapshot. The local queue remains after closing INFORMANT and is separate from desktop Inbox publishing.
+When signed out, choose **Send to reader** to save the current tab's exact snapshot on this device without connecting or sending. **Queue for later** in the editable review saves that edited snapshot. The local queue remains after closing INFORMANT and is separate from desktop Inbox publishing.
 
 Open **Reader queue** and select **Only on this phone** or **Only on this computer**. Connect the awake reader on the same Wi-Fi, then choose **Send queued items**. Items send one at a time, oldest first, and leave the waiting list only after a verified transfer; receipts remain under **Saved for reader**. Keep INFORMANT in the foreground. A failure or backgrounding pauses the batch and preserves unsent items for retry. Select a title to review its saved snapshot, or **Remove from queue** to remove the local entry.
 
