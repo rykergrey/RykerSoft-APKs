@@ -1,5 +1,9 @@
 # Release notes
 
+## 1.8.11 · 2026-12-26
+- Swipe between tabs by dragging left or right anywhere inside the tab content on videos, articles, and projects.
+- Swiping cycles endlessly in either direction through every open tab in the tab bar without needing to tap the toolbar.
+
 ## 1.8.10 · 2026-12-25
 - Moved the homepage toolbar to a fixed bottom dock so Search, Select, density, Wire, Podcast Shows, Reader queue, Voice, and Settings are easier to reach.
 - Search and multi-select controls now open directly above the bottom toolbar, with the + capture button positioned cleanly above the dock.
