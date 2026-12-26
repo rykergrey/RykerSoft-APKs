@@ -1,5 +1,10 @@
 # Release notes
 
+## 1.8.10 · 2026-12-25
+- Moved the homepage toolbar to a fixed bottom dock so Search, Select, density, Wire, Podcast Shows, Reader queue, Voice, and Settings are easier to reach.
+- Search and multi-select controls now open directly above the bottom toolbar, with the + capture button positioned cleanly above the dock.
+- Fused the top masthead and library status into a single compact header that scrolls away smoothly while you browse.
+
 ## 1.8.9 · 2026-12-25
 - Send to reader is now one tap in the toolbar of every article, transcript, analysis and project panel, and the message tells you when the story is really on its way to your XTEINK X4 Pro.
 - Articles and analyses keep their headings, bold and italic text, lists and quotes on the reader.
