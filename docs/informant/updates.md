@@ -1,5 +1,9 @@
 # Release notes
 
+## 1.8.12 · 2026-12-28
+- Add content inside any project using the same full import sheet and tap-or-hold + capture key as the Home page.
+- Paste arbitrary text directly as a text clip (or use the dedicated Quick Text Clip form), import local documents, media, voice memos, or item JSON, and use Ctrl+V / Ctrl+K right inside a project without leaving it.
+
 ## 1.8.11 · 2026-12-26
 - Swipe between tabs by dragging left or right anywhere inside the tab content on videos, articles, and projects.
 - Swiping cycles endlessly in either direction through every open tab in the tab bar without needing to tap the toolbar.
