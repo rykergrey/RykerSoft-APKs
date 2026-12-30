@@ -1,5 +1,10 @@
 # Relay updates
 
+## 2.8.1 · 2026-12-29
+Screenshots now work across your phone while Relay is installed and running.
+
+- **Screenshots allowed**: You can now take screenshots anywhere on your phone while Relay's floating button, overlay menu, delivery trail, and screens are active.
+
 ## 2.8.0 · 2026-12-24
 Watch takes that are hard to lose, a report on every take, Quick Launch buttons, Leave when done, and the watch as the Index 01 ring's screen.
 
