@@ -1,9 +1,10 @@
 # yoink. User Guide
 
-## Contents
+## Table of Contents
 
 - [Getting started](#getting-started)
 - [Downloading media](#downloading-media)
+- [Watching](#watching)
 - [Editing in Studio](#editing-in-studio)
 - [AI connections](#ai-connections)
 - [PRO Features](#pro-features)
@@ -11,13 +12,23 @@
 
 ## Getting started
 
-Install the package for your operating system. On Linux, open **Settings → Engine updates** to check for `yt-dlp`, `ffmpeg`, and `ffprobe`. On Arch/Omarchy and Debian/Ubuntu, **Install or repair Linux tools** opens a terminal with the distribution package manager; review and confirm its transaction. Debian packages also declare the tools and playback plugins as dependencies when installed through a package manager. AppImage and manual installs need the system packages installed separately. Open yoink. and paste a supported media URL, or open Studio and import a local media file.
+Install the package for your operating system. If Yoink detects missing media tools, choose **Download & set up tools**. On Windows and Linux this installs verified builds in the app folder. On Linux, open **Settings → Engine updates** to check for `yt-dlp`, `ffmpeg`, and `ffprobe`. On Arch/Omarchy and Debian/Ubuntu, **Install or repair Linux tools** opens a terminal with the distribution package manager; review and confirm its transaction. Debian packages also declare the tools and playback plugins as dependencies when installed through a package manager. The AppImage includes GStreamer playback plugins. Open yoink. and paste a supported media URL, or open Studio and import a local media file.
 
 On portrait screens, use the filter button in the title bar to choose download status, media type, and sort order. The library starts directly below the title bar. Open a completed video to focus on it alone; its three-dot menu contains Media details, Clip history, and Close video.
 
 ## Downloading media
 
 Choose Video or Audio, select a preset, and expand Advanced when you need an exact container, codec, resolution, frame rate, bitrate, subtitle, metadata, or transfer configuration. Video defaults to an H.264/AAC MP4 at up to 1080p without upscaling; audio defaults to a high-quality MP3. Active downloads can be stopped and retried.
+
+## Watching
+
+In **Settings → Appearance**, choose Original or OLED for the dark background and pick primary and secondary accents. Select **Save changes** to keep your choices. **Reset colors** restores orange and teal.
+
+Tap a subtitle to open **Subtitles** in the sidebar. Drag the text to move it or drag a corner to resize it. **CC** still toggles captions.
+
+Open **Audio** to drag an EQ band, adjust low cut or change the preamp. The spectrum shows measured output when audio is available. Double-click a band to reset it. **Background Audio** opens the separate mixer. On desktop, choose **Use direct stream** when available to process YouTube audio. Embedded playback bypasses audio effects.
+
+Use **In** and **Out** to mark a clip. The tray below the player spans the full window. Scroll or swipe through the playlist, or use **+** to add hidden tabs. Drag tabs to reorder them.
 
 ## Editing in Studio
 

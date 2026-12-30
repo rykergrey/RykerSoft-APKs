@@ -4,17 +4,17 @@
 
 - Desktop application built with Tauri 2, Rust, React, TypeScript, and Vite.
 - RykerSoft package identity: `com.rykersoft.yoink`.
-- Release version: `0.1.27`; RykerSoft Android version code: `28`.
+- Desktop release 0.1.38 for Windows and Linux.
 - Windows x86_64 packages: NSIS `.exe` and MSI `.msi`.
 - Linux x86_64 packages: AppImage and Debian `.deb`.
-- Media engines: system `yt-dlp`, `ffmpeg`, and `ffprobe`.
+- Windows and Linux can use existing copies of yt-dlp, FFmpeg and FFprobe or download verified builds into the app folder.
 
 ## Pro Access
 
 - Hub project: `rykersoft-abe84`.
 - Entitlement: `users/{hubUid}/entitlements/apps["com.rykersoft.yoink"] == true`.
 - Provider document: `providerKeys/com.rykersoft.yoink`.
-- Declared provider fields: optional `openai`, `gemini`, and `groq` strings.
+- Optional connections include OpenAI, Gemini, Groq, Story Engine and ScribeHouse.
 - Authentication uses Google in the system browser through a bounded localhost callback.
 - Firebase ID and refresh tokens remain in native memory and are never serialized.
 - Exact entitlement and provider access are revalidated before managed paid-provider execution.

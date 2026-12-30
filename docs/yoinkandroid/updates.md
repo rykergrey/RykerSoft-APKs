@@ -1,5 +1,16 @@
 # yoink. Release Updates
 
+## 0.1.38 · 2026-12-30
+- Customize the two accent colors in Settings and choose Original or OLED for the dark background.
+- Drag the ten EQ bands over a live spectrum, adjust low cut, and open Background Audio from the Audio tab.
+- Tap a subtitle to open its settings, drag it to move it, or resize it from a corner.
+- Use In and Out to make clips above a full-width playlist, and arrange the sidebar and tray tabs to suit your workflow.
+
+## 0.1.37 · 2026-12-25
+- Overhauled desktop player with playback resume, floating window, night mode, screenshot lightbox, seek history, SponsorBlock auto-skip and Anti-Clip skip segments, Catalog sources, and a rebuilt 4-page Stream Deck profile with voice and push-to-talk controls
+- Added Story Engine voice cloning, transcript line editing, scene-integrated live audio replacement, compact Voices tab in Studio, and keyboard shortcut hints
+- Code-split frontend modules (-67% entry payload), reduced Rust IPC payloads, parallelized thumbnails, and added bounded caches and proxy eviction across desktop and Android
+
 ## 0.1.33
 
 - ScribeHouse is now the default speech-to-text engine for transcription, with automatic fallback to Groq Whisper and RykerSoft Pro sync.

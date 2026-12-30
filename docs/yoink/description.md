@@ -4,6 +4,8 @@ Download a video, make it yours, and keep the whole story in one place. yoink. c
 
 ## Key Features
 
+- Fine-tune sound with a ten-band EQ and live spectrum. Move subtitles on the picture and keep the playlist, clips and bookmarks in a full-width tray.
+
 - Download video or audio with practical presets and detailed codec, quality, subtitle, metadata, and transfer controls.
 - Inspect streams, chapters, tags, color properties, side data, and other technical file metadata.
 - Trim, split, join, normalize, replace audio, manage tracks, edit metadata, and export new versions without changing the original.

@@ -1,4 +1,12 @@
-# Getting started
+# yoink. for Android
+
+## Table of Contents
+
+- [Getting started](#getting-started)
+- [Player controls](#player-controls)
+- [Existing development installations](#existing-development-installations)
+
+## Getting started
 
 1. Download the Android APK from RykerSoft and install it, allowing installation from RykerSoft when Android prompts.
 2. Paste a media link to download, or import a file into Studio.
@@ -8,6 +16,16 @@
 On the home screen, use the title bar filter button for download status, media type, and sort order. Open a completed video to focus on it alone. Its three-dot menu contains Media details, Clip history, and Close video.
 
 Android exports run in a persisted foreground queue and can continue after leaving the editor. Keep the app open during long downloads and assistant operations. Keys need to be re-entered after the app process stops. Export important files before removing the app: downloads and edit histories live in app-private storage.
+
+## Player controls
+
+In **Settings → Appearance**, select Original or OLED for the dark background, pick the two accents, then tap **Save changes**.
+
+Tap a subtitle to open its controls. Drag the text to reposition it or drag a corner to resize it. Use **CC** to toggle captions.
+
+Mark a clip with **In** and **Out**. Swipe the bottom tray to browse items. Use **+** to add a tab. Hold a tab before dragging it to a new position.
+
+Open **Audio** to adjust low cut and drag the EQ bands. The live spectrum needs access to the audio track. Use a local file if an embedded player isolates the audio. Tap **Background Audio** to open the mixer.
 
 ## Existing development installations
 
