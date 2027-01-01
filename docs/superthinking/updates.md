@@ -1,5 +1,12 @@
 # Release notes
 
+## 2.3.8 · 2027-01-01
+- Faster startup on Android and desktop, getting you into your cards with less waiting.
+- Smaller app downloads on Android and desktop while keeping full formatting, diagram, and language support.
+- Smoother scrolling, searching, sorting, and card browsing in large vaults and Kanban boards.
+- More responsive audio playback, recording, speech, and media handling with lower memory and battery use.
+- More reliable offline reading and local vault saving, with instant font fallbacks when you are offline.
+
 ## 2.3.7 · 2026-12-15
 - Open App updates in System Settings, beside the Index controls to check for a new version and review the release notes.
 - On Windows portable and Linux AppImage, you can now download a verified update and restart to install it.
